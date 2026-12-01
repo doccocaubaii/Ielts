@@ -55,9 +55,29 @@ _Cập nhật lần cuối: 2026-12-01 · Dữ liệu: 9 full test + ~90 section
 
 Nhận xét chéo: Reading ~8.0 nên **vốn từ không phải vấn đề**. Khoảng cách R 8.0 / L 6.5 cho thấy vấn đề ở **nhận diện âm** (từ quen nhưng nghe không ra, nối âm) và/hoặc chính tả khi điền.
 
+## Phân tích câu sai (2026-12-01, ~75 câu sai từ 28 bài tháng 10–11 + full test 01/11)
+Cách lấy: trang "Xem lại" mở tab mới ở `e-learning.youpass.vn/practice/listening/<id>?type=review&answerId=<aid>` (bị chặn popup → ghi đè `window.open` để lấy URL). Trang review có transcript + đáp án dạng `số \n bạn \n → \n đúng`. Có thể nạp nhiều bài qua 1 iframe ẩn cùng origin.
+
+| Loại lỗi | ~Số câu | Ví dụ (bạn → đúng) |
+|---|---|---|
+| **1. Chính tả** | ~30 (40%) | bussiness ×2, whether→weather ×2, dessert→desert, restaurent, goverment, variaty, programer, childrent, vocalno, silents, soment, hinch, affortable, schycology, tranfertation, Fossile, Engeneers, livingroom |
+| **2. Thiếu/sai đuôi -s, -ed** | ~20 (27%) | desk→desks, screen→screens, garden, dimension, keeper, guideline, city→cities, cake, firework, parent, beginner, tourist, river spirit, generation, preserve→preserved, switch off→switched off, tourisms→tourism |
+| **3. Bị đánh lạc hướng / chọn sai thông tin** | ~20 (27%) | cups→plates, bag→books, draw→desk, hotel→caravan, cottage→beach, Chinese→Spanish, July→September, 3000→3,450, main street→behind the mall, earning→income, pressure→height |
+| **4. Quá số từ / không chép đúng cụm** | ~6 | "large oil paintings" (đề: ONE WORD), "golden frame", "quiet environment", "best position", "above 40"→older than 40 |
+| **5. Nghe nhầm âm** | ~7 | share→"sheep", privacy→"plant", youth→"use", exit→"exist", jacket→"jack", số điện thoại/mã đảo chữ số ×3 |
+
+**Kết luận**: khoảng **2/3 câu sai (loại 1+2) là bạn ĐÃ nghe ra nhưng viết sai**. Đây là điểm "cho không", sửa bằng thói quen soát chứ không cần nghe giỏi hơn. Lỗi -s cũng trùng điểm yếu ngữ pháp bên Writing (số ít/số nhiều).
+Ước tính: full test 30/40 có ~4–5 câu loại 1+2. Sửa hết → **34–35/40 = 7.5–8.0**. Mục tiêu 7.5–8 của học viên là **khả thi**.
+
+## Mục tiêu Listening
+- **7.5–8.0** (học viên đặt 2026-12-01). Chiến thuật overall: Reading + Listening "gánh" Writing + Speaking.
+
 ## Gợi ý ôn tiếp (cho chat Listening)
-1. Mở "Xem lại" 5–10 bài Section 1 điểm thấp → phân loại lỗi: chính tả / số / số nhiều / quá số từ / không nghe ra / bị đánh lạc hướng.
-2. Làm 1–2 full test Cambridge (C19, C20) liền mạch để chốt band.
+1. **Chính tả**: lập sổ từ viết sai (danh sách trên), ôn lặp lại; luyện chép chính tả (dictation) Section 1–4.
+2. **Quy tắc soát -s**: mỗi chỗ trống là danh từ → hỏi "đếm được không? có 'some/many/a' trước không?" trước khi chuyển câu.
+3. **Đọc kỹ giới hạn số từ** và gạch dưới trước khi nghe.
+4. **Đánh lạc hướng**: luyện nhận biết tín hiệu sửa lời (actually, but, sorry, no wait, four actually…), thông tin thứ 2 thường là đáp án.
+5. Làm 1–2 full test Cambridge (C19, C20) liền mạch, sau đó tự soát chính tả 10 phút như thi thật.
 
 ## Lịch sử cập nhật
 - 2026-12-01: tạo hồ sơ sơ bộ từ lịch sử YouPass (chat chung).

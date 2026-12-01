@@ -17,8 +17,13 @@ _Cập nhật: 2026-12-01_
 
 Ví dụ: R 8.0 + L 6.5 + W 6.0 + S 6.5 = 27/4 = 6.75 → **7.0**. Nếu S chỉ 6.0 → 6.625 → **6.5**.
 
+## Chiến thuật (học viên chọn 2026-12-01): Reading + Listening gánh Writing + Speaking
+- Mục tiêu: **R 8.0, L 7.5–8.0**. Khi đó W + S chỉ cần tổng ≥ 11.5 (R8 + L7.5) hoặc ≥ 11.0 (R8 + L8), tức mỗi kỹ năng khoảng 5.5–6.0.
+- Rủi ro: R/L ngày thi có thể lệch ±0.5. Vẫn giữ W, S tối thiểu **6.0** làm "lưới an toàn".
+- Listening lên 7.5–8 là khả thi: ~2/3 câu sai là chính tả và thiếu -s (đã nghe ra nhưng viết sai), xem `Ielts Listening/HoSoNangLuc.md`.
+
 ## Thứ tự ưu tiên đầu tư
-1. **Listening** 6.5 → 7.0 (cần ổn định ≥30/40). Có nhiều dữ liệu, lỗi có vẻ có quy luật (điền từ, Section 1).
-2. **Writing** 6.0 → 6.5 (lỗi ngữ pháp lặp lại). Chưa có dữ liệu Task 2.
-3. **Speaking**: cần đánh giá đầu vào.
-4. Reading: duy trì.
+1. **Listening** 6.5 → 7.5–8.0: sửa chính tả + đuôi -s, rồi luyện bẫy đánh lạc hướng.
+2. **Writing** giữ ≥6.0 (lỗi ngữ pháp lặp lại). Chưa có dữ liệu Task 2.
+3. **Speaking**: cần đánh giá đầu vào, mục tiêu ≥6.0.
+4. Reading: duy trì ~8.0.
