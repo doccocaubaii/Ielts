@@ -4,7 +4,7 @@ Ký hiệu: ✅ đã học + đã luyện | 🟡 đã học lý thuyết, chưa 
 
 | # | Dạng | Biến thể cần gặp ít nhất 1 lần | Video của thầy | Trạng thái | Bài đã làm | File note |
 |---|---|---|---|---|---|---|
-| 1 | **Line graph** (theo thời gian) | 4 đường ✅ · 5+ đường · <4 đường · có "total" ✅ · chỉ 2 năm | 2, 5, 6 ✅ · 7, 8, 10 ❌ | ✅ | 2 (UK pollutants, electronic devices) | [01_Line.md](01_Line.md) |
+| 1 | **Line graph** (theo thời gian) | 4 đường ✅ · 5+ đường · <4 đường · có "total" ✅ · chỉ 2 năm | 2, 5, 6, 10 ✅ · 7, 8 ❌ | ✅ | 2 (UK pollutants, electronic devices) | [01_Line.md](01_Line.md) |
 | 2 | **Bar chart theo thời gian** | như line | như line | ✅ | 1 (applicants to EU universities) | [02_Bar_ThoiGian.md](02_Bar_ThoiGian.md) |
 | 3 | **Không thay đổi theo thời gian** (bar/pie/table tĩnh) | dạng chuẩn · 2 items · rất nhiều thông tin | 11, 12, 13, 14 ❌ | ❌ | 0 | [03_SoSanh_Tinh.md](03_SoSanh_Tinh.md) |
 | 4 | **Table theo thời gian** (nhiều số) | table 4×4 trở lên | 2, 6 ✅ | ❌ | 0 | [04_Table_ThoiGian.md](04_Table_ThoiGian.md) |
@@ -15,8 +15,6 @@ Ký hiệu: ✅ đã học + đã luyện | 🟡 đã học lý thuyết, chưa 
 | 9 | How something works / odd questions | (để cuối, xác suất thấp) | 19, 20 ❌ | ❌ | 0 | – |
 
 Video 21 (checklist Task 1): xem trước ngày thi. Danh sách video đầy đủ: [../TaiLieu/README.md](../TaiLieu/README.md).
-
-**Lưu ý:** bài UK pollutants có đường "total" nhưng học viên **chưa xem video 10**. Nên xem video 10 rồi so lại với bài đó.
 
 ## Đánh giá của giảng viên (cập nhật 2026-12-01, sau 3 bài)
 
