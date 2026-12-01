@@ -45,6 +45,7 @@ Học viên học theo một thầy cụ thể. Tài liệu nằm ở `Ielts Wri
 ## Nhiều kỹ năng, nhiều phiên chat
 - Học viên có thể mở phiên chat riêng cho từng kỹ năng hoặc từng Task. Phiên nào cũng phải đọc các file trong repo trước khi làm, không dựa vào lịch sử chat.
 - Mỗi kỹ năng/Task một thư mục và một hồ sơ riêng. Ví dụ: `Ielts Writing/DangBai/` cho Task 1, `Ielts Writing/Task2/` cho Task 2, `Ielts Speaking/` cho Speaking. Thư mục nào chưa có thì tạo theo cùng khuôn: `00_TienDo.md`, các file dạng bài, `HoSoNangLuc.md`.
+- **Reading**: `Ielts Reading/` (`00_TienDo.md`, `HoSoNangLuc.md`). Dữ liệu lấy từ lịch sử YouPass qua trình duyệt tích hợp của app (học viên đã đăng nhập, phiên dùng chung mọi chat). Cách lấy ghi trong `HoSoNangLuc.md`.
 - **Lỗi ngữ pháp dùng chung**: Task 2 và Speaking cũng phải đọc bảng điểm yếu ngữ pháp trong `Ielts Writing/DangBai/HoSoNangLuc.md`. Lỗi nào gặp lại ở kỹ năng khác thì tăng số lần ở đó.
 
 ## Cấu trúc thư mục
