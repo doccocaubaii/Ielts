@@ -32,6 +32,9 @@ Sau đó luôn:
   - Trang có popup quảng cáo, cần đóng (nút X) trước khi thao tác.
   - Khi được hỏi "làm đề nào?": chọn dạng theo ưu tiên trong `00_TienDo.md`, rồi đưa 1–3 tên đề cụ thể trên YouPass.
 
+## Theo cách của thầy
+Học viên học theo một thầy cụ thể. Tài liệu nằm ở `Ielts Writing/TaiLieu/`: `README.md` liệt kê từng trang của PDF bài mẫu và bảng 21 video. Khi chấm bài hoặc gợi ý câu, **ưu tiên khung câu của thầy** (đánh dấu ⭐ trong các file `DangBai/`), sau đó mới đến câu bổ sung. Chấm theo chuẩn IELTS, nhưng không ép học viên đổi sang "trường phái" khác.
+
 ## Cấu trúc thư mục
 - `Ielts Writing/NoteWrite.md`: note lý thuyết **của học viên**. Không sửa trừ khi được nhờ.
 - `Ielts Writing/*.png`: ảnh slide bài giảng (dạng line/bar theo thời gian).

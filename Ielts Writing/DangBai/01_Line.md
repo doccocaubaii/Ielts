@@ -18,6 +18,16 @@
 → Dùng công thức khổ 1 / khổ 2 trong NoteWrite mục 5–6.
 - Thêm: *"X overtook Y in 1998 to become the largest source"* – khi 2 đường cắt nhau.
 
+**Câu của thầy, trích từ bài mẫu** ([TaiLieu/BaiMau_Task1.pdf](../TaiLieu/BaiMau_Task1.pdf) trang 1–4, dùng được cho cả line, bar và table theo thời gian):
+- Overview, khi 2 đường giao nhau: *In addition, Congo **generally** produced the most oil …, **but it was surpassed by** Nigeria in the last year of the period.*
+- *In addition, **the year 2001 marked the point where** the figure for fixed line service **was surpassed by that of** their mobile counterpart.*
+- *…, **with a much more significant rise being seen in** the use of mobile phones.* · *…, **with the most dramatic rise being seen in** Germany.*
+- Body: *… **reaching a peak at** 50,000 bpd at the end of the period.* · *… **to reach a low of** around 13%, **before increasing to** …*
+- *Chad **did not produce any oil until** 2002, **but** …* (đối tượng xuất hiện muộn, như tablet trong bài devices)
+- *… rose sharply to end the period at 8.8% (**a threefold increase** from 2001 to 2004).*
+- *… **halved to** 8% and 9% **respectively**.* · *… **continued to increase at the same rate**, reaching only 3.1%.*
+- *Germany had the highest figures **from mid 2010 onwards**.*
+
 ## 5. Từ vựng riêng
 - overtake / surpass (vượt lên), converge (hội tụ), the gap between X and Y widened / narrowed
 
