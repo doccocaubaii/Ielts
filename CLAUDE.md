@@ -42,6 +42,11 @@ Học viên học theo một thầy cụ thể. Tài liệu nằm ở `Ielts Wri
 - **Khi học viên báo đã xem video nào**: đổi ❌ thành ✅ trong README và trong cột video của `00_TienDo.md`, rồi commit và push.
 - Claude không xem được video, chỉ biết tiêu đề. Đừng bịa nội dung video.
 
+## Nhiều kỹ năng, nhiều phiên chat
+- Học viên có thể mở phiên chat riêng cho từng kỹ năng hoặc từng Task. Phiên nào cũng phải đọc các file trong repo trước khi làm, không dựa vào lịch sử chat.
+- Mỗi kỹ năng/Task một thư mục và một hồ sơ riêng. Ví dụ: `Ielts Writing/DangBai/` cho Task 1, `Ielts Writing/Task2/` cho Task 2, `Ielts Speaking/` cho Speaking. Thư mục nào chưa có thì tạo theo cùng khuôn: `00_TienDo.md`, các file dạng bài, `HoSoNangLuc.md`.
+- **Lỗi ngữ pháp dùng chung**: Task 2 và Speaking cũng phải đọc bảng điểm yếu ngữ pháp trong `Ielts Writing/DangBai/HoSoNangLuc.md`. Lỗi nào gặp lại ở kỹ năng khác thì tăng số lần ở đó.
+
 ## Cấu trúc thư mục
 - `Ielts Writing/NoteWrite.md`: note lý thuyết **của học viên**. Không sửa trừ khi được nhờ.
 - `Ielts Writing/*.png`: ảnh slide bài giảng (dạng line/bar theo thời gian).
