@@ -22,7 +22,7 @@ Nguồn gốc: Google Drive https://drive.google.com/drive/folders/1-6MdKBmQPc52
 - Câu đặc trưng của từng dạng đã chép vào mục 4 của các file trong `DangBai/` (đánh dấu ⭐).
 
 ## Video (21 video, tiêu đề do học viên cung cấp ngày 2026-12-01)
-Claude không xem được video. Nội dung dưới đây chỉ dựa trên tiêu đề, phần "Dạng liên quan" là suy luận của giảng viên.
+Claude không xem được video. Nội dung dưới đây chỉ dựa trên tiêu đề, phần "Dạng liên quan" là suy luận của giảng viên. **Chưa chắc thì hỏi học viên** (đã từng đoán sai: tưởng 11–12 đủ để viết cả bài).
 Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 
 | # | Tiêu đề | Dạng liên quan (file note) | Đã xem? |
@@ -37,10 +37,10 @@ Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 | 8 | Theo thời gian: chỉ 2 năm (vd 2 pie 1958 vs 2008) | 01, 02, 03 | ❌ |
 | 9 | Theo thời gian: tương lai | 05 | ❌ |
 | 10 | Theo thời gian: có "total" | 01, 02 | ✅ |
-| 11 | Không thay đổi theo thời gian (dạng chuẩn) | 03 | ✅ |
-| 12 | Không thay đổi theo thời gian: cách viết overview | 03 | ✅ |
-| 13 | Không thay đổi theo thời gian: 2 items (2 hạng mục / 2 biểu đồ) | 03 | ❌ |
-| 14 | Không thay đổi theo thời gian: rất nhiều thông tin (table lớn) | 03 | ❌ |
+| 11 | Không thay đổi theo thời gian: **intro** (học viên xác nhận) | 03 | ✅ |
+| 12 | Không thay đổi theo thời gian: **overview** (học viên xác nhận) | 03 | ✅ |
+| 13 | Không thay đổi theo thời gian: dạng bài 2 items, **có cách viết body** | 03 | ❌ |
+| 14 | Không thay đổi theo thời gian: dạng bài rất nhiều thông tin, **có cách viết body** | 03 | ❌ |
 | 15 | Mixed charts | 06 | ❌ |
 | 16 | Maps | 07 | ❌ |
 | 17 | Process (manufacturing) | 08 | ❌ |
@@ -56,7 +56,7 @@ Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 | Có đường/cột "total" | 10 |
 | Chỉ có 2 mốc năm (2 pie, 2 cột) | 8 |
 | Dự đoán tương lai | 9 |
-| Bar/pie/table tĩnh | 11 + 12 (+13 nếu có 2 hạng mục/2 biểu đồ, +14 nếu bảng nhiều số) |
+| Bar/pie/table tĩnh | **đủ 11, 12, 13, 14** (11–12 chỉ dạy intro + overview, body nằm ở 13–14) |
 | Mixed | 15 (và video của từng dạng thành phần) |
 | Map | 16 |
 | Process | 17 hoặc 18 |
