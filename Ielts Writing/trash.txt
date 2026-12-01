@@ -1,0 +1,14 @@
+the line chart illustrates the amount of air pollutants from different sources in the UK between 1990 and 2005.
+
+overall, there was a consistent decrease in the total air pollutants in the UK, mainly due to reductions in emissions from industry 
+and households .Conversely, there was a slight increase in air pollutants from transport. Notably, industry consistently had the highest 
+figures among the three factors throughout the period.
+
+the amount of air pollutants from all sources started at 7 million tonnes in 1990, after which it experienced a significant decline
+to 4 million tonnes before ending the period at just over 3 million tonnes. Similarly, the air pollutants from industry started at 
+just under 6 million tonnes in 1990 and declined to 2 million tonnes in 2005
+
+1 million tonnes of emissions were released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase
+from about 1.2 million tonnes in 1999 to approximately 1.4 million tonnes in 2005. Meanwhile, the air pollutants from households fell gradually
+from 1 million tonnes in 1990 to about 0.1 million tonnes in 2005, with some minor fluctuations along the way.
+
