@@ -29,6 +29,8 @@ Học viên chọn đề, làm bài, rồi gửi ảnh đề + bài. Có 3 trư�
 - **Đã có người khác chấm**: ghi lại band và nhận xét của họ, bổ sung nhận xét của Claude nếu thấy thiếu.
 - **"Đã sửa rồi, chỉ lưu thông tin"**: không chữa chi tiết trong chat, chỉ ghi nhận vào hồ sơ.
 
+Khi nhận bài, hỏi (nếu học viên chưa nói): có mở NoteWrite.md khi viết không, và viết mất bao nhiêu phút. Ghi cả hai vào lịch sử bài.
+
 Sau đó luôn:
 1. Lưu ảnh đề vào `Ielts Writing/DangBai/img/<dạng>_<chủ-đề>_<năm>.png`.
 2. Thêm bài vào **mục 6** của file dạng bài tương ứng (`01_Line.md` … `08_Process.md`): chép nguyên bài gốc (không sửa), kèm người chấm, band, điểm tốt, bảng lỗi.

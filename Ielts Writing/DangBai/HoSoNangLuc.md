@@ -9,6 +9,7 @@ _Cập nhật lần cuối: 2026-12-01 · Số bài đã chấm: 3 bài gốc (+
 - Lộ trình ước tính khoảng **20 bài**, chia 2 giai đoạn:
   - **Giai đoạn 1 – Phủ dạng (~12 bài)**: không thay đổi theo thời gian ×4 (chuẩn, 2 items, nhiều thông tin, 2 năm) · process ×2 (manufacturing, natural) · map ×2 · mixed ×1 · tương lai ×1 · table theo thời gian ×1 · dưới 4 hạng mục ×1.
   - **Giai đoạn 2 – Đánh bóng (~8 bài)**: đề ngẫu nhiên, bấm giờ 20 phút. Đạt khi **3 bài liên tiếp ≥7.5** (ít nhất 1 bài do bên ngoài chấm, ví dụ YouPass) và không còn lỗi #1–4 trong bảng điểm yếu.
+- **Điều kiện làm bài hiện tại: mở NoteWrite.md khi viết** (học viên xác nhận ngày 2026-12-01). Band các bài giai đoạn 1 vì vậy là band "có tài liệu", thi thật có thể thấp hơn. Giai đoạn 2 bắt buộc **gấp note lại**. Khi ghi lịch sử bài, cột "Điều kiện" ghi `mở note` hoặc `không note`.
 - Tiến độ: 3/20 bài (cả 3 bài đều trước giai đoạn 1).
 
 ## Tóm tắt 1 câu
