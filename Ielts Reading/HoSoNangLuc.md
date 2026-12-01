@@ -10,7 +10,9 @@ _Cập nhật lần cuối: 2026-12-01 · Dữ liệu: 3 full test + 6 passage l
 - Muốn xem từng câu sai: nút **Xem lại** của từng bài.
 
 ## Mục tiêu
-- Chưa đặt riêng cho Reading. Mục tiêu chung đang dùng bên Writing: luyện tập nhắm **7.5**, thi thật ≥7.0.
+- **Overall 7.0** (học viên đặt ngày 2026-12-01). Mục đích: làm việc với người nước ngoài (học viên là Java dev).
+- Reading đã ~8.0–8.5, vượt mục tiêu → **chế độ duy trì**: khoảng 1 full test/tuần để giữ phong độ và tập phân bổ thời gian. Dành phần lớn thời gian cho Writing/Listening/Speaking.
+- Reading cao có thể bù cho kỹ năng thấp hơn trong overall (ví dụ R 8.0 + W 6.0 + L 7.0 + S 7.0 → 7.0).
 
 ## Band ước lượng (Academic, quy đổi số câu đúng /40)
 | Ngày | Bài | Đúng | Band | Ghi chú |
@@ -65,3 +67,4 @@ Lưu ý: 13 câu bỏ qua đều từ Orange 15 Test 2 (hết giờ), nên tỉ 
 
 ## Lịch sử cập nhật
 - 2026-12-01: tạo hồ sơ từ lịch sử YouPass.
+- 2026-12-01: ghi mục tiêu overall 7.0, chuyển Reading sang chế độ duy trì.
