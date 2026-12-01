@@ -9,7 +9,32 @@ _Lập ngày 2026-12-01_
 - Vì vậy lên lịch **thấp hơn sức**: ngày thường 1h, cuối tuần mỗi ngày 1 buổi sáng 3h → **11h/tuần**, tính hiệu quả ~10h/tuần. Phần dư (0.5h tối, chiều cuối tuần) là vùng đệm, không bắt buộc.
 - **Ngày thi dự kiến: cuối tháng 3/2027** (khoảng 27/03/2027). Đặt lịch thi khi qua checkpoint (xem dưới), dự kiến tuần 08/03/2027.
 
-## Lịch tuần cố định
+## ĐANG CHẠY: thử nhịp tăng tốc 2 tuần (01/12 – 13/12/2026)
+Học viên muốn cân nhắc **thi trước Tết** (Tết 06/02/2027 → thi ~23–30/01/2027, mục tiêu thu hẹp: R 8.0 · L 7.5 · W 6.0–6.5 · S 6.0, ~105h ≈ 13–14h/tuần, gần như không còn biên an toàn). Thống nhất: chạy thử nhịp **13.5h/tuần** trong 2 tuần, **CN 13/12 quyết định** dựa trên:
+1. Giữ được nhịp thật không (đối chiếu số liệu YouPass)
+2. Band Speaking đầu vào (đánh giá trong tuần 1)
+3. Listening full test ≥31/40
+
+Đạt cả 3 → đặt lịch thi 23–30/01. Không → quay về kế hoạch tháng 3 bên dưới.
+
+Lịch tuần khi chạy thử (= lịch cố định bên dưới + 30' chép chính tả các tối T3/T5/T6, T7/CN mỗi buổi 3.5h):
+| Ngày | Việc |
+|---|---|
+| T2, T4 | Listening 1.5h |
+| T3 | Writing Task 1 1h + chép chính tả 30' |
+| T5 | Writing Task 2 1h + chép chính tả 30' |
+| T6 | Speaking 1h + chép chính tả 30' |
+| T7 sáng | 3.5h: full test L (+ R cách tuần) + xem lại |
+| CN sáng | 3.5h: Task 2 + Speaking + review tuần |
+
+Việc cụ thể tuần 1:
+- T3 01/12: xem **video 11, 12** (bắt buộc trước dạng 3 – không thay đổi theo thời gian) + 30' chép chính tả
+- T5 03/12: xem video 13, 14 → viết bài dạng 3 đầu tiên (YouPass, Pie/Bar tĩnh)
+- T6 04/12: **đánh giá Speaking đầu vào** (mở chat Speaking)
+- T7 05/12: full test Listening Cambridge 19/20, liền mạch
+- CN 06/12: Task 2 bài đầu tiên + review tuần
+
+## Lịch tuần cố định (kế hoạch thi tháng 3)
 | Ngày | Thời lượng | Việc |
 |---|---|---|
 | T2 | 1h | Listening: chép chính tả 15' + 2 section + soát lỗi chính tả/-s |
@@ -40,4 +65,5 @@ Chưa đạt → lùi 2 tuần, không lùi vô thời hạn.
 ## Nhật ký tuần
 | Tuần | Giờ thực tế (YouPass) | Đúng lịch? | Ghi chú |
 |---|---|---|---|
-| 07/12 | | | |
+| 01/12 – 06/12 (thử, tuần 1) | | | |
+| 07/12 – 13/12 (thử, tuần 2) | | | CN 13/12: quyết định thi trước Tết hay tháng 3 |
