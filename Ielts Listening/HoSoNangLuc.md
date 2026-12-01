@@ -69,6 +69,13 @@ Cách lấy: trang "Xem lại" mở tab mới ở `e-learning.youpass.vn/practic
 **Kết luận**: khoảng **2/3 câu sai (loại 1+2) là bạn ĐÃ nghe ra nhưng viết sai**. Đây là điểm "cho không", sửa bằng thói quen soát chứ không cần nghe giỏi hơn. Lỗi -s cũng trùng điểm yếu ngữ pháp bên Writing (số ít/số nhiều).
 Ước tính: full test 30/40 có ~4–5 câu loại 1+2. Sửa hết → **34–35/40 = 7.5–8.0**. Mục tiêu 7.5–8 của học viên là **khả thi**.
 
+## Nhật ký chép chính tả (dictation)
+| Ngày | Bài | Kết quả các chỗ trống | Chính tả | -s/-ed | Rút gọn ('d 've 'll 's 're) | Nghe nhầm |
+|---|---|---|---|---|---|---|
+| 01/12/26 | [Actual Test] Theatre booking (S1, id 10760; lần đầu 5/10) | 8/10: sai Q6 "wheel chair"→wheelchair (2 từ, đề ONE WORD), Q9 vegeterian→vegetarian; Q10 pizza (key nhận cả pizza/pizzas) | 10 từ: performance, of course, a lot, wheelchair, vegetarian, probably, idea (viết "ideal"), afraid, brochure, cafe | 10: details, adults, makes, pounds, arrangements, disabled, customers, sounds, wanted, pizzas | ~9: I'd like ×2, you're, we've ×2, you'll, who's, that's, parking's | ~12: well→"where", lots→"a alot", sit→"seat" ×2, stalls→"store", row→"road", whole row→"holdra", them up→"munch", are all→"of all", take down→"take any", though→"there" |
+
+Nhận xét 01/12: 2 câu sai đều là chính tả của từ đã nghe ra (đúng loại lỗi 1). Lỗi mới phát hiện: **mất âm yếu của dạng rút gọn** ('d, 've, 'll, 're) và nhầm cặp sit/seat, row/road. Từ cần thêm vào sổ chính tả: wheelchair (1 từ), vegetarian, performance, probably, brochure, afraid, a lot, of course.
+
 ## Mục tiêu Listening
 - **7.5–8.0** (học viên đặt 2026-12-01). Chiến thuật overall: Reading + Listening "gánh" Writing + Speaking.
 
@@ -80,4 +87,5 @@ Cách lấy: trang "Xem lại" mở tab mới ở `e-learning.youpass.vn/practic
 5. Làm 1–2 full test Cambridge (C19, C20) liền mạch, sau đó tự soát chính tả 10 phút như thi thật.
 
 ## Lịch sử cập nhật
+- 2026-12-01: thêm nhật ký chép chính tả (Theatre booking).
 - 2026-12-01: tạo hồ sơ sơ bộ từ lịch sử YouPass (chat chung).
