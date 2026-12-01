@@ -3,6 +3,13 @@
 
 _Cập nhật lần cuối: 2026-12-01 · Số bài đã chấm: 3 bài gốc (+1 bản tự sửa)_
 
+## Mục tiêu
+- **Task 1 band 7.0** (học viên đặt ngày 2026-12-01).
+- Lộ trình ước tính khoảng **20 bài**, chia 2 giai đoạn:
+  - **Giai đoạn 1 – Phủ dạng (~12 bài)**: không thay đổi theo thời gian ×4 (chuẩn, 2 items, nhiều thông tin, 2 năm) · process ×2 (manufacturing, natural) · map ×2 · mixed ×1 · tương lai ×1 · table theo thời gian ×1 · dưới 4 hạng mục ×1.
+  - **Giai đoạn 2 – Đánh bóng (~8 bài)**: đề ngẫu nhiên, bấm giờ 20 phút. Đạt khi **3 bài liên tiếp ≥7.0** và không còn lỗi #1–4 trong bảng điểm yếu.
+- Tiến độ: 3/20 bài (cả 3 bài đều trước giai đoạn 1).
+
 ## Tóm tắt 1 câu
 Hiểu bài và bố cục tốt (overview, chia nhóm, nối ý ở mức ~6.5), nhưng **lỗi ngữ pháp cơ bản lặp lại ở mọi bài** kéo Grammar xuống ~5.5 → overall đang kẹt ở **~6.0**. Bản tự sửa cho thấy học viên *biết* sửa → thiếu thói quen soát bài, không phải thiếu kiến thức.
 
