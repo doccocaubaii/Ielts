@@ -21,9 +21,44 @@ Nguồn gốc: Google Drive https://drive.google.com/drive/folders/1-6MdKBmQPc52
 - Body mở khổ bằng câu bị động có số liệu hoặc bằng "The figure(s) for…".
 - Câu đặc trưng của từng dạng đã chép vào mục 4 của các file trong `DangBai/` (đánh dấu ⭐).
 
-## Video (21 video, chưa xem được)
-Học viên sẽ gửi tiêu đề và tóm tắt từng video. Ghi vào bảng này để biết cần xem lại video nào cho dạng nào.
+## Video (21 video, tiêu đề do học viên cung cấp ngày 2026-12-01)
+Claude không xem được video. Nội dung dưới đây chỉ dựa trên tiêu đề, phần "Dạng liên quan" là suy luận của giảng viên.
+Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 
-| # | Tiêu đề / nội dung | Dạng liên quan | Học viên đã xem? |
+| # | Tiêu đề | Dạng liên quan (file note) | Đã xem? |
 |---|---|---|---|
-| 1–21 | (chưa có) | | |
+| 1 | Các loại bài ở Task 1 | tổng quan | ✅ |
+| 2 | Dạng thay đổi theo thời gian: Task Achievement | 01, 02, 04 | ✅ |
+| 3 | Grammar + Coherence and Cohesion | chung (NoteWrite mục 6) | ✅ |
+| 4 | Vocabulary | chung (NoteWrite Words) | ✅ |
+| 5 | Theo thời gian: 4 categories | 01, 02 | ✅ |
+| 6 | Theo thời gian: 5+ categories | 01, 02, 04 | ✅ |
+| 7 | Theo thời gian: dưới 4 categories | 01, 02 | ❌ |
+| 8 | Theo thời gian: chỉ 2 năm (vd 2 pie 1958 vs 2008) | 01, 02, 03 | ❌ |
+| 9 | Theo thời gian: tương lai | 05 | ❌ |
+| 10 | Theo thời gian: có "total" | 01, 02 | ❌ |
+| 11 | Không thay đổi theo thời gian (dạng chuẩn) | 03 | ❌ |
+| 12 | Không thay đổi theo thời gian: cách viết overview | 03 | ❌ |
+| 13 | Không thay đổi theo thời gian: 2 items (2 hạng mục / 2 biểu đồ) | 03 | ❌ |
+| 14 | Không thay đổi theo thời gian: rất nhiều thông tin (table lớn) | 03 | ❌ |
+| 15 | Mixed charts | 06 | ❌ |
+| 16 | Maps | 07 | ❌ |
+| 17 | Process (manufacturing) | 08 | ❌ |
+| 18 | Natural process | 08 | ❌ |
+| 19 | How something works | 09 | ❌ |
+| 20 | Odd questions | 09 | ❌ |
+| 21 | Checklist Task 1 | chung, xem trước khi thi | ❌ |
+
+### Video bắt buộc xem TRƯỚC khi làm từng dạng
+| Định làm dạng | Phải xem trước |
+|---|---|
+| Line/bar theo thời gian, ≤3 đối tượng | 7 |
+| Có đường/cột "total" | 10 |
+| Chỉ có 2 mốc năm (2 pie, 2 cột) | 8 |
+| Dự đoán tương lai | 9 |
+| Bar/pie/table tĩnh | 11 + 12 (+13 nếu có 2 hạng mục/2 biểu đồ, +14 nếu bảng nhiều số) |
+| Mixed | 15 (và video của từng dạng thành phần) |
+| Map | 16 |
+| Process | 17 hoặc 18 |
+| Describe how it works / odd | 19 / 20 |
+| Trước ngày thi | 21 |

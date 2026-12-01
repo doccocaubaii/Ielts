@@ -35,6 +35,13 @@ Sau đó luôn:
 ## Theo cách của thầy
 Học viên học theo một thầy cụ thể. Tài liệu nằm ở `Ielts Writing/TaiLieu/`: `README.md` liệt kê từng trang của PDF bài mẫu và bảng 21 video. Khi chấm bài hoặc gợi ý câu, **ưu tiên khung câu của thầy** (đánh dấu ⭐ trong các file `DangBai/`), sau đó mới đến câu bổ sung. Chấm theo chuẩn IELTS, nhưng không ép học viên đổi sang "trường phái" khác.
 
+## Video bài giảng: bắt buộc kiểm tra trước khi giao hoặc chấm đề
+`Ielts Writing/TaiLieu/README.md` có danh sách 21 video, cột "Đã xem?" và bảng "Video bắt buộc xem TRƯỚC khi làm từng dạng".
+- **Khi gợi ý đề hoặc học viên báo sắp làm một dạng**: tra bảng. Nếu video bắt buộc của dạng đó chưa xem (❌), nói thẳng ngay đầu câu trả lời: **"Bạn cần xem video X trước khi làm bài này."** Không giao đề cho tới khi học viên nói đã xem, hoặc nói rõ là muốn làm luôn.
+- **Khi chấm bài**: nêu những video nên xem lại để khắc phục lỗi trong bài (ví dụ lỗi ngữ pháp → video 3, overview của dạng tĩnh → video 12).
+- **Khi học viên báo đã xem video nào**: đổi ❌ thành ✅ trong README và trong cột video của `00_TienDo.md`, rồi commit và push.
+- Claude không xem được video, chỉ biết tiêu đề. Đừng bịa nội dung video.
+
 ## Cấu trúc thư mục
 - `Ielts Writing/NoteWrite.md`: note lý thuyết **của học viên**. Không sửa trừ khi được nhờ.
 - `Ielts Writing/*.png`: ảnh slide bài giảng (dạng line/bar theo thời gian).
