@@ -29,7 +29,8 @@ Tài liệu: https://drive.google.com/drive/folders/1-6MdKBmQPc521q8cT4vso_pyVjh
 Nhiệm vụ của intro là giới thiệu cái chart đấy về cái gì, thì mình paraphase  lại cái đề bài là đc.
 
 # 4 các viết overview
- nếu có thay đổi theo thời gian thì cần nhận biết trend chung của đề bài, sau đó nói về diffentces.Differences là to, bé. trend là có tăng chung, giảm chung hay remain stable
+ - nếu có thay đổi theo thời gian thì cần nhận biết trend chung của đề bài, sau đó nói về diffentces.Differences là to, bé. trend là có tăng chung, giảm chung hay remain stable
+ - no changes thì nói về sự khác biệt, to bé, giống khác.
 
 over view: there was an increase in  ..., (with.. witnessing the most dramatic rise), while  (S + V if there is another trend). In addition(notably), ... highest figures ... throughout the period.
 Thường ở câu in addition, ... có cái số liệu to nhất là oke rồi, nếu k có to nhất thì đề cập thằng nhỏ nhất.
@@ -42,6 +43,8 @@ khổ 1:
 
  rise / growth/decline to ... in ... ở những thằng thay đổi mạnh thôi. sau đó là đến cuối luôn. before ... . 
  sau đó dùng "the figures". khi mà dùng the figures ấy, thì nó sẽ refer ngược lại đến cái từ "the number/proportion/ amount of..." làm tăng tính gắn kết.
+
+// no changes: cứ to nhất chiến trước, sau đó xem các pattern của nó như nào rồi xem tương tự hoặc ngược lại
 
 
 khổ 2:  
@@ -81,13 +84,19 @@ and final drop to...
  
  - công thức : intro : the line graph illustrates how much ...(paraphrase lần 1)
  	       overview: overall, despite some fluctuations, there was an increase in the amount of ...(paraphrase lần 2)
+		// change
 		khổ 1: (paraphase lần 3)... similarly, the figure for ...	
  		khổ 2: (paraphase lần 4)... conversely, the figure for ...
- 
+		// 
  
 
- 
- 
+ important structures cho no changes:
+		- ..., and the figures for ... and ... were/are lower, at ... and..  respectively
+		- ... followed by..
+		- while ..., ...
+		- data..., compared to ../ as opposed to / in comparison to ..
+		- .. (far) exceeds that of ... and ..., with respective figures being .... And ...
+		- ... was ..., wwhich was % higher than that of ...
  
   
  

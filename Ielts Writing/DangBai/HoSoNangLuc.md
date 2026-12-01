@@ -43,6 +43,7 @@ Hiểu bài và bố cục tốt (overview, chia nhóm, nối ý ở mức ~6.5)
 | 8 | Số liệu giữa chừng thiếu năm | decline to 4 million tonnes | 1/3 (lặp cả ở bản sửa) | theo dõi |
 | 9 | million số nhiều | 3 millions tonnes | 1/3 | theo dõi |
 | 10 | Bỏ sót main feature trong body | tablet vượt MP3 | 1/3 | theo dõi |
+| 11 | Khó nhận ra key feature (giống/khác) ở biểu đồ tĩnh – học viên tự nhận sau video 11, 12 | "dạng có thời gian nhìn rõ, dạng tĩnh không rõ" | tự nhận 2026-12-01 | theo dõi ở bài tĩnh đầu tiên |
 | – | Chia nhóm body không theo xu hướng | | bài bar 2004–08 đã đúng | **đang cải thiện** |
 | – | Không viết hoa | chỉ ở bản sửa trash.txt, bài gốc không mắc | | có thể bỏ qua |
 
