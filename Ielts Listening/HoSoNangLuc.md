@@ -72,7 +72,7 @@ Cách lấy: trang "Xem lại" mở tab mới ở `e-learning.youpass.vn/practic
 ## Nhật ký chép chính tả (dictation)
 | Ngày | Bài | Kết quả các chỗ trống | Chính tả | -s/-ed | Rút gọn ('d 've 'll 's 're) | Nghe nhầm |
 |---|---|---|---|---|---|---|
-| 01/12/26 | [Actual Test] Theatre booking (S1, id 10760; lần đầu 5/10) | 8/10: sai Q6 "wheel chair"→wheelchair (2 từ, đề ONE WORD), Q9 vegeterian→vegetarian; Q10 pizza (key nhận cả pizza/pizzas) | 10 từ: performance, of course, a lot, wheelchair, vegetarian, probably, idea (viết "ideal"), afraid, brochure, cafe | 10: details, adults, makes, pounds, arrangements, disabled, customers, sounds, wanted, pizzas | ~9: I'd like ×2, you're, we've ×2, you'll, who's, that's, parking's | ~12: well→"where", lots→"a alot", sit→"seat" ×2, stalls→"store", row→"road", whole row→"holdra", them up→"munch", are all→"of all", take down→"take any", though→"there" |
+| 01/12/26 | [Actual Test] Theatre booking (S1, id 10760; lần đầu 5/10; chi tiết: `ChepChinhTa/2026-12-01_TheatreBooking.md`) | 8/10: sai Q6 "wheel chair"→wheelchair (2 từ, đề ONE WORD), Q9 vegeterian→vegetarian; Q10 pizza (key nhận cả pizza/pizzas) | 10 từ: performance, of course, a lot, wheelchair, vegetarian, probably, idea (viết "ideal"), afraid, brochure, cafe | 10: details, adults, makes, pounds, arrangements, disabled, customers, sounds, wanted, pizzas | ~9: I'd like ×2, you're, we've ×2, you'll, who's, that's, parking's | ~12: well→"where", lots→"a alot", sit→"seat" ×2, stalls→"store", row→"road", whole row→"holdra", them up→"munch", are all→"of all", take down→"take any", though→"there" |
 
 Nhận xét 01/12: 2 câu sai đều là chính tả của từ đã nghe ra (đúng loại lỗi 1). Lỗi mới phát hiện: **mất âm yếu của dạng rút gọn** ('d, 've, 'll, 're) và nhầm cặp sit/seat, row/road. Từ cần thêm vào sổ chính tả: wheelchair (1 từ), vegetarian, performance, probably, brochure, afraid, a lot, of course.
 
@@ -88,4 +88,5 @@ Nhận xét 01/12: 2 câu sai đều là chính tả của từ đã nghe ra (đ
 
 ## Lịch sử cập nhật
 - 2026-12-01: thêm nhật ký chép chính tả (Theatre booking).
+- 2026-12-02: lưu bản chép đầy đủ + bảng lỗi vào `ChepChinhTa/`.
 - 2026-12-01: tạo hồ sơ sơ bộ từ lịch sử YouPass (chat chung).
