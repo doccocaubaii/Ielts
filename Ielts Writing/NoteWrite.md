@@ -55,7 +55,7 @@ and final drop to...
 
  
 # 6 grammar + cohenrence and cohesion
-
+ 
  
  - The figues for ... + V, and(but) + V
  - similar/opposite changes can be seen in the figure(s) for .., which ...(nếu mà có thay đổi giống nhau hoặc cùng nhau thì có thể dùng cấu trúc này)
@@ -64,8 +64,8 @@ and final drop to...
  
  paraphrasing:
  - N đếm được => the number of As/ A numbers/ how many S + V/ the figure/data../synonym/that - who
-                the number of tourists=tourist numbers= the number of travelers = the number of people traveling to.../ how many people  traveled to ...
-		500 people traveled to Vietnam...
+                 the number of tourists=tourist numbers= the number of travelers = the number of people traveling to.../ how many people  traveled to ...
+ 		500 people traveled to Vietnam...
 
  - N k đếm đc => the amount of / how much S + V/ the figure/data.... synonym
                  the amount of money spent on books in Vietnam in 1999 was 1 million dollars

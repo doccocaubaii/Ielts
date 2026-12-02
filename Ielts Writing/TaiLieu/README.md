@@ -39,7 +39,7 @@ Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 | 10 | Theo thời gian: có "total" | 01, 02 | ✅ |
 | 11 | Không thay đổi theo thời gian: **intro** (học viên xác nhận) | 03 | ✅ |
 | 12 | Không thay đổi theo thời gian: **overview** (học viên xác nhận) | 03 | ✅ |
-| 13 | Không thay đổi theo thời gian: dạng bài 2 items, **có cách viết body** | 03 | ❌ |
+| 13 | Không thay đổi theo thời gian: dạng bài 2 items, **có cách viết body** | 03 | ✅ |
 | 14 | Không thay đổi theo thời gian: dạng bài rất nhiều thông tin, **có cách viết body** | 03 | ❌ |
 | 15 | Mixed charts | 06 | ❌ |
 | 16 | Maps | 07 | ❌ |
