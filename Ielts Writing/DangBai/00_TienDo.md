@@ -6,7 +6,7 @@ Ký hiệu: ✅ đã học + đã luyện | 🟡 đã học lý thuyết, chưa 
 |---|---|---|---|---|---|---|
 | 1 | **Line graph** (theo thời gian) | 4 đường ✅ · 5+ đường · <4 đường · có "total" ✅ · chỉ 2 năm | 2, 5, 6, 10 ✅ · 7, 8 ❌ | ✅ | 2 (UK pollutants, electronic devices) | [01_Line.md](01_Line.md) |
 | 2 | **Bar chart theo thời gian** | như line | như line | ✅ | 1 (applicants to EU universities) | [02_Bar_ThoiGian.md](02_Bar_ThoiGian.md) |
-| 3 | **Không thay đổi theo thời gian** (bar/pie/table tĩnh) | dạng chuẩn · 2 items · rất nhiều thông tin | 11, 12, 13 ✅ · 14 ❌ | 🟡 | 0 | [03_SoSanh_Tinh.md](03_SoSanh_Tinh.md) |
+| 3 | **Không thay đổi theo thời gian** (bar/pie/table tĩnh) | dạng chuẩn · 2 items ✅ · rất nhiều thông tin | 11, 12, 13 ✅ · 14 ❌ | ✅ | 1 (trips by men & women 2007, 2 items) | [03_SoSanh_Tinh.md](03_SoSanh_Tinh.md) |
 | 4 | **Table theo thời gian** (nhiều số) | table 4×4 trở lên | 2, 6 ✅ | ❌ | 0 | [04_Table_ThoiGian.md](04_Table_ThoiGian.md) |
 | 5 | **Dự đoán tương lai** | line/bar có 2030, 2050… | 9 ❌ | ❌ | 0 | [05_TuongLai.md](05_TuongLai.md) |
 | 6 | **Mixed** (2 biểu đồ) | line + bar · pie + table | 15 ❌ | ❌ | 0 | [06_Mixed.md](06_Mixed.md) |

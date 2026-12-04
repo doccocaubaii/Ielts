@@ -1,4 +1,4 @@
-# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ❌ (ƯU TIÊN 1)
+# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ✅ 1 bài (ƯU TIÊN 1)
 
 > Nguồn chính: bài mẫu của thầy, [TaiLieu/BaiMau_Task1.pdf](../TaiLieu/BaiMau_Task1.pdf) trang 6 (Glasgow qualifications 2010) và trang 7 (Malaysia vs Singapore science qualifications). Phần đánh dấu ⭐ là câu của thầy, ưu tiên dùng. Phần còn lại là giảng viên bổ sung.
 
@@ -51,4 +51,48 @@
 - (pie) account for / make up / constitute · twice / three times as … as · a quarter / a third / half / three-quarters
 
 ## 6. Bài đã làm
-- (chưa có)
+
+### Bài 1 – nộp 2026-12-04 – Number and purpose of trips made by men and women in Europe, 2007 (bar tĩnh, 2 items)
+- Đề + bài gốc: ![](img/bar-tinh_trip-purposes-gender_2007.png) (YouPass Collect)
+- Đã xem trước: video 11, 12, 13 (chưa xem 14). Điều kiện viết: _chưa hỏi được, chờ học viên báo_ (mở note? bao nhiêu phút?)
+- Người chấm: Claude
+- Band ước lượng: ~6.0 (TA 6 · CC 6.5 · LR 6 · GRA 5.5)
+- Số liệu thật (đọc từ biểu đồ, nữ/nam): day trip ~22/~35 · sports ~130/~140 · visiting friends ~205/~195 · shopping ~280/~190 · work ~210/~335.
+- Học viên viết **2 phương án overview** để so sánh (cố ý, không phải lỗi). Chọn **phương án 2** (2 câu: điểm cao nhất của từng giới + "It is also clear that" giống nhau) vì đúng khung 2 ý của thầy.
+
+<details><summary>Bài gốc</summary>
+
+> The bar chart illustrates the number and the purpose of trips made by each sex in the examined country in 2007.
+> [Overview phương án 1] Overall, there was a similar number in both sex's purpose in day trip, sports/entertainment and visiting friends, while shopping is the main 's purpose for women, man seem to be more interested in travelling to work .
+> [Overview phương án 2] Overall, while men generally enjoyed travelling to work the most, women tended to travel because of shopping. It is also clear that dramatic differences are not seen in the figures for trip's purpose of both sexes in day trip, sports/entertainment and visiting friends
+> About 340 trip, that travelling to work , were made by men in 2007 compared to just above 205 trips of women's counterparts. Dramatic differences were also seen in the number of men and women travel because of shopping, which was about 190 and about 250 in that order.
+> The number of men travel to visit friends was slighly smaller than women, at about 20 and about 30 respectively. Conversely, the figures for sports or entertainment made by man was higher than that of women, which was about 138 and about 127. As for day trip, around 30 man travel by this purpose compared to around 20 of women's one,
+</details>
+
+**Làm tốt**
+- Overview (cả 2 phương án) bắt đúng 2 main feature: mỗi giới có mục đích nổi bật riêng (nam: đi làm, nữ: mua sắm) + 3 mục đích còn lại gần bằng nhau. → điểm yếu #11 (khó thấy key feature dạng tĩnh) **làm tốt ở bài đầu**.
+- Chia khổ theo **khác / giống**, khớp overview (đúng cách thầy làm bài Malaysia–Singapore).
+- Không dùng từ xu hướng (increase/decline) → đã chuyển đúng sang ngôn ngữ so sánh. Dùng được "compared to", "respectively", "Conversely", "As for", "Dramatic differences were also seen in" (câu của thầy).
+- Không mắc lỗi tính từ/trạng từ (#1), a/an (#3), giới từ với năm (#4: "in 2007" đúng).
+
+**Lỗi chính**
+| Sai | Đúng | Loại |
+|---|---|---|
+| shopping: men ~190, women **~250** | women **~280** | **sai dữ liệu** |
+| visiting friends: "about 20 and about 30" | **~195 (nam) và ~205 (nữ)**; 20/30 là số của day trip | **sai dữ liệu** (chép nhầm hàng) |
+| both sex's purpose / About 340 trip / man seem / made by man / 30 man | both **sexes** / 340 **trips** / **men** seem**ed** / by **men** / 30 **men** | số nhiều |
+| shopping **is** the main purpose / man **seem** / differences **are** not seen / men **travel** | **was** / seem**ed** / **were** not seen / men travell**ed** | thì quá khứ |
+| the main 's purpose for women | the main purpose for women / women's main purpose | sở hữu cách |
+| …for women, man seem… (2 vế nối bằng dấu phẩy, 2 lần "while") | …for women, **whereas men** seemed… | câu ghép |
+| men generally **enjoyed** travelling to work | men **made the most trips** for work (biểu đồ là số chuyến, không nói về sở thích) | từ vựng – sai nghĩa |
+| About 340 trip, that travelling to work, were made by men | About 340 trips **to work** were made by men | cấu trúc câu |
+| 205 trips of **women's counterparts** | 205 trips **made by women** / **their female counterparts** (*women's counterparts* = đàn ông) | từ vựng |
+| the number of men **travel** / 30 man **travel** | the number of **trips made by men** (đề đếm **chuyến đi**, không phải số người) | đơn vị: number of trips vs people |
+| for trip's purpose … in day trip | for **trip purposes** … **for day trips** | danh từ ghép, giới từ |
+| which was about 190 and about 250 in that order | **at** about 190 and 280 respectively | diễn đạt |
+| slighly | sli**ght**ly | chính tả |
+| work , / …visiting friends (thiếu chấm) / …women's one, | work, / thêm dấu chấm / kết bằng dấu chấm | dấu câu |
+
+**Overview sửa (phương án 2)**: *Overall, men made the most trips for work, whereas shopping was the most common purpose for women. It is also clear that the two sexes made similar numbers of trips for day trips, sports/entertainment and visiting friends.*
+
+**Rút ra**: dạng tĩnh đã nắm overview + chia khổ. Lỗi giờ chuyển sang **số nhiều** (man/men, trip/trips) và **đọc nhầm hàng số liệu** → khi ghi số, chỉ tay vào đúng hàng.
