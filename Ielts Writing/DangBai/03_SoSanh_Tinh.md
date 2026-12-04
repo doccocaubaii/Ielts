@@ -17,6 +17,12 @@
 - Chia theo **hạng mục**, không theo đối tượng. Ví dụ bài Glasgow: khổ 1 = bằng đại học + không có bằng (khác biệt lớn), khổ 2 = chỉ tốt nghiệp cấp 3 (giống nhau).
 - Hoặc chia theo **giống / khác**. Ví dụ bài Malaysia–Singapore: khổ 1 = các hạng mục gần bằng nhau, khổ 2 = hạng mục chênh lệch nhiều nhất.
 
+### Quy trình 4 bước cho dạng 2 items (giảng viên đưa ngày 2026-12-04, sau khi học viên nói "chỉ biết đọc số rồi diễn đạt")
+1. Nháp mỗi hạng mục 1 dòng: số A · số B · ai cao hơn · chênh **lớn / nhỏ**.
+2. Chênh lớn → khổ 1, chênh nhỏ → khổ 2.
+3. Trong mỗi khổ, hạng mục chênh nhiều nhất viết trước.
+4. **Mỗi câu = 1 phép so sánh** (2 số + quan hệ + độ lớn chênh lệch), không phải 1 câu = 1 con số.
+
 ## 4. Câu mẫu
 **Intro**
 - ⭐ *The bar chart illustrates **whether and what kind of** academic qualification people in Glasgow had in 2010.*
@@ -95,4 +101,9 @@
 
 **Overview sửa (phương án 2)**: *Overall, men made the most trips for work, whereas shopping was the most common purpose for women. It is also clear that the two sexes made similar numbers of trips for day trips, sports/entertainment and visiting friends.*
 
-**Rút ra**: dạng tĩnh đã nắm overview + chia khổ. Lỗi giờ chuyển sang **số nhiều** (man/men, trip/trips) và **đọc nhầm hàng số liệu** → khi ghi số, chỉ tay vào đúng hàng.
+**Body mẫu (giảng viên viết lại, đưa học viên 04/12)**:
+> *The most pronounced difference can be seen when we look at trips to work. While men made about 335 trips for this purpose, the figure for women was only around 210, a gap of roughly 125. Significant differences were also seen in shopping, but the reverse was true: women made approximately 280 shopping trips, nearly 90 more than men (about 190).*
+>
+> *Regarding the remaining purposes, the figures for the two sexes were broadly similar. Women made slightly more trips to visit friends than men (about 205 compared to 195), while men made marginally more trips for sports and entertainment, at around 140 and 130 respectively. Day trips were the least common purpose for both groups, with only about 35 trips made by men and a mere 20 or so by women.*
+
+**Rút ra**: dạng tĩnh đã nắm overview + chia khổ. Body còn kiểu "1 câu = 1 con số", chưa nói **chênh bao nhiêu** (nearly 90 more, slightly, marginally) và chưa xếp hạng (the least common for both). Lỗi giờ chuyển sang **số nhiều** (man/men, trip/trips) và **đọc nhầm hàng số liệu** → khi ghi số, chỉ tay vào đúng hàng.
