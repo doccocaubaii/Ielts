@@ -46,6 +46,7 @@ Hiểu bài và bố cục tốt (overview, chia nhóm, nối ý ở mức ~6.5)
 | 11 | Khó nhận ra key feature (giống/khác) ở biểu đồ tĩnh – học viên tự nhận sau video 11, 12 | "dạng có thời gian nhìn rõ, dạng tĩnh không rõ" | bài tĩnh 1 (04/12): overview đúng cả 2 ý | **đang cải thiện** – kiểm tra lại ở bài nhiều thông tin (video 14) |
 | 12 | Số ít / số nhiều | man → men (×3), 340 trip → trips, both sex's → both sexes | 1/4 (5 lần) | **mới – ƯU TIÊN** (thêm vào bước soát cuối) |
 | 13 | Dùng từ sai nghĩa | men "enjoyed" travelling to work (biểu đồ không nói sở thích); "women's counterparts" (= đàn ông) | 1/4 | theo dõi |
+| 14 | Có ý nhưng không biết diễn đạt bằng tiếng Anh (học viên tự nhận 04/12, sau bài tĩnh 1) | "nhiều lúc muốn nói câu này câu kia mà không biết cách diễn đạt" → body thành 1 câu = 1 con số | tự nhận | **ƯU TIÊN** – luyện dịch ý → khung câu (bảng 12 ý so sánh đã giao 04/12) |
 | – | Chia nhóm body không theo xu hướng | | bài bar 2004–08 đã đúng | **đang cải thiện** |
 | – | Không viết hoa | chỉ ở bản sửa trash.txt, bài gốc không mắc | | có thể bỏ qua |
 
