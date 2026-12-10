@@ -68,4 +68,13 @@ Chưa đạt → lùi 2 tuần, không lùi vô thời hạn.
 | 01/12 – 06/12 (thử, tuần 1) | không đối chiếu YouPass (học viên xác nhận repo đúng) | ~4/10 việc | Làm: video 11–13, chép chính tả Theatre booking, bài tĩnh 1. Chưa làm: Speaking đầu vào, full test L, Task 2 |
 | 07/12 – 10/12 (thử, tuần 2) | 0 | không | Không học 04/12 → 10/12. Học viên tự nhận "không follow nổi kế hoạch" |
 
+## Backlog ưu tiên (thay cho lịch cứng, đặt 10/12)
+Ngày lười: chỉ làm việc "tối thiểu". Ngày chăm: làm từ trên xuống, xong việc nào gạch việc đó.
+- Tối thiểu mỗi ngày: chép chính tả 1 section (~30')
+1. Đánh giá Speaking đầu vào (chat Speaking, ~30–45') — chưa có dữ liệu, ảnh hưởng quyết định lớn nhất
+2. Full test Listening Cambridge 19/20 liền mạch (~40') + soát chính tả/-s + xem lại câu sai (~30')
+3. Video 14 → bài Task 1 tĩnh nhiều thông tin (chat Writing)
+4. Bài Task 2 đầu tiên (chat Writing, cần tạo `Ielts Writing/Task2/`)
+5. Full test Reading (duy trì, cách 1–2 tuần)
+
 **Kết luận chạy thử (10/12)**: không giữ được nhịp 13.5h/tuần → **bỏ phương án thi trước Tết**, quay về kế hoạch tháng 3. Lịch giờ không cần ép (CLAUDE.md quy tắc 5); trọng tâm là **không để trống nhiều ngày liền**: khi học viên quay lại, giao việc nhỏ, dễ bắt đầu (chép chính tả 1 section) để nối lại chuỗi.
