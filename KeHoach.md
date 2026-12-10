@@ -65,5 +65,7 @@ Chưa đạt → lùi 2 tuần, không lùi vô thời hạn.
 ## Nhật ký tuần
 | Tuần | Giờ thực tế (YouPass) | Đúng lịch? | Ghi chú |
 |---|---|---|---|
-| 01/12 – 06/12 (thử, tuần 1) | | | |
-| 07/12 – 13/12 (thử, tuần 2) | | | CN 13/12: quyết định thi trước Tết hay tháng 3 |
+| 01/12 – 06/12 (thử, tuần 1) | không đối chiếu YouPass (học viên xác nhận repo đúng) | ~4/10 việc | Làm: video 11–13, chép chính tả Theatre booking, bài tĩnh 1. Chưa làm: Speaking đầu vào, full test L, Task 2 |
+| 07/12 – 10/12 (thử, tuần 2) | 0 | không | Không học 04/12 → 10/12. Học viên tự nhận "không follow nổi kế hoạch" |
+
+**Kết luận chạy thử (10/12)**: không giữ được nhịp 13.5h/tuần → **bỏ phương án thi trước Tết**, quay về kế hoạch tháng 3. Lịch giờ không cần ép (CLAUDE.md quy tắc 5); trọng tâm là **không để trống nhiều ngày liền**: khi học viên quay lại, giao việc nhỏ, dễ bắt đầu (chép chính tả 1 section) để nối lại chuỗi.
