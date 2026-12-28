@@ -25,13 +25,13 @@
 - Người chấm: Claude (học viên đã tự sửa trước đó, bản ghi dưới đây là bản gốc chưa sửa)
 - Band ước lượng: ~6.0 (TA 6 · CC 6.5 · LR 6 · GRA 5.5)
 
-<details><summary>Bài gốc</summary>
-
-> The chart illustrates how many students from four countries applying to European universities between 2004 and 2008.
-> Overall, there was a increase in the proportion of students applying in Japan and USA, with USA witnessing the most dramatic rise, it surpassed the China in 2006 and became the biggest onwards, meanwhile a decline was seen in China and Russia.In addition Russia consistently had the smallest figures throughout the period.
-> The number of applications in USA start at about 13000, after which it experience a consistency growth to approxiate 28000 in 2008. Similarly, the figures for Japan start at about 6000 in 2004, follow by a gradually increase to north of 10 thousand in the final year.
-> About 28000 students from China applied to European universities in 2004, with a significant drop to about 18000 in 2006 and a final drop to 16000 in 2008. The number of student from Russia applied to the country examined 's universities fluctuated in the range from 2000 to 3000, before ending at around 3000.
-</details>
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The chart illustrates how many students from four countries applying to European universities between 2004 and 2008.</p>
+<p>Overall, there was a increase in the proportion of students applying in Japan and USA, with USA witnessing the most dramatic rise, it surpassed the China in 2006 and became the biggest onwards, meanwhile a decline was seen in China and Russia.In addition Russia consistently had the smallest figures throughout the period.</p>
+<p>The number of applications in USA start at about 13000, after which it experience a consistency growth to approxiate 28000 in 2008. Similarly, the figures for Japan start at about 6000 in 2004, follow by a gradually increase to north of 10 thousand in the final year.</p>
+<p>About 28000 students from China applied to European universities in 2004, with a significant drop to about 18000 in 2006 and a final drop to 16000 in 2008. The number of student from Russia applied to the country examined 's universities fluctuated in the range from 2000 to 3000, before ending at around 3000.</p>
+</div>
 
 **Làm tốt**
 - Chia nhóm đúng: khổ 1 = tăng (USA, Japan), khổ 2 = giảm/đi ngang (China, Russia) → đã khắc phục lỗi chia nhóm của bài line trước.

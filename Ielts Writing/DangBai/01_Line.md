@@ -39,21 +39,21 @@
 - Người chấm: Claude. Học viên đã tự sửa; bản sửa (khoảng 2026-11-05) nằm ở `../trash.txt`, chép lại bên dưới.
 - Band ước lượng (bản gốc): ~5.5 (TA 5.5 · CC 6 · LR 5.5 · GRA 5)
 
-<details><summary>Bản gốc</summary>
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The line chart illustrates how much air pollutants from different sources in the UK from 1990 to 2005.</p>
+<p>Overall, there was an decreasing in the total of air pollutants in the UK, which was the result of decreasing in the amount of air pollutants from industry and household, while there was a slightly increase in the air pollutant from transport. In addition, industry consistency had the highest figure throughout the period.</p>
+<p>The amount of air pollutants from all source started at 7 million tonnes at 1990, after which, it expierence a significant decline to 4 million tonnes before ending the period at north of 3 millions tonnes. Similarly, the air pollutants by industry was started at shy of 6 millions tonnes in 1990 and decline to 2 million tonnes at 20025.</p>
+<p>1 million tonnes of emissions was released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase from about 1.2 million tonnes in 1999 to approximately 1.5 million in 2005. Conversely, the figure for household was 1 million tonnes at 1990, with a subsequent fluctuation around 0.6 million tonnes and a final decrease from about 1.8 million tonnes in 1999 to approximately 0.1 million in 2005.</p>
+</div>
 
-> The line chart illustrates how much air pollutants from different sources in the UK from 1990 to 2005.
-> Overall, there was an decreasing in the total of air pollutants in the UK, which was the result of decreasing in the amount of air pollutants from industry and household, while there was a slightly increase in the air pollutant from transport. In addition, industry consistency had the highest figure throughout the period.
-> The amount of air pollutants from all source started at 7 million tonnes at 1990, after which, it expierence a significant decline to 4 million tonnes before ending the period at north of 3 millions tonnes. Similarly, the air pollutants by industry was started at shy of 6 millions tonnes in 1990 and decline to 2 million tonnes at 20025.
-> 1 million tonnes of emissions was released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase from about 1.2 million tonnes in 1999 to approximately 1.5 million in 2005. Conversely, the figure for household was 1 million tonnes at 1990, with a subsequent fluctuation around 0.6 million tonnes and a final decrease from about 1.8 million tonnes in 1999 to approximately 0.1 million in 2005.
-</details>
-
-<details><summary>Bản tự sửa (trash.txt)</summary>
-
-> the line chart illustrates the amount of air pollutants from different sources in the UK between 1990 and 2005.
-> overall, there was a consistent decrease in the total air pollutants in the UK, mainly due to reductions in emissions from industry and households .Conversely, there was a slight increase in air pollutants from transport. Notably, industry consistently had the highest figures among the three factors throughout the period.
-> the amount of air pollutants from all sources started at 7 million tonnes in 1990, after which it experienced a significant decline to 4 million tonnes before ending the period at just over 3 million tonnes. Similarly, the air pollutants from industry started at just under 6 million tonnes in 1990 and declined to 2 million tonnes in 2005
-> 1 million tonnes of emissions were released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase from about 1.2 million tonnes in 1999 to approximately 1.4 million tonnes in 2005. Meanwhile, the air pollutants from households fell gradually from 1 million tonnes in 1990 to about 0.1 million tonnes in 2005, with some minor fluctuations along the way.
-</details>
+<div style="background:#fff3c4;color:#1f1f1f;border-left:5px solid #e0a800;padding:8px 14px;margin:12px 0">
+<b>🟨 BẢN SỬA (học viên tự sửa)</b>
+<p>the line chart illustrates the amount of air pollutants from different sources in the UK between 1990 and 2005.</p>
+<p>overall, there was a consistent decrease in the total air pollutants in the UK, mainly due to reductions in emissions from industry and households .Conversely, there was a slight increase in air pollutants from transport. Notably, industry consistently had the highest figures among the three factors throughout the period.</p>
+<p>the amount of air pollutants from all sources started at 7 million tonnes in 1990, after which it experienced a significant decline to 4 million tonnes before ending the period at just over 3 million tonnes. Similarly, the air pollutants from industry started at just under 6 million tonnes in 1990 and declined to 2 million tonnes in 2005</p>
+<p>1 million tonnes of emissions were released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase from about 1.2 million tonnes in 1999 to approximately 1.4 million tonnes in 2005. Meanwhile, the air pollutants from households fell gradually from 1 million tonnes in 1990 to about 0.1 million tonnes in 2005, with some minor fluctuations along the way.</p>
+</div>
 
 **Làm tốt**: overview đúng (trend chung + industry cao nhất), dùng được 2 công thức body, câu bị động với số liệu, "the figure for household", "Conversely". Bản tự sửa đã sửa được gần hết lỗi ngữ pháp → biết sửa khi có thời gian soát.
 
@@ -71,18 +71,20 @@
 | household: fluctuation around 0.6 … decrease from 1.8 million in 1999 | giảm dần 1 → ~0.15, có nhích lên ~0.65 năm 1999 | **sai dữ liệu** |
 | Bản sửa: không viết hoa, `households .Conversely`, `three factors` | viết hoa, `households. Conversely`, `three sources` | trình bày, từ vựng |
 
+---
+
 ### Bài 2 – nộp 2026-12-01 – Households owning electronic devices (1995–2015)
 - Đề + bài gốc: ![](img/line_electronic-devices_1995-2015.png)
 - Người chấm: Claude (học viên đã tự sửa trước đó)
 - Band ước lượng: ~6.0 (TA 6 · CC 6.5 · LR 6 · GRA 5.5)
 
-<details><summary>Bài gốc</summary>
-
-> The line chart illustrates the percentage of people who owning four types of electronic devices between 1995 and 2015.
-> Overall, the was an increase in four type of electronic devices, with tablet, computer and mobile witnessing the dramatic rise, while MP3 Player increased with lower pace. Notably, Mobile generally had the highest number along the period.
-> The proportion of households owning mobile stood at about 9% in 1995, after which it experienced a sharp growth to 60% in 2000, before ending the period at around 95% in 2015. Similarly, the figure for computer started at just under 10%, then it surpassed Mp3 player in the begin of 2001 to be the second highest figure onward. It finally reached at roughly 92% in 2015.
-> The share of households owning Mp3 player started at approximately 18%, followed by an slow increase to end at around 30% at 2015. Meanwhile, the figure for tablet devices appeared at approximately 1% at 2000, with a gradually rise to about 10% in 2005, and then it grow significantly to 80% at 2015.
-</details>
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The line chart illustrates the percentage of people who owning four types of electronic devices between 1995 and 2015.</p>
+<p>Overall, the was an increase in four type of electronic devices, with tablet, computer and mobile witnessing the dramatic rise, while MP3 Player increased with lower pace. Notably, Mobile generally had the highest number along the period.</p>
+<p>The proportion of households owning mobile stood at about 9% in 1995, after which it experienced a sharp growth to 60% in 2000, before ending the period at around 95% in 2015. Similarly, the figure for computer started at just under 10%, then it surpassed Mp3 player in the begin of 2001 to be the second highest figure onward. It finally reached at roughly 92% in 2015.</p>
+<p>The share of households owning Mp3 player started at approximately 18%, followed by an slow increase to end at around 30% at 2015. Meanwhile, the figure for tablet devices appeared at approximately 1% at 2000, with a gradually rise to about 10% in 2005, and then it grow significantly to 80% at 2015.</p>
+</div>
 
 **Làm tốt**: overview phân biệt được 3 thiết bị tăng mạnh vs MP3 tăng chậm, "generally" (rào đón đúng vì 1995 MP3 cao nhất); paraphrase chủ thể đa dạng (proportion / figure / share); bắt được điểm computer vượt MP3.
 

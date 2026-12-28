@@ -66,14 +66,14 @@
 - Số liệu thật (đọc từ biểu đồ, nữ/nam): day trip ~22/~35 · sports ~130/~140 · visiting friends ~205/~195 · shopping ~280/~190 · work ~210/~335.
 - Học viên viết **2 phương án overview** để so sánh (cố ý, không phải lỗi). Chọn **phương án 2** (2 câu: điểm cao nhất của từng giới + "It is also clear that" giống nhau) vì đúng khung 2 ý của thầy.
 
-<details><summary>Bài gốc</summary>
-
-> The bar chart illustrates the number and the purpose of trips made by each sex in the examined country in 2007.
-> [Overview phương án 1] Overall, there was a similar number in both sex's purpose in day trip, sports/entertainment and visiting friends, while shopping is the main 's purpose for women, man seem to be more interested in travelling to work .
-> [Overview phương án 2] Overall, while men generally enjoyed travelling to work the most, women tended to travel because of shopping. It is also clear that dramatic differences are not seen in the figures for trip's purpose of both sexes in day trip, sports/entertainment and visiting friends
-> About 340 trip, that travelling to work , were made by men in 2007 compared to just above 205 trips of women's counterparts. Dramatic differences were also seen in the number of men and women travel because of shopping, which was about 190 and about 250 in that order.
-> The number of men travel to visit friends was slighly smaller than women, at about 20 and about 30 respectively. Conversely, the figures for sports or entertainment made by man was higher than that of women, which was about 138 and about 127. As for day trip, around 30 man travel by this purpose compared to around 20 of women's one,
-</details>
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The bar chart illustrates the number and the purpose of trips made by each sex in the examined country in 2007.</p>
+<p>[Overview phương án 1] Overall, there was a similar number in both sex's purpose in day trip, sports/entertainment and visiting friends, while shopping is the main 's purpose for women, man seem to be more interested in travelling to work .</p>
+<p>[Overview phương án 2] Overall, while men generally enjoyed travelling to work the most, women tended to travel because of shopping. It is also clear that dramatic differences are not seen in the figures for trip's purpose of both sexes in day trip, sports/entertainment and visiting friends</p>
+<p>About 340 trip, that travelling to work , were made by men in 2007 compared to just above 205 trips of women's counterparts. Dramatic differences were also seen in the number of men and women travel because of shopping, which was about 190 and about 250 in that order.</p>
+<p>The number of men travel to visit friends was slighly smaller than women, at about 20 and about 30 respectively. Conversely, the figures for sports or entertainment made by man was higher than that of women, which was about 138 and about 127. As for day trip, around 30 man travel by this purpose compared to around 20 of women's one,</p>
+</div>
 
 **Làm tốt**
 - Overview (cả 2 phương án) bắt đúng 2 main feature: mỗi giới có mục đích nổi bật riêng (nam: đi làm, nữ: mua sắm) + 3 mục đích còn lại gần bằng nhau. → điểm yếu #11 (khó thấy key feature dạng tĩnh) **làm tốt ở bài đầu**.
@@ -99,14 +99,20 @@
 | slighly | sli**ght**ly | chính tả |
 | work , / …visiting friends (thiếu chấm) / …women's one, | work, / thêm dấu chấm / kết bằng dấu chấm | dấu câu |
 
-**Overview sửa (phương án 2)**: *Overall, men made the most trips for work, whereas shopping was the most common purpose for women. It is also clear that the two sexes made similar numbers of trips for day trips, sports/entertainment and visiting friends.*
+<div style="background:#fff3c4;color:#1f1f1f;border-left:5px solid #e0a800;padding:8px 14px;margin:12px 0">
+<b>🟨 BẢN SỬA (chỉ overview, phương án 2, Claude sửa)</b>
+<p>Overall, men made the most trips for work, whereas shopping was the most common purpose for women. It is also clear that the two sexes made similar numbers of trips for day trips, sports/entertainment and visiting friends.</p>
+</div>
 
-**Body mẫu (giảng viên viết lại, đưa học viên 04/12)**:
-> *The most pronounced difference can be seen when we look at trips to work. While men made about 335 trips for this purpose, the figure for women was only around 210, a gap of roughly 125. Significant differences were also seen in shopping, but the reverse was true: women made approximately 280 shopping trips, nearly 90 more than men (about 190).*
->
-> *Regarding the remaining purposes, the figures for the two sexes were broadly similar. Women made slightly more trips to visit friends than men (about 205 compared to 195), while men made marginally more trips for sports and entertainment, at around 140 and 130 respectively. Day trips were the least common purpose for both groups, with only about 35 trips made by men and a mere 20 or so by women.*
+<div style="background:#d9f2dd;color:#1f1f1f;border-left:5px solid #3c9d56;padding:8px 14px;margin:12px 0">
+<b>🟩 BÀI MẪU (chỉ thân bài, Claude viết 04/12)</b>
+<p>The most pronounced difference can be seen when we look at trips to work. While men made about 335 trips for this purpose, the figure for women was only around 210, a gap of roughly 125. Significant differences were also seen in shopping, but the reverse was true: women made approximately 280 shopping trips, nearly 90 more than men (about 190).</p>
+<p>Regarding the remaining purposes, the figures for the two sexes were broadly similar. Women made slightly more trips to visit friends than men (about 205 compared to 195), while men made marginally more trips for sports and entertainment, at around 140 and 130 respectively. Day trips were the least common purpose for both groups, with only about 35 trips made by men and a mere 20 or so by women.</p>
+</div>
 
 **Rút ra**: dạng tĩnh đã nắm overview + chia khổ. Body còn kiểu "1 câu = 1 con số", chưa nói **chênh bao nhiêu** (nearly 90 more, slightly, marginally) và chưa xếp hạng (the least common for both). Lỗi giờ chuyển sang **số nhiều** (man/men, trip/trips) và **đọc nhầm hàng số liệu** → khi ghi số, chỉ tay vào đúng hàng.
+
+---
 
 ### Bài 2 – nộp 2026-12-28 – Main reasons for migration to/from the UK, 2007 (2 pie tĩnh, 2 items)
 - Đề: YouPass writing-task-1/8799. ![](img/pie-tinh_uk-migration-reasons_2007.png)
@@ -116,13 +122,13 @@
 - Band ước lượng: ~6.0 (TA 6.5 · CC 6.5 · LR 5.5 · GRA 5.5)
 - Số liệu (immigration/emigration): definite job 30/29 · accompany/join 15/13 · other 11/14 · formal study 26/4 · looking for work 12/22 · no reason stated 6/18.
 
-<details><summary>Bài gốc</summary>
-
-> The graph illustrates the main reasons for migration to and from the UK in 2007.
-> Overall, the highest figure in both chart is definite job. The proportion for formal study is the second most high reason in immigration but it is the smallest in emigration.
-> In 2007, definite job was the most reasons for people to migrate to/from the UK (30%/29%). The proportion for accompany/join also similarly in both chart with 15% in immigration and 13% in emigration. Other reason for immigration was 11%, when that figure for emigration is 3% higher.
-> There was a significant difference in the proportion of people migration to/from the UK in 2007 by formal study reason, which is 26% in immigration and 4% in emigration. That difference was also been seen in looking for work reason and no reason stated. Looking for work in immigration was 12% but the figure for that reason in emigration almost double it (22%). The difference even bigger in no reason stated, the percentage in immigration was 6% and the figure in emigration triple it (18%).
-</details>
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The graph illustrates the main reasons for migration to and from the UK in 2007.</p>
+<p>Overall, the highest figure in both chart is definite job. The proportion for formal study is the second most high reason in immigration but it is the smallest in emigration.</p>
+<p>In 2007, definite job was the most reasons for people to migrate to/from the UK (30%/29%). The proportion for accompany/join also similarly in both chart with 15% in immigration and 13% in emigration. Other reason for immigration was 11%, when that figure for emigration is 3% higher.</p>
+<p>There was a significant difference in the proportion of people migration to/from the UK in 2007 by formal study reason, which is 26% in immigration and 4% in emigration. That difference was also been seen in looking for work reason and no reason stated. Looking for work in immigration was 12% but the figure for that reason in emigration almost double it (22%). The difference even bigger in no reason stated, the percentage in immigration was 6% and the figure in emigration triple it (18%).</p>
+</div>
 
 **Làm tốt**
 - **Đúng cả 12 số liệu** (bài 1 sai 2 số).
@@ -144,29 +150,27 @@
 | 11%, **when** that figure | 11%, **while** the figure | từ nối |
 | people migration … by formal study reason | people migrating … **for formal study** | từ loại, giới từ |
 | 3% higher | 3 **percentage points** higher | đơn vị |
-| …no reason stated, the percentage… | …no reason stated**:** the percentage… (hoặc tách câu) | hai câu nối bằng dấu phẩy |
+| …no reason stated, the percentage… | …no reason stated: the percentage… (hoặc tách câu) | hai câu nối bằng dấu phẩy |
 | The graph | The **pie charts** | từ vựng |
 | to/from, 30%/29% | to and from, 30% and 29% respectively | văn phong |
 
-**Bản sửa (giữ ý và bố cục của học viên)**:
-> *The pie charts illustrate the main reasons why people moved to and from the UK in 2007.*
->
-> *Overall, having a definite job was the most common reason in both charts. Formal study, by contrast, was the second most common reason for immigration but the least common for emigration.*
->
-> *Definite jobs accounted for 30% of immigration and 29% of emigration. The figures for accompanying or joining someone were also similar, at 15% and 13% respectively. Other reasons made up 11% of immigration, while the figure for emigration was 3 percentage points higher.*
->
-> *The most pronounced difference can be seen in formal study, which accounted for 26% of immigration but only 4% of emigration. Significant differences were also seen in the two remaining categories, but the reverse was true. Only 12% of immigrants came to look for work, while the figure for emigrants was almost twice as high, at 22%. The gap was even wider for those who stated no reason: 6% of immigration compared to 18% of emigration, three times as much.*
+<div style="background:#fff3c4;color:#1f1f1f;border-left:5px solid #e0a800;padding:8px 14px;margin:12px 0">
+<b>🟨 BẢN SỬA (Claude sửa, giữ ý và bố cục của học viên)</b>
+<p>The pie charts illustrate the main reasons why people moved to and from the UK in 2007.</p>
+<p>Overall, having a definite job was the most common reason in both charts. Formal study, by contrast, was the second most common reason for immigration but the least common for emigration.</p>
+<p>Definite jobs accounted for 30% of immigration and 29% of emigration. The figures for accompanying or joining someone were also similar, at 15% and 13% respectively. Other reasons made up 11% of immigration, while the figure for emigration was 3 percentage points higher.</p>
+<p>The most pronounced difference can be seen in formal study, which accounted for 26% of immigration but only 4% of emigration. Significant differences were also seen in the two remaining categories, but the reverse was true. Only 12% of immigrants came to look for work, while the figure for emigrants was almost twice as high, at 22%. The gap was even wider for those who stated no reason: 6% of immigration compared to 18% of emigration, three times as much.</p>
+</div>
 
 **Rút ra**: ý, số liệu, bố cục đều ổn. Điểm bị giữ lại ở câu: thiếu động từ "was", lẫn is/was, dạng so sánh nhất.
 
-**Bài mẫu tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)**:
-> The pie charts compare the main reasons why people moved to and from the UK in 2007.
->
-> Overall, having a definite job was the leading reason for migration in both directions. The most striking difference was in formal study, which was the second most common reason for coming to the UK but the least common for leaving it.
->
-> Some reasons were almost equally important to both groups. Those with a definite job made up 30% of immigrants and 29% of emigrants, while the figures for accompanying or joining someone were 15% and 13% respectively. Other reasons were also cited by similar proportions, at 11% and 14%.
->
-> The remaining categories showed much wider gaps. Just over a quarter of immigrants (26%) came to study, compared with a mere 4% of those who left. The opposite was true of people looking for work, who accounted for 22% of emigrants but only 12% of immigrants. Similarly, the proportion of emigrants who stated no reason was 18%, three times the figure for immigrants.
+<div style="background:#d9f2dd;color:#1f1f1f;border-left:5px solid #3c9d56;padding:8px 14px;margin:12px 0">
+<b>🟩 BÀI MẪU tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)</b>
+<p>The pie charts compare the main reasons why people moved to and from the UK in 2007.</p>
+<p>Overall, having a definite job was the leading reason for migration in both directions. The most striking difference was in formal study, which was the second most common reason for coming to the UK but the least common for leaving it.</p>
+<p>Some reasons were almost equally important to both groups. Those with a definite job made up 30% of immigrants and 29% of emigrants, while the figures for accompanying or joining someone were 15% and 13% respectively. Other reasons were also cited by similar proportions, at 11% and 14%.</p>
+<p>The remaining categories showed much wider gaps. Just over a quarter of immigrants (26%) came to study, compared with a mere 4% of those who left. The opposite was true of people looking for work, who accounted for 22% of emigrants but only 12% of immigrants. Similarly, the proportion of emigrants who stated no reason was 18%, three times the figure for immigrants.</p>
+</div>
 
 Hơn bài của học viên ở 4 chỗ:
 1. **Câu mở đoạn** nói ngay điểm chung của nhóm: *Some reasons were almost equally important...*

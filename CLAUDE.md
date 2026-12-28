@@ -36,6 +36,8 @@ Khi nhận bài, hỏi (nếu học viên chưa nói): có mở NoteWrite.md khi
 Sau đó luôn:
 1. Lưu ảnh đề vào `Ielts Writing/DangBai/img/<dạng>_<chủ-đề>_<năm>.png`.
 2. Thêm bài vào **mục 6** của file dạng bài tương ứng (`01_Line.md` … `08_Process.md`): chép nguyên bài gốc (không sửa), kèm người chấm, band, điểm tốt, bảng lỗi.
+   - **Màu nền cho bài viết** (học viên yêu cầu ngày 2026-12-28), giống nhau ở mọi bài: 🟥 `BÀI GỐC` (đỏ nhạt `#fde2e1`, viền `#d9534f`) · 🟨 `BẢN SỬA` (vàng nhạt `#fff3c4`, viền `#e0a800`) · 🟩 `BÀI MẪU` (xanh nhạt `#d9f2dd`, viền `#3c9d56`). Chép y khung `<div style=...>` của bài trước trong file `DangBai/`: chữ `color:#1f1f1f` để đọc được cả nền tối, dòng nhãn có ô màu + tên + ai viết (GitHub bỏ màu nền nên phải còn nhãn), mỗi đoạn văn một `<p>`, **không để dòng trống bên trong `<div>`**. Không cho bài viết vào `<details>`.
+   - Giữa hai đề khác nhau trong cùng file có một đường kẻ ngang `---` (chừa dòng trống trước và sau).
 3. Cập nhật `HoSoNangLuc.md`: band theo tiêu chí, bảng điểm yếu (tăng số lần, thêm lỗi mới; 3 bài liên tiếp không lặp thì chuyển "đã khắc phục"), lịch sử bài, mục "Gợi ý ôn tiếp".
 4. Cập nhật `00_TienDo.md`: trạng thái và số bài của dạng đó.
 5. Commit và push.
