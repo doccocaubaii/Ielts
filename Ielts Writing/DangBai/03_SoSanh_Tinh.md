@@ -204,13 +204,14 @@ Hơn bài của học viên ở 4 chỗ:
 **Làm tốt**
 - Tự tìm đúng 2 ý overview: hai nhóm lớn ở cả hai nơi, và technical + professional ở UK gần gấp đôi Ashby. Không nhét số.
 - Cả hai khổ thân bài đều có **câu mở đoạn** nói điểm chung của nhóm (bài di cư UK chưa có đều).
+- Chia nhóm hợp lý: 21/17 và 14/10 cùng chênh 4 điểm, nhưng so theo tỉ lệ thì 21 hơn 17 khoảng 24%, còn 14 hơn 10 tới 40% (học viên tự giải thích; giảng viên lúc đầu chấm nhầm là lỗi, đã bỏ).
 - Khổ 2 gom theo bên nào cao hơn (UK cao hơn, rồi "Conversely" Ashby cao hơn).
 
 **Lỗi chính**
 | Sai | Đúng | Loại |
 |---|---|---|
 | did not have job or work in construction … 18% and 14% | **14% and 16%** (không việc 14, xây dựng 16; viết ngược thứ tự và chép 16 thành 18) | **sai dữ liệu** |
-| personal service 21/17 "almost the same", trong khi unemployed 14/10 "bigger gap" | cùng chênh 4 điểm nên phải chung một nhóm | chia nhóm chưa nhất quán |
+| occupations that were almost the same proportion (có cả personal service 21/17) | occupations with **relatively small differences**; personal service was **slightly more common** in Ashby | câu chữ: 21/17 chưa đến mức "almost the same" (cách chia nhóm thì hợp lý) |
 | the number for UK almost double / professors … almost double the figure | **was** almost double | thiếu động từ (×2) |
 | generally take / which is (×2) / or work in | **made up** / **were**, at … / work**ed** | thì quá khứ |
 | professors | people in **professional work** (*professor* = giáo sư) | sai nghĩa |
@@ -228,18 +229,18 @@ Hơn bài của học viên ở 4 chỗ:
 <b>🟨 BẢN SỬA (Claude sửa, giữ ý và bố cục của học viên)</b>
 <p>The pie charts illustrate the proportion of people aged 23-65 in different jobs in a UK town (Ashby) and in the UK as a whole in 2008.</p>
 <p>Overall, people who worked in personal service or office work made up a large proportion in both charts. However, a striking difference was seen in technical and professional work, where the figures for the UK were almost double those for Ashby.</p>
-<p>Some occupations had fairly similar proportions in both charts. Those in personal service made up 21% in Ashby and 17% in the UK. Similarly, the figures for office work were 18% and 19% respectively. The proportion of people who worked in shops was 14% in Ashby and 13% in the UK.</p>
+<p>Some occupations showed relatively small differences between the two charts. Those in personal service made up 21% in Ashby and 17% in the UK. Similarly, the figures for office work were 18% and 19% respectively. The proportion of people who worked in shops was 14% in Ashby and 13% in the UK.</p>
 <p>The remaining occupations showed bigger gaps. The proportions of people in professional and technical work in the UK were almost double the figures in Ashby, at 14% and 17% compared to 8% and 9%. Conversely, people who did not have a job or worked in construction were more common in Ashby, at 14% and 16% respectively, compared to 10% for both categories in the UK.</p>
 </div>
 
 <div style="background:#d9f2dd;color:#1f1f1f;border-left:5px solid #3c9d56;padding:8px 14px;margin:12px 0">
-<b>🟩 BÀI MẪU tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; theo dàn ý của học viên, chỉ chuyển personal service sang khổ 2)</b>
+<b>🟩 BÀI MẪU tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)</b>
 <p>The pie charts compare the proportions of people aged 23 to 65 in different occupations in Ashby, a town in the UK, and in the country as a whole in 2008.</p>
 <p>Overall, personal service and office work were among the most common occupations in both places. The most striking difference was that technical and professional jobs were far less common in Ashby than in the UK as a whole.</p>
-<p>Two occupations employed almost equal shares of people in both places. Office workers made up 18% of this age group in Ashby and 19% nationwide, while the figures for shop workers were 14% and 13% respectively.</p>
-<p>The remaining categories showed wider gaps. Only 9% of people in Ashby had technical jobs, compared with 17% across the UK, and the pattern was similar for professional work, at 8% and 14%. The opposite was true of construction, which accounted for 16% of people in the town but only 10% nationally. Personal service was also more common in Ashby (21% compared with 17%), as was unemployment, at 14% and 10% respectively.</p>
+<p>Three occupations showed relatively small differences between the two places. Personal service was slightly more common in Ashby, at 21% compared with 17% nationwide. Office workers made up 18% of this age group in the town and 19% across the country, while the figures for shop workers were 14% and 13% respectively.</p>
+<p>The remaining categories showed wider gaps. Only 9% of people in Ashby had technical jobs, compared with 17% across the UK, and the pattern was similar for professional work, at 8% and 14%. The opposite was true of construction, which accounted for 16% of people in the town but only 10% nationally. Unemployment was also higher in Ashby, at 14% compared with 10%.</p>
 </div>
 
 **So với bài di cư UK**: hết hẳn lỗi *both chart*, từ nối *when*, "3% higher"; không còn hai câu nối bằng dấu phẩy. Còn lặp: thiếu *was* trước *almost double*, *which is*. Quay lại: mạo từ, sai số liệu. Mới: từ loại (difference/different, remain/remaining, compare/compared).
 
-**Rút ra**: ý và bố cục tự làm được. Band bị giữ bởi câu chữ và một chỗ chép số. Cụm nên lấy dùng: *was almost double the figure for…* · *The remaining categories showed wider gaps.* · *…, as was unemployment, at 14% and 10% respectively.*
+**Rút ra**: ý và bố cục tự làm được. Band bị giữ bởi câu chữ và một chỗ chép số. Cụm nên lấy dùng: *was almost double the figure for…* · *The remaining categories showed wider gaps.* · *… showed relatively small differences between the two places.*

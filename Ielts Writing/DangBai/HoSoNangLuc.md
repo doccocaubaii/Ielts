@@ -50,7 +50,6 @@ Hiểu bài và bố cục tốt (overview, chia nhóm, nối ý ở mức ~6.5)
 | 15 | Thiếu động từ chính / sai dạng bị động | bài 5: The proportion … also similarly, The difference even bigger, the figure almost double it / triple it, was also been seen; bài 6: the number for UK almost double, … in The Uk almost double the figure | 2/6 (7 lần) | **ƯU TIÊN #1 cùng với #2** – còn đúng 1 mẫu: *was almost double* |
 | 16 | Dạng so sánh nhất | bài 5: the second most high → the second highest; the most reasons → the most common reason | 1/6 (2 lần) | bài 6 không dùng so sánh nhất, chưa kiểm tra được |
 | 17 | Từ loại | bài 6: difference jobs → different; The remain occupations → remaining; compare to → compared to (×2) | 1/6 (4 lần) | mới |
-| 18 | Chia nhóm thân bài chưa nhất quán theo độ chênh | bài 6: 21/17 xếp "gần bằng", 14/10 xếp "chênh nhiều" (cùng 4 điểm) | 1/6 | mới |
 | – | Chia nhóm body không theo xu hướng | | bài bar 2004–08 đã đúng | **đang cải thiện** |
 | – | Không viết hoa | chỉ ở bản sửa trash.txt, bài gốc không mắc | | có thể bỏ qua |
 
