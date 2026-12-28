@@ -125,7 +125,7 @@
 </details>
 
 **Làm tốt**
-- **Đúng cả 12 số liệu**, bài đầu tiên không sai số nào (trong các bài đã chấm từ 12/2026).
+- **Đúng cả 12 số liệu** (bài 1 sai 2 số).
 - Overview đúng 2 ý chính, không nhét số.
 - Chia thân bài theo gần bằng / chênh nhiều, khớp overview.
 - Mỗi câu là 1 phép so sánh (3% higher, almost double, triple, even bigger), tiến bộ rõ so với bài 1 "1 câu = 1 con số".
