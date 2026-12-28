@@ -158,3 +158,23 @@
 > *The most pronounced difference can be seen in formal study, which accounted for 26% of immigration but only 4% of emigration. Significant differences were also seen in the two remaining categories, but the reverse was true. Only 12% of immigrants came to look for work, while the figure for emigrants was almost twice as high, at 22%. The gap was even wider for those who stated no reason: 6% of immigration compared to 18% of emigration, three times as much.*
 
 **Rút ra**: ý, số liệu, bố cục đều ổn. Điểm bị giữ lại ở câu: thiếu động từ "was", lẫn is/was, dạng so sánh nhất.
+
+**Bài mẫu tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)**:
+> The pie charts compare the main reasons why people moved to and from the UK in 2007.
+>
+> Overall, having a definite job was the leading reason for migration in both directions. The most striking difference was in formal study, which was the second most common reason for coming to the UK but the least common for leaving it.
+>
+> Some reasons were almost equally important to both groups. Those with a definite job made up 30% of immigrants and 29% of emigrants, while the figures for accompanying or joining someone were 15% and 13% respectively. Other reasons were also cited by similar proportions, at 11% and 14%.
+>
+> The remaining categories showed much wider gaps. Just over a quarter of immigrants (26%) came to study, compared with a mere 4% of those who left. The opposite was true of people looking for work, who accounted for 22% of emigrants but only 12% of immigrants. Similarly, the proportion of emigrants who stated no reason was 18%, three times the figure for immigrants.
+
+Hơn bài của học viên ở 4 chỗ:
+1. **Câu mở đoạn** nói ngay điểm chung của nhóm: *Some reasons were almost equally important...*
+2. **Chủ ngữ là con người** (*immigrants, emigrants*), nên đỡ lặp *reason, figure*.
+3. **Nhiều cách nói số**: *made up, accounted for, just over a quarter, a mere 4%, three times the figure*.
+4. **Một câu so sánh luôn hai bên**, không tách thành hai câu.
+
+3 cụm nên lấy dùng cho bài sau (không học thuộc cả bài):
+- *The most striking difference was in...*
+- *..., compared with a mere 4% of...*
+- *The opposite was true of...*
