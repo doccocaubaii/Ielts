@@ -236,10 +236,16 @@ Hơn bài của học viên ở 4 chỗ:
 <div style="background:#d9f2dd;color:#1f1f1f;border-left:5px solid #3c9d56;padding:8px 14px;margin:12px 0">
 <b>🟩 BÀI MẪU tầm band 8 (Claude viết ngày 2026-12-28, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)</b>
 <p>The pie charts compare the proportions of people aged 23 to 65 in different occupations in Ashby, a town in the UK, and in the country as a whole in 2008.</p>
-<p>Overall, personal service and office work were among the most common occupations in both places. The most striking difference was that technical and professional jobs were far less common in Ashby than in the UK as a whole.</p>
+<p>Overall, while personal service and office work were among the leading occupations in both places, the former ranked first in Ashby and the latter nationwide. More strikingly, Ashby had far smaller proportions of technical and professional workers, but relatively more people in construction or out of work.</p>
 <p>Three occupations showed relatively small differences between the two places. Personal service was slightly more common in Ashby, at 21% compared with 17% nationwide. Office workers made up 18% of this age group in the town and 19% across the country, while the figures for shop workers were 14% and 13% respectively.</p>
-<p>The remaining categories showed wider gaps. Only 9% of people in Ashby had technical jobs, compared with 17% across the UK, and the pattern was similar for professional work, at 8% and 14%. The opposite was true of construction, which accounted for 16% of people in the town but only 10% nationally. Unemployment was also higher in Ashby, at 14% compared with 10%.</p>
+<p>The remaining categories showed wider gaps. The gap was widest in technical work, which employed 17% of people across the UK but only 9% in Ashby, and the pattern was similar for professional work, at 14% and 8% respectively. The opposite was true of construction, which accounted for 16% of people in the town but only 10% nationally. Unemployment was also higher in Ashby, at 14% compared with 10%.</p>
 </div>
+
+**Thiếu gì so với 8.0**
+1. **Overview thiếu thứ hạng**: cái nào đứng nhất ở đâu (Ashby: personal service, UK: office work), thay cho *take a decent amount*.
+2. **Overview thiếu chiều ngược lại**: mới nói UK cao hơn ở technical/professional, chưa nói Ashby cao hơn ở xây dựng và thất nghiệp. Ý này đã có sẵn trong thân bài, chỉ chưa đưa lên overview.
+3. **Thân bài chưa chỉ ra chỗ chênh nhất**: technical work (17% và 9%), nên tách ra nói riêng.
+4. **Nối ý trong một câu**: *while…, the former…, the latter…*; *…, which employed 17%… but only 9%…*
 
 **So với bài di cư UK**: hết hẳn lỗi *both chart*, từ nối *when*, "3% higher"; không còn hai câu nối bằng dấu phẩy. Còn lặp: thiếu *was* trước *almost double*, *which is*. Quay lại: mạo từ, sai số liệu. Mới: từ loại (difference/different, remain/remaining, compare/compared).
 
