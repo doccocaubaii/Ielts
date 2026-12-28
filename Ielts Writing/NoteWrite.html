@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Note Writing Task 1</title>
 <meta name="claude:search" content="Sổ tay IELTS Writing Task 1 bằng tiếng Việt. Người học bấm vào dạng bài đang gặp (theo thời gian, không đổi theo thời gian, tương lai, mixed, map, process) thì chỉ hiện khung 4 đoạn, câu mẫu, từ vựng và slide của dạng đó. Giao diện trắng, mực tím, bút đỏ. Còn gọi là NoteWrite, cheat sheet Task 1.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,500&display=swap" media="print" onload="this.media='all'">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#17131f);--ink:light-dark(#1d1629,#ece7f5);--dim:light-dark(#5d546d,#aba1bd);--line:light-dark(#d9d2e6,#3a3249);--violet:light-dark(#4a2391,#4a2391);--en:light-dark(#4a2391,#c3a8ff);--red:light-dark(#d3202f,#ff6b74);--mark:light-dark(#fff3b0,#43391a);--field:light-dark(#f3eefb,#211a2e)}
+:root{--bg:#fff;--ink:#1d1629;--dim:#5d546d;--line:#d9d2e6;--violet:#4a2391;--en:#4a2391;--red:#d3202f;--mark:#fff3b0;--field:#f3eefb}
+@supports(color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#fff,#17131f);--ink:light-dark(#1d1629,#ece7f5);--dim:light-dark(#5d546d,#aba1bd);--line:light-dark(#d9d2e6,#3a3249);--violet:light-dark(#4a2391,#4a2391);--en:light-dark(#4a2391,#c3a8ff);--red:light-dark(#d3202f,#ff6b74);--mark:light-dark(#fff3b0,#43391a);--field:light-dark(#f3eefb,#211a2e)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif;overflow-x:clip}
@@ -70,6 +71,7 @@ dialog button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border
 <nav aria-label="Dạng bài"></nav>
 <header></header>
 <main>
+<noscript><p class="note">Trang này cần JavaScript để lọc theo dạng. Hãy mở file bằng Chrome hoặc Edge, đừng mở bằng khung xem trước.</p></noscript>
 <div id="frames"></div>
 <div class="cards"><section class="frame-block" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Khung 4 đoạn</h2>
 <ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề</p><p class="say"><em lang="en">The line graph illustrates how much / how many ... between ... and ...</em></p></li><li><h3>Overview</h3><p>Trend chung + cái to nhất, không ghi số</p><p class="say"><em lang="en">Overall, there was an increase in ..., with X witnessing the most dramatic rise, while ... In addition, Y had the highest figures throughout the period.</em></p></li><li><h3>Thân bài 1</h3><p>Nhóm cùng xu hướng, ví dụ nhóm tăng</p><p class="say"><em lang="en">The number of X started at ..., after which it experienced a rise to ... in ..., before ending the period at ... Similarly, the figure for Y ...</em></p></li><li><h3>Thân bài 2</h3><p>Nhóm còn lại, ví dụ nhóm giảm</p><p class="say"><em lang="en">[Số liệu] ..., with a subsequent decrease and a final drop to ... Conversely, the figure for Z ...</em></p></li></ol></section>
@@ -194,8 +196,8 @@ const types=$$('#types .intro').map(e=>({id:e.dataset.type,title:e.dataset.title
 const blocks=$$('main section');
 blocks.forEach(b=>{if(b.innerText.length>1100||b.querySelector('.slides'))b.classList.add('long')});
 $('nav').innerHTML='<a href="#chon-dang">Chọn dạng</a>'+types.map(t=>`<a href="#${t.id}">${t.title.split(':')[0]}</a>`).join('');
-function show(){
-  const t=types.find(t=>t.id===location.hash.slice(1)),id=t?t.id:'chung';
+function show(want){
+  const t=types.find(t=>t.id===want),id=t?t.id:'chung';
   $('header').innerHTML=t?`<div class="type"><div><h1>${t.title}</h1>${t.html}</div>${svg(t.id)}</div>`
     :`<h1>Đề bạn gặp là dạng nào?</h1><div class="pick">${types.map(t=>`<a href="#${t.id}">${svg(t.id)}<span><b>${t.title}</b><span>${(art[t.id]||[''])[0]}</span></span></a>`).join('')}</div>`;
   // Mục riêng của dạng lên trước, mục dùng chung theo sau.
@@ -216,8 +218,19 @@ document.addEventListener('click',e=>{
   if(s){box.querySelector('img').src=s.querySelector('img').src;box.querySelector('img').alt=box.querySelector('span').textContent=s.innerText;box.showModal()}
   else if(e.target===box)box.close();
 });
-addEventListener('hashchange',show);
-show();
+const fromHash=()=>show(location.hash.slice(1));
+// Tự đổi trang khi bấm, không phụ thuộc vào địa chỉ: khung xem trước thường chặn #.
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();
+  const id=a.getAttribute('href').slice(1);
+  try{history.pushState(null,'','#'+id)}catch{}
+  show(id);
+});
+addEventListener('hashchange',fromHash);
+addEventListener('popstate',fromHash);
+fromHash();
 }
 </script>
 </body>
