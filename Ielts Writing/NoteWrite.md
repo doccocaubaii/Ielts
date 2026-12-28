@@ -157,11 +157,16 @@ Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các m�
 - Chuyển sang mục khác: *Regarding ...*, *With regard to ...*, *As for ...*
 
 ### Từ hay dùng
-- Chiếm bao nhiêu: *account for, make up, constitute*. Đổi qua lại 2–3 cách, đừng câu nào cũng *accounted for*.
 - Phần lớn, phần nhỏ: *the majority of, only a small percentage of, a mere 3%*
 - Phân số: *a quarter, a third, half, three-quarters*
 - Dùng *differ / difference*, **không dùng** *change, increase, decrease* vì không có gì thay đổi theo thời gian.
-- Thì: có năm trong quá khứ thì **quá khứ đơn**. Không ghi năm thì **hiện tại đơn**.
+
+### Mục "Other"
+*Other* là tên một mục có sẵn trong biểu đồ, viết như mọi mục khác.
+
+- Viết rõ đó là tên mục: *The "other" category was also similar, at 11% and 14% respectively.* Đừng viết *Other reasons* khi chưa kể hết, người đọc dễ hiểu thành "tất cả lý do còn lại".
+- Để **cuối đoạn**, ở đoạn nào hợp số liệu thì xếp vào đoạn đó.
+- Nửa câu là đủ. Không đưa vào overview, trừ khi nó là mục lớn nhất.
 
 ### Các biến thể
 - **Tiêu chuẩn, 2 đối tượng để so:** theo đúng khung trên.
@@ -355,6 +360,53 @@ Xem đề đếm bằng gì rồi chọn đúng nhóm.
 ![Danh từ đếm được](slide/paraphrase_dem-duoc.png)
 ![Danh từ không đếm được](slide/paraphrase_khong-dem-duoc.png)
 ![Phần trăm](slide/paraphrase_phan-tram.png)
+
+## Từ nên thuộc trước
+<!-- dùng cho: thoi-gian, khong-doi, mixed -->
+Hay lặp *the figure was* thì đổi sang mấy từ này.
+
+| Từ | Nghĩa | Ví dụ và lưu ý |
+|---|---|---|
+| **account for** | chiếm | *Formal study accounted for 26% of immigration.* |
+| **make up** | chiếm | *Students made up 26% of immigrants.* Không có *for* đằng sau. Trang trọng hơn: *constitute*. |
+| **respectively** | lần lượt là | *The figures were 15% and 13%, respectively.* Để cuối câu, thứ tự số khớp với thứ tự đã nhắc trước đó. |
+| **striking** | nổi bật | *The most striking difference was in ...* Hợp cho overview, 1 lần mỗi bài. |
+| **a mere** | chỉ vỏn vẹn | *a mere 4%*. Chỉ dùng với số rất nhỏ, chưa quen thì viết *only 4%*. |
+
+Đổi qua lại 2–3 cách, đừng câu nào cũng *accounted for*. Từ *cite* (nêu ra lý do) ít gặp, chưa cần học.
+
+## Dùng thì nào
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
+Nhìn **chủ ngữ** của câu.
+
+| Chủ ngữ | Thì | Ví dụ |
+|---|---|---|
+| Cái biểu đồ (*chart, graph, table*), thường chỉ ở mở bài | Hiện tại | *The pie charts show / illustrate ...* |
+| Lý do, con số, con người: đề có năm quá khứ | Quá khứ | *Definite job was the most common reason. 26% of immigrants came to study.* |
+| Như trên, đề không ghi năm | Hiện tại | *Food is the largest expense.* |
+| Như trên, năm tương lai | *is predicted to / will* | *The figure is predicted to rise.* |
+
+Giống xem ảnh cũ: "Tấm ảnh này **cho thấy** hồi đó tôi **gầy**". Từ overview trở xuống, đề có năm quá khứ thì dùng quá khứ hết.
+
+## Đừng nối hai câu bằng dấu phẩy
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed, map, process -->
+Hai bên dấu phẩy đều đủ chủ ngữ và động từ thì dấu phẩy một mình không nối được (lỗi *comma splice*). Có 4 cách sửa:
+
+1. **Dấu chấm:** *Immigration was 26%. Emigration was only 4%.*
+2. **Dấu phẩy + and / but / so:** *Immigration was 26%, but emigration was only 4%.*
+3. **while / whereas:** *Immigration was 26%, while emigration was only 4%.*
+4. **Bỏ động từ ở vế sau,** gọn nhất và hay dùng trong Task 1: *The biggest difference was in formal study, at 26% and 4% respectively.*
+
+- **Mẹo kiểm tra:** che từng bên dấu phẩy. Cả hai bên đứng một mình đều thành câu mà không có từ nối thì phải sửa.
+- *However* **không** nối được như *but*, phải tách câu: *Immigration was 26%. However, emigration was only 4%.*
+
+## Khi nào dùng by contrast
+<!-- dùng cho: thoi-gian, khong-doi, mixed -->
+Trước khi viết, tự hỏi "cái gì trái với cái gì?".
+
+- Trả lời được ngay thì dùng: *Immigration was 26%. By contrast, emigration was only 4%.*
+- Phải nghĩ lâu thì bỏ đi. Không có từ nối vẫn tốt hơn từ nối gượng.
+- Trong overview, nói thẳng *the biggest difference* thì rõ hơn: *Overall, having a definite job was the most common reason in both charts. However, the biggest difference was in formal study, which was the second most common reason for immigration but the least common for emigration.*
 
 ## Nói số xấp xỉ
 <!-- dùng cho: thoi-gian, khong-doi, tuong-lai, mixed -->
