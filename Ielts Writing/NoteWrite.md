@@ -375,6 +375,16 @@ Hay lặp *the figure was* thì đổi sang mấy từ này.
 
 Đổi qua lại 2–3 cách, đừng câu nào cũng *accounted for*. Từ *cite* (nêu ra lý do) ít gặp, chưa cần học.
 
+**account for khác make up:** nghĩa như nhau nên đổi qua lại được. *Account for* luôn có *for*, trang trọng hơn một chút, hợp với mọi thứ (lý do, khoản chi, nhóm người). *Make up* không có *for*, hợp nhất với nhóm người, thành phần.
+
+**3 hạn chế của cả hai:**
+
+1. **Chỉ dùng cho phần trong một tổng.** Phải trả lời được "chiếm 26% của cái gì?": *Students accounted for 26% of immigrants.* Sai: *The price accounted for $50*, chỗ này dùng *was*.
+2. **Chủ ngữ là tên hạng mục, không phải con số.** Sai: *The figure for study accounted for 26%.* Đúng: *Study accounted for 26% ...* hoặc *The figure for study was 26%.*
+3. **Không viết dạng tiếp diễn** *was accounting for*.
+
+Mẹo: mở câu bằng tên hạng mục thì *accounted for / made up*, mở câu bằng *the figure* thì *was*.
+
 ## Dùng thì nào
 <!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
 Nhìn **chủ ngữ** của câu.
