@@ -111,7 +111,7 @@
 ### Bài 2 – nộp 2026-12-28 – Main reasons for migration to/from the UK, 2007 (2 pie tĩnh, 2 items)
 - Đề: YouPass writing-task-1/8799. ![](img/pie-tinh_uk-migration-reasons_2007.png)
 - Đã xem trước: video 11, 12, 13 (chưa xem 14).
-- **Điều kiện: CÓ TRỢ GIÚP, không bấm giờ.** Bài đầu tiên sau thời gian dài không viết. Ý và số liệu được giảng viên đưa trước; học viên tự tìm 2 ý overview và tự chia nhóm thân bài. Mở note hay không: _chờ học viên báo_. → Không so thẳng band này với bài tự làm.
+- **Điều kiện: CÓ TRỢ GIÚP, không bấm giờ.** Bài đầu tiên sau thời gian dài không viết. Ý và số liệu được giảng viên đưa trước; học viên tự tìm 2 ý overview và tự chia nhóm thân bài. Mở note: coi là có (học viên nói "cứ coi là có", không chắc hẳn). → Không so thẳng band này với bài tự làm.
 - Người chấm: Claude
 - Band ước lượng: ~6.0 (TA 6.5 · CC 6.5 · LR 5.5 · GRA 5.5)
 - Số liệu (immigration/emigration): definite job 30/29 · accompany/join 15/13 · other 11/14 · formal study 26/4 · looking for work 12/22 · no reason stated 6/18.

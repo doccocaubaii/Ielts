@@ -66,7 +66,7 @@ Chi tiết: [00_TienDo.md](00_TienDo.md).
 | 2026-12-01 | Bar (thời gian) | Applicants to European universities 2004–08 | Claude | ~6.0 | tính từ/trạng từ, -ed, sai trend Russia, proportion |
 | 2026-12-01 | Line | Households owning electronic devices 1995–2015 | Claude | ~6.0 | people vs households, a/an, at+năm, sót tablet |
 | 2026-12-04 | Bar tĩnh (2 items) | Trips by men and women, Europe 2007 | Claude | ~6.0 | số nhiều man/men, thì hiện tại, sai 2 số liệu (shopping, visiting friends). Điều kiện: chờ học viên báo (note? phút?) |
-| 2026-12-28 | Pie tĩnh (2 pie, 2 items) | Reasons for migration to/from the UK 2007 (YouPass 8799) | Claude | ~6.0 | thiếu động từ was, lẫn is/was, so sánh nhất, số nhiều chart/reason. Điều kiện: **có trợ giúp** (ý + số liệu đưa trước, tự tìm overview và tự chia nhóm), không bấm giờ; note: chờ báo |
+| 2026-12-28 | Pie tĩnh (2 pie, 2 items) | Reasons for migration to/from the UK 2007 (YouPass 8799) | Claude | ~6.0 | thiếu động từ was, lẫn is/was, so sánh nhất, số nhiều chart/reason. Điều kiện: **có trợ giúp** (ý + số liệu đưa trước, tự tìm overview và tự chia nhóm), không bấm giờ; mở note (học viên: "cứ coi là có") |
 
 ## Gợi ý ôn tiếp (dùng để trả lời "giờ cần ôn gì?")
 0. **Từ bài 28/12, soát trước tiên**: câu nào cũng phải có động từ chính, và đề có năm quá khứ thì mọi is/are → was/were (#2, #15). Xem lại video 3. Bài tiếp theo: pie 7615 (Ashby), học viên tự lập dàn ý, rồi 1 bài tự làm hoàn toàn.
