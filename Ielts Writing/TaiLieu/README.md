@@ -29,8 +29,8 @@ Cập nhật cột "Đã xem" mỗi khi học viên báo đã xem.
 |---|---|---|---|
 | 1 | Các loại bài ở Task 1 | tổng quan | ✅ |
 | 2 | Dạng thay đổi theo thời gian: Task Achievement | 01, 02, 04 | ✅ |
-| 3 | Grammar + Coherence and Cohesion | chung (NoteWrite mục 6) | ✅ |
-| 4 | Vocabulary | chung (NoteWrite Words) | ✅ |
+| 3 | Grammar + Coherence and Cohesion | chung (NoteWrite, phần 2) | ✅ |
+| 4 | Vocabulary | chung (NoteWrite, các mục "Từ ...") | ✅ |
 | 5 | Theo thời gian: 4 categories | 01, 02 | ✅ |
 | 6 | Theo thời gian: 5+ categories | 01, 02, 04 | ✅ |
 | 7 | Theo thời gian: dưới 4 categories | 01, 02 | ❌ |

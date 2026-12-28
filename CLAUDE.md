@@ -63,8 +63,9 @@ Học viên học theo một thầy cụ thể. Tài liệu nằm ở `Ielts Wri
 - **Lỗi ngữ pháp dùng chung**: Task 2 và Speaking cũng phải đọc bảng điểm yếu ngữ pháp trong `Ielts Writing/DangBai/HoSoNangLuc.md`. Lỗi nào gặp lại ở kỹ năng khác thì tăng số lần ở đó.
 
 ## Cấu trúc thư mục
-- `Ielts Writing/NoteWrite.md`: note lý thuyết **của học viên**. Không sửa trừ khi được nhờ.
-- `Ielts Writing/*.png`: ảnh slide bài giảng (dạng line/bar theo thời gian).
+- `Ielts Writing/NoteWrite.md`: note lý thuyết **của học viên**, xếp theo dạng bài (sắp xếp lại ngày 2026-12-28). Không sửa trừ khi được nhờ.
+- `Ielts Writing/NoteWrite.html`: bản bấm chọn từng dạng, **sinh ra từ NoteWrite.md, không sửa tay**. Sau mỗi lần sửa NoteWrite.md thì chạy `python tao_html.py` trong `Ielts Writing/` rồi commit cả hai. Giao diện nằm ở `tao_html_mau.html`.
+- `Ielts Writing/slide/`: ảnh slide bài giảng.
 - `Ielts Writing/DangBai/`: note của giảng viên.
   - `00_TienDo.md`: bản đồ các dạng và tiến độ
   - `01_Line.md` … `08_Process.md`: mỗi dạng 1 file, khung 6 mục (Nhận diện, Main features, Chia khổ, Câu mẫu, Từ vựng riêng, Bài đã làm)

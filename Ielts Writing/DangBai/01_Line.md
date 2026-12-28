@@ -1,6 +1,6 @@
 # 01 – Line graph (thay đổi theo thời gian) ✅
 
-> Lý thuyết chính đã có trong [NoteWrite.md](../NoteWrite.md) mục 3–6 + Words. File này chỉ ghi phần *riêng* và các bài đã làm.
+> Lý thuyết chính đã có trong [NoteWrite.md](../NoteWrite.md) (dạng "Thay đổi theo thời gian"). File này chỉ ghi phần *riêng* và các bài đã làm.
 
 ## 1. Nhận diện
 - Trục ngang là năm/tháng → có xu hướng. Đề hay dùng: *shows changes in…, from 1990 to 2005*.
@@ -15,7 +15,7 @@
 - Nếu có đường "total": total đi cùng các đường cùng xu hướng với nó.
 
 ## 4. Câu mẫu
-→ Dùng công thức khổ 1 / khổ 2 trong NoteWrite mục 5–6.
+→ Dùng công thức khổ 1 / khổ 2 trong NoteWrite, dạng "Thay đổi theo thời gian".
 - Thêm: *"X overtook Y in 1998 to become the largest source"* – khi 2 đường cắt nhau.
 
 **Câu của thầy, trích từ bài mẫu** ([TaiLieu/BaiMau_Task1.pdf](../TaiLieu/BaiMau_Task1.pdf) trang 1–4, dùng được cho cả line, bar và table theo thời gian):

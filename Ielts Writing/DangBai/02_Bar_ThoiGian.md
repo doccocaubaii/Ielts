@@ -1,6 +1,6 @@
 # 02 – Bar chart theo thời gian ✅
 
-> Đã học qua ảnh: [bar_intro](../bar_intro.png), [bar_overview](../bar_overview.png), [bar_kho_1](../bar_kho_1.png), [bar_kho_2](../bar_kho_2.png) (đề: % chi tiêu chính phủ cho giao thông, 4 nước, 1990–2005). Đã làm 1 bài.
+> Đã học qua ảnh: [bar_intro](../slide/bar_intro.png), [bar_overview](../slide/bar_overview.png), [bar_kho_1](../slide/bar_body-1.png), [bar_kho_2](../slide/bar_body-2.png) (đề: % chi tiêu chính phủ cho giao thông, 4 nước, 1990–2005). Đã làm 1 bài.
 
 ## 1. Nhận diện
 - Cột được nhóm theo năm (mỗi màu = 1 năm) hoặc trục ngang là năm. Viết y như line graph.

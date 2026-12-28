@@ -11,7 +11,7 @@
 - Khó nhất: **chọn số**. Không được chép hết bảng → mỗi hàng chỉ lấy điểm đầu, điểm cuối và điểm đặc biệt (đỉnh/đáy).
 
 ## 4. Câu mẫu
-- Dùng công thức line graph (NoteWrite mục 5).
+- Dùng công thức line graph (NoteWrite, dạng "Thay đổi theo thời gian").
 - *"The table gives information about…"* (table thì hay dùng *gives information about* / *provides data on*).
 
 ## 5. Từ vựng riêng

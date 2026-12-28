@@ -1,125 +1,368 @@
-Task 1:
-Tài liệu: https://drive.google.com/drive/folders/1-6MdKBmQPc521q8cT4vso_pyVjh_4ebu
-# 1.Các yếu tố chính cần có:
- - viết tối thiểu 150 từ, nên viết hơn 180-200,220 từ
- - Tách thành 4 khổ: intro, overview, thân bài, thân bài.
- - main feature là gì:
-   + số liệu lớn nhất, nhỏ nhất
-   + thay đổi nhiều nhất
-   + không thay đổi
-   + cùng patterns
-   + opposite patterns
-    
+# Note Writing Task 1
 
-# 2.Các dạng:
- ## 2.1 dạng thay đổi theo thời gian (tiêu chuẩn có 4 catagories/ rất nhiều info/ rất ít info/ tương lai/ tổng )
- ## 2.2 dạng không thay đổi theo thời gian ( tiêu chuẩn có 2 catogories/ rất nhiều thông tin)
- ## 2.3 mixed
- ## 2.4 maps(1 map/2 map): 1 map hiếm và khó viết. 2 map là 95% gặp và dễ nhất trong các loại
- ## 2.5 process- nutural process/manufacturing process
- ## 2.6 describe how ít work. 
- ## 2.7 super odd questions
+Mở file `NoteWrite.html` rồi bấm vào dạng đang gặp, nó chỉ hiện phần liên quan đến dạng đó.
+Tài liệu của thầy: [Google Drive](https://drive.google.com/drive/folders/1-6MdKBmQPc521q8cT4vso_pyVjh_4ebu)
 
-6-8 cấu trúc là có thể cân đc hết
+<!-- Muốn sửa note thì sửa file này, rồi chạy "python tao_html.py" để cập nhật NoteWrite.html.
+     Dòng "dạng:" là tên của từng dạng, dòng "dùng cho:" cho biết phần đó hiện ở dạng nào. -->
 
-# 3 Cách viết intro
- Đơn giản là diễn giải lại thôi. Nó dùng từ a thì mình sẽ dùng từ b hoặc ngược lại.
-  graph <=> chart 
-  illustrates <=> compares | Show
-Nhiệm vụ của intro là giới thiệu cái chart đấy về cái gì, thì mình paraphase  lại cái đề bài là đc.
+---
 
-# 4 các viết overview
- - nếu có thay đổi theo thời gian thì cần nhận biết trend chung của đề bài, sau đó nói về diffentces.Differences là to, bé. trend là có tăng chung, giảm chung hay remain stable
- - no changes thì nói về sự khác biệt, to bé, giống khác.
+# Phần 1. Từng dạng bài
 
-over view: there was an increase in  ..., (with.. witnessing the most dramatic rise), while  (S + V if there is another trend). In addition(notably), ... highest figures ... throughout the period.
-Thường ở câu in addition, ... có cái số liệu to nhất là oke rồi, nếu k có to nhất thì đề cập thằng nhỏ nhất.
+## Thay đổi theo thời gian
+<!-- dạng: thoi-gian -->
+Line, bar hoặc table có **từ 2 mốc năm trở lên**. Viết về xu hướng: tăng, giảm, đi ngang.
 
-# 5 cách viết khổ thân bài:
-2 thằng này sẽ viết ở đầu của mỗi một khổ thân bài. vì ở đầu mỗi một khổ thân bài mình phải paraphase thì nó mới gắn kết.
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Viết lại đề | *The line graph illustrates how much / how many ... between ... and ...* |
+| Overview | Trend chung + cái to nhất, không ghi số | *Overall, there was an increase in ..., with X witnessing the most dramatic rise, while ... In addition, Y had the highest figures throughout the period.* |
+| Thân bài 1 | Nhóm cùng xu hướng, ví dụ nhóm tăng | *The number of X started at ..., after which it experienced a rise to ... in ..., before ending the period at ... Similarly, the figure for Y ...* |
+| Thân bài 2 | Nhóm còn lại, ví dụ nhóm giảm | *[Số liệu] ..., with a subsequent decrease and a final drop to ... Conversely, the figure for Z ...* |
 
-khổ 1:
-  *** the number/proportion/ amount of/ total of... (started/stood) at ..., after which it experienced a rise / growth/decline to ... in ..., before ending the period at ...
+### Overview
+- Nhìn trend chung trước (tăng chung, giảm chung hay ổn định), sau đó mới nói khác biệt to, bé.
+- Vế *while* chỉ thêm khi có một trend khác.
+- Câu *In addition / Notably* có cái số to nhất là đủ. Không có cái nào to nhất rõ ràng thì nói cái nhỏ nhất.
+- Có dao động thì thêm *despite some fluctuations*.
+- Hai đường cắt nhau thì nên nhắc: *X was surpassed by Y in the last year of the period.*
 
- rise / growth/decline to ... in ... ở những thằng thay đổi mạnh thôi. sau đó là đến cuối luôn. before ... . 
- sau đó dùng "the figures". khi mà dùng the figures ấy, thì nó sẽ refer ngược lại đến cái từ "the number/proportion/ amount of..." làm tăng tính gắn kết.
+### Câu cho thân bài
+Đầu mỗi đoạn phải paraphrase lại chủ thể thì bài mới gắn kết.
 
-// no changes: cứ to nhất chiến trước, sau đó xem các pattern của nó như nào rồi xem tương tự hoặc ngược lại
+- **Câu 1, mở đoạn 1:** *The number / proportion / amount of ... started (stood) at ..., after which it experienced a rise / growth / decline to ... in ..., before ending the period at ...* Phần *rise / decline to ... in ...* chỉ dùng cho cái thay đổi mạnh, còn lại nhảy luôn đến cuối.
+- **Câu 2, mở đoạn 2 bằng số liệu:** *[Số liệu] ..., with a subsequent increase / decrease / levelling off / fluctuation and a final ...* Ví dụ: *Approximately 22% of the Italian national budget was spent on ..., with subsequent fluctuations and a final decline from 24% in 2000 to about 19% in 2005.*
+- **Câu 3, dự phòng khi 2 câu trên chưa nói hết số liệu:** *The number / proportion / amount of ... was at ..., followed by a slow / significant increase / decrease to ... and a final drop to ...*
 
+Sau câu mở đoạn thì dùng *the figure for ...*, nó trỏ ngược lại *the number / proportion / amount of ...* nên tăng tính gắn kết:
 
-khổ 2:  
-*** Data ..., with a subsequent increase /decrease/ levelling off/ fluctuation... and a final...
+- *The figure for ... + V, and (but) + V*
+- *The figure for ... saw similar / opposite changes, V-ing ...*
+- *Similar / opposite changes can be seen in the figure for ..., which ...*
+- *The figure for ... + thay đổi, ending at / reaching ...*
+- Đoạn cùng xu hướng thì nối bằng *Similarly*, ngược xu hướng thì *Conversely*.
 
-*** the number/ proportion/ amount of.. was at  ... (or change...), followed by an slow/ significant increase/ decrease to ... (cái này là để dự phòng khi có lúc bí quá. 2 câu trên là chưa đủ nói hết số liệu )
-and final drop to...
+### Các biến thể
+- **Tiêu chuẩn, 4 đối tượng:** theo đúng khung trên.
+- **Rất nhiều thông tin (table, 5 đối tượng trở lên):** đừng chép hết số. Mỗi đối tượng lấy điểm đầu, điểm cuối và đỉnh hoặc đáy.
+- **Rất ít thông tin (dưới 4 đối tượng):** chưa học, video 7.
+- **Có "total":** xếp total cùng đoạn với các đối tượng cùng xu hướng với nó.
+- **Chỉ có 2 mốc năm (2 pie 1958 và 2008):** vẫn là dạng này, viết kiểu *changed from ... to ...* Học kỹ ở video 8.
+- **Có năm tương lai:** xem dạng Dự đoán tương lai.
 
- 
-# 6 grammar + cohenrence and cohesion
- 
- 
- - The figues for ... + V, and(but) + V
- - similar/opposite changes can be seen in the figure(s) for .., which ...(nếu mà có thay đổi giống nhau hoặc cùng nhau thì có thể dùng cấu trúc này)
- - the figues for  ... saw similar / opposite changes, V-ing
- - the figues for .. + change, ending/reaching ....
- 
- paraphrasing:
- - N đếm được => the number of As/ A numbers/ how many S + V/ the figure/data../synonym/that - who
-                 the number of tourists=tourist numbers= the number of travelers = the number of people traveling to.../ how many people  traveled to ...
- 		500 people traveled to Vietnam...
+### Từ chỉ xu hướng
+<!-- dùng cho: thoi-gian, tuong-lai, mixed -->
+| Ý | Từ |
+|---|---|
+| Tăng | *increase, grow, rise* (quá khứ: *increased, grew, rose*) |
+| Giảm | *decrease, drop, decline, fall* (quá khứ: *decreased, dropped, declined, fell*) |
+| Dao động | *a fluctuation, fluctuate in the range from ... to ..., hover around ...* |
+| Đi ngang | *remain unchanged / stable, level off* (danh từ: *a levelling off*) |
+| Đỉnh | *reach a peak of = peak at = reach / hit a high of* |
+| Đáy | *reach a low of = hit a trough of* |
+| Vượt lên | *overtake, surpass* |
+| Từ đó trở đi | *from 2002 onwards* |
 
- - N k đếm đc => the amount of / how much S + V/ the figure/data.... synonym
-                 the amount of money spent on books in Vietnam in 1999 was 1 million dollars
-		 the chart illustrate how much people in five countries spent on books from 1999 to 2019
-		 = 1 million dollars was spent on book by Vietnamese people in 1999
- 		 = 1 million dollars was expended on books by people in Vietnam in 1999
- - Phần trăm => Percentage = proportion = share/ how or how many- how much/ data...the figure/synonym
-		The proportion of female members in parliament
-		the percentage of members who are female in parliament
-		the share of parliamentary members who are women
-		the percentage of women holding a position in parliament
-		the chart illustates how many women were elected to work in parliament in five countries from 2000 to 2015
-	 
- 
- 
- 
- - công thức : intro : the line graph illustrates how much ...(paraphrase lần 1)
- 	       overview: overall, despite some fluctuations, there was an increase in the amount of ...(paraphrase lần 2)
-		// change
-		khổ 1: (paraphase lần 3)... similarly, the figure for ...	
- 		khổ 2: (paraphase lần 4)... conversely, the figure for ...
-		// 
- 
+### Từ chỉ mức độ thay đổi
+<!-- dùng cho: thoi-gian, tuong-lai, mixed -->
+| Mức | Từ (thêm -ly khi đi với động từ) |
+|---|---|
+| Rất nhỏ, dưới 10% | *slight, slow, gradual, marginal* |
+| Vừa phải, khoảng 20–40% | *moderate* |
+| Lớn, dốc khoảng 30–60 độ | *significant, considerable* |
+| Rất mạnh, dốc hơn nữa | *dramatic, sharp* |
 
- important structures cho no changes:
-		- ..., and the figures for ... and ... were/are lower, at ... and..  respectively
-		- ... followed by..
-		- while ..., ...
-		- data..., compared to ../ as opposed to / in comparison to ..
-		- .. (far) exceeds that of ... and ..., with respective figures being .... And ...
-		- ... was ..., which was % higher than that of ...
- 
-  
- 
- 
- 
- 
- 
- Words:
- - increase/grow/rise
- - decrease/ drop/decline/ fell
- - fluctuation/ fluctuate in the range from .. to   / hover around
- - significant/ considerable/ dramatic/ sharp(ly)  (2 thằng đằng trước này tầm 30-60 độ, 2 thằng đăng sau tăng mạnh hơn)
- - slight/ slow/ gradual/ marginal(ly): rất nhỏ, không đáng kể, suýt soát, dưới 10%/  moderately: vừa phải, trung bình, khoảng 20-40%
- - reach a peak of ... = peak at= reach/hit a high of 
- - reach a low  of = hit a trough of ... :chạm đáy ở mức ...
- - remain unchanged/stable= level off (động từ , leveled là quá khứ). (a levelling off là N: một sự chững lại,một sự ổn định,một trạng thái đi ngang)
- - từ đấy trờ đi: 2002 onwards
- - approximately = around = about = roughly
- - just over = slightly above = upward of
- - just under = shy of = downward of 
- - exactly = precisely  
-  
+Trước danh từ thì dùng tính từ (*a gradual increase*), sau động từ thì dùng trạng từ (*increased gradually*).
 
+### Slide và bài mẫu
+![Các khung câu theo thời gian](slide/khung-cau-theo-thoi-gian.png)
+![Mở bài và overview, line graph](slide/line_intro-overview.png)
+![Thân bài 1, line graph](slide/line_body-1.png)
+![Mở bài và overview, công thức chung](slide/intro-overview.png)
+![Mở bài, bar chart](slide/bar_intro.png)
+![Overview, bar chart](slide/bar_overview.png)
+![Thân bài 1, bar chart](slide/bar_body-1.png)
+![Thân bài 2, bar chart](slide/bar_body-2.png)
+![Từ vựng quan trọng](slide/tu-vung_xu-huong.png)
+![Bài mẫu hoàn chỉnh, tiền mua sách](slide/bai-mau_tien-mua-sach.png)
 
+## Không đổi theo thời gian
+<!-- dạng: khong-doi -->
+Pie, bar hoặc table chỉ có **1 mốc năm** hoặc không có năm. Viết về so sánh: to, bé, giống, khác.
 
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Viết lại đề | *The charts compare [cái gì] in [ở đâu] in [năm].* |
+| Overview | Cái to nhất + cái khác nhau nhiều nhất, không ghi số | *Overall, A was the largest ... in both ... The biggest difference was in B, which ..., whereas ...* |
+| Thân bài 1 | Nhóm gần bằng nhau | *A accounted for 30% of ..., almost the same as the figure for ... (29%). Similarly, ...* |
+| Thân bài 2 | Nhóm chênh nhiều | *In contrast, there were clear differences in ... B made up 26% of ..., compared with only 4% of ... The opposite was true for C, at ... and ... respectively.* |
 
+Phải nhìn số rồi mới áp khung. Nếu cái to nhất ở hai hình khác nhau thì sửa lại câu overview.
+
+### Overview
+Hỏi 2 câu:
+
+1. **Cái gì to nhất?** Ở cả hai hình có giống nhau không?
+2. **Cái gì khác nhau nhiều nhất** giữa hai hình?
+
+Cái bé nhất hay giống nhau nhất chỉ thêm khi nó thật sự nổi bật.
+
+**Ví dụ:** chi tiêu gia đình ở 2 nước (số liệu tự đặt).
+
+| | Nước A | Nước B |
+|---|---|---|
+| Ăn uống | 35% | 33% |
+| Nhà ở | 30% | 12% |
+| Đi lại | 15% | 17% |
+| Khác | 20% | 38% |
+
+To nhất: A là ăn uống, B là khoản khác. Khác nhiều nhất: nhà ở và khoản khác, đều chênh 18%.
+
+*Overall, food was the largest expense in Country A, while other items took up the biggest share in Country B. The two countries also differed most in their spending on housing and other items.*
+
+### Chia thân bài
+Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các mục trong một đoạn có lý do để đứng chung và có được so sánh không.
+
+| | Theo số liệu (mặc định) | Theo ý nghĩa |
+|---|---|---|
+| Cách gom | Gần bằng nhau một đoạn, chênh nhiều một đoạn | Các mục cùng chủ đề một đoạn |
+| Lợi thế | Dễ so sánh, khớp với overview | Dễ đặt câu mở đoạn, đọc tự nhiên |
+| Khó ở chỗ | Phải nhìn kỹ số mới chia được | Có mục không thuộc chủ đề nào, như *other* |
+| Hợp khi | Số liệu tách rõ thành 2 nhóm | Các mục có chủ đề rõ |
+
+- Thử theo số liệu trước. Không tách rõ được thì theo ý nghĩa, hoặc nhóm lớn / nhóm nhỏ.
+- Trong mỗi đoạn, cứ to nhất hoặc quan trọng nhất viết trước, rồi xem các cái sau tương tự hay ngược lại.
+- **Luôn so sánh hai bên trong cùng một ý.** Đừng tả hết hình 1 rồi mới sang hình 2.
+
+**Ví dụ:** bài lý do di cư đến và rời UK năm 2007, mình tự chia.
+
+- Overview: *definite job* lớn nhất ở cả hai. *Formal study* khác nhau nhiều nhất, to thứ 2 ở immigration nhưng nhỏ nhất ở emigration.
+- Thân bài 1, gần bằng nhau: *definite job*, *accompany/join*, *other*.
+- Thân bài 2, chênh nhiều: *formal study*, *looking for work*, *no reason stated*.
+
+### Câu so sánh
+- Cái to nhất: *X was the most common reason for both ... and ...*
+- To thứ hai, nhỏ nhất: *the second most common / the least common reason*
+- Khác nhiều nhất: *The biggest difference was in ...* hoặc *The most pronounced difference can be seen when we look at ...*
+- Đối lập: *While ..., ...* hoặc *..., whereas ...*
+- Kèm số so sánh: *[Số liệu] ..., compared to / as opposed to / in comparison to ...*
+- Xếp hạng: *..., followed by ...*
+- Hai cái thấp hơn: *..., and the figures for ... and ... were lower, at ... and ... respectively*
+- Hơn hẳn: *... (far) exceeds that of ... and ..., with respective figures being ... and ...*
+- Hơn bao nhiêu: *... was ..., which was 5% higher than that of ...*
+- Gấp mấy lần: *nearly twice as much as ...*
+- Chuyển sang mục khác: *Regarding ...*, *With regard to ...*, *As for ...*
+
+### Từ hay dùng
+- Chiếm bao nhiêu: *account for, make up, constitute*. Đổi qua lại 2–3 cách, đừng câu nào cũng *accounted for*.
+- Phần lớn, phần nhỏ: *the majority of, only a small percentage of, a mere 3%*
+- Phân số: *a quarter, a third, half, three-quarters*
+- Dùng *differ / difference*, **không dùng** *change, increase, decrease* vì không có gì thay đổi theo thời gian.
+- Thì: có năm trong quá khứ thì **quá khứ đơn**. Không ghi năm thì **hiện tại đơn**.
+
+### Các biến thể
+- **Tiêu chuẩn, 2 đối tượng để so:** theo đúng khung trên.
+- **Rất nhiều thông tin:** chưa học, video 14.
+
+## Dự đoán tương lai
+<!-- dạng: tuong-lai -->
+Có năm chưa tới (2030, 2050) hoặc chữ *projected, predicted, forecast*. Viết như dạng thay đổi theo thời gian, nhưng **đổi thì** khi qua mốc dự đoán.
+
+> Chưa học video 9. Phần này là gợi ý để tham khảo trước.
+
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Viết lại đề, nói rõ có phần dự đoán | *The graph illustrates how many ... between ... and ..., with projections until ...* |
+| Overview | Trend chung + có tiếp tục trong tương lai không | *Overall, there was an increase in ..., and this trend is set to continue in the future.* |
+| Thân bài 1 | Nhóm cùng xu hướng | *The number of X started at ... It is projected to rise to ... by 2050.* |
+| Thân bài 2 | Nhóm còn lại | *Conversely, the figure for Y ..., and it is likely to remain stable at around ... until 2040.* |
+
+### Câu nói về tương lai
+- *X is projected / predicted / expected to rise to 50% by 2050.*
+- *X is likely to remain stable at around 20% until 2040.*
+- *X will have reached 30% by 2030.*
+
+## Mixed: hai biểu đồ khác loại
+<!-- dạng: mixed -->
+Ví dụ line + pie, bar + table. Mỗi biểu đồ viết theo dạng của nó.
+
+> Chưa học video 15. Phần này là gợi ý để tham khảo trước.
+
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Giới thiệu cả hai biểu đồ | *The line graph illustrates ..., while the pie chart compares ...* |
+| Overview | Mỗi biểu đồ 1 ý | *Overall, ... As for the pie chart, ... accounted for the largest proportion.* |
+| Thân bài 1 | Biểu đồ 1 | Dùng câu của dạng tương ứng |
+| Thân bài 2 | Biểu đồ 2 | *Turning to the pie chart, ...* |
+
+### Dùng câu của dạng nào?
+- Biểu đồ có nhiều năm: xem [Thay đổi theo thời gian](#thoi-gian).
+- Biểu đồ chỉ có 1 mốc năm: xem [Không đổi theo thời gian](#khong-doi).
+- Đừng cố nối hai biểu đồ nếu chúng không liên quan rõ.
+
+## Map: bản đồ
+<!-- dạng: map -->
+95% là **2 map** của cùng một nơi ở 2 thời điểm, dễ nhất trong các loại. 1 map thì hiếm và khó viết.
+
+> Chưa học video 16. Câu bên dưới lấy từ bài mẫu của thầy (khuôn viên trường đại học 2000 và 2015).
+
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Viết lại đề | *The maps illustrate how a university's campus changed between 2000 and 2015.* |
+| Overview | Thay đổi chung + khu vực thay đổi nhiều nhất | *Overall, the university underwent a number of significant changes, the most important of which are the expansion of ... and the disappearance of ...* |
+| Thân bài 1 | Khu vực 1 trên bản đồ | *The main building in the northwest of the map had only three rooms in 2000, and it was expanded northwards with two more classrooms.* |
+| Thân bài 2 | Khu vực 2 trên bản đồ | *The main entrance remained, while a car park was constructed on the right of the entrance.* |
+
+### Chia thân bài
+- Chia theo **khu vực**, không theo số liệu và không theo từng năm.
+- Mỗi chỗ nói: trước có gì, bị mở rộng / phá bỏ / giữ nguyên ra sao, cái mới là gì.
+
+### Câu cho thân bài
+- *The corridor was also extended to cater for the expansion of the building.*
+- *Another change is that the library was removed to allow the office next to it to expand.*
+- *The trees in the northeast were cleared to facilitate the construction of a library.*
+
+### Từ hay dùng
+- Vị trí: *in the northwest of the map, in the middle of, on the right / left of, opposite, next to, northwards*
+- Thay đổi (bị động): *be expanded, be extended, be removed, be constructed, be cleared, be converted into, be demolished*. Riêng *remain* dùng chủ động.
+- Danh từ cho overview: *the expansion of, the disappearance of, the construction of, the removal of*
+- Thì: 2 năm trong quá khứ thì quá khứ đơn. Map sau là "now" thì hiện tại hoàn thành (*has been cleared*).
+
+## Process: quy trình
+<!-- dạng: process -->
+Có mũi tên nối các bước, thường không có số liệu. Có 2 loại: **natural process** (tự nhiên) và **manufacturing process** (sản xuất).
+
+> Chưa học video 17, 18. Câu bên dưới lấy từ bài mẫu của thầy (làm gạch).
+
+### Khung 4 đoạn
+| Đoạn | Viết gì | Câu khung |
+|---|---|---|
+| Mở bài | Viết lại đề | *The picture depicts how bricks are made for the construction industry.* |
+| Overview | Bao nhiêu bước + bắt đầu và kết thúc ở đâu | *Overall, the process comprises a number of consecutive steps, starting with ..., through ... stages, and ending with ...* |
+| Thân bài 1 | Nửa đầu quy trình | *At the beginning of the process, clay is excavated by a large digger. After being transported to a factory, ...* |
+| Thân bài 2 | Nửa sau quy trình | *The process continues with the dried bricks being baked in a kiln at ...* |
+
+### Chia thân bài
+- Chia theo **giai đoạn**: cắt đôi quy trình, viết lần lượt từng bước.
+- Có nhiệt độ hoặc thời gian trong hình thì đưa vào bài.
+
+### Câu nối các bước
+- *After being V3 ..., ...*
+- *..., after which ...*
+- *They are then ... before being moved to ... where ...*
+- *Once the finished bricks are packaged, they are delivered to ...*
+- *Subsequently, ...* / *Following this, ...* / *Finally, ...*
+
+### Thì
+**Hiện tại đơn** suốt bài. Sản xuất thì dùng bị động (*clay is excavated*), tự nhiên thì dùng chủ động (*the tadpole develops into ...*).
+
+## Đề lạ
+<!-- dạng: de-la -->
+Gồm **describe how it works** (mô tả một thứ hoạt động thế nào) và **super odd questions**. Ít gặp, để cuối.
+
+> Chưa học video 19, 20.
+
+### Tạm thời nếu gặp
+- Vẫn giữ 4 đoạn: mở bài, overview, 2 thân bài.
+- Đề mô tả cách hoạt động thì gần với [Process](#process) nhất, mượn câu bên đó.
+
+---
+
+# Phần 2. Kiến thức chung
+
+## Bài viết cần có gì
+<!-- dùng cho: chung -->
+- Tối thiểu 150 từ, nên viết khoảng 180–220 từ.
+- 4 đoạn: mở bài, overview, thân bài 1, thân bài 2.
+- Main feature là: số lớn nhất, nhỏ nhất, thay đổi nhiều nhất, không thay đổi, những cái cùng pattern, những cái ngược pattern.
+- Mỗi lần nhắc lại chủ thể (mở bài, overview, đầu mỗi thân bài) thì paraphrase một lần, tổng là 4 lần.
+- Nắm 6–8 cấu trúc là cân được hết.
+
+![Main features là gì](slide/main-features.png)
+
+## Overview là gì
+<!-- dùng cho: chung -->
+Là câu trả lời cho: "Nếu chỉ được nói 2 điều về hình này thì nói gì?" Viết khoảng 2 câu, bắt đầu bằng *Overall*, **không ghi số liệu**, đặt ngay sau mở bài.
+
+- **Tác dụng:** người đọc hiểu ý chính trước khi xem số, và giám khảo thấy mình biết chọn ý. Muốn band 7 phần Task Achievement thì overview phải rõ. Thiếu overview thì phần này thường chỉ quanh band 5.
+- **Mấy điều là đủ:** 2 là an toàn. 3 khi có thêm điểm rất nổi bật. Chỉ 1 thì hơi thiếu, từ 4 trở lên thành liệt kê.
+
+| Dạng | 2 điều cần nói |
+|---|---|
+| Thay đổi theo thời gian | Xu hướng chung + cái to nhất hoặc thay đổi mạnh nhất |
+| Không đổi theo thời gian | Cái to nhất + chênh lệch lớn nhất |
+| Map | Thay đổi chung + khu vực thay đổi nhiều nhất |
+| Process | Có bao nhiêu bước + bắt đầu và kết thúc ở đâu |
+
+## Chia thân bài: hỏi 3 câu
+<!-- dùng cho: chung, mixed -->
+Dùng cho mọi bài có số liệu. Dính câu nào thì dừng ở đó.
+
+1. **Có nhiều mốc năm không?** Có thì chia nhóm tăng / nhóm giảm.
+2. **Có 2 hình hoặc 2 đối tượng để so không?** Có thì chia gần bằng nhau / chênh nhiều.
+3. **Không tách rõ được theo hai cách trên?** Chia nhóm lớn / nhóm nhỏ. Cách này bài nào có số cũng dùng được.
+
+Map và process không dùng được: map chia theo khu vực, process chia theo giai đoạn.
+
+## Cái gì spam được
+<!-- dùng cho: chung -->
+**Được:** thứ tự 4 đoạn, cách chia nhóm, các câu khung ngắn.
+
+**Đừng:**
+
+- Câu sáo dài học thuộc, kiểu *It is crystal clear that the given chart illustrates ...* Giám khảo nhận ra ngay và không tính là vốn từ của mình.
+- Một cụm lặp đi lặp lại cả bài. Mỗi ý thuộc 2–3 cách nói là đủ.
+- Áp khung mà không nhìn số.
+
+## Mở bài: viết lại đề
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
+Mở bài chỉ giới thiệu hình nói về cái gì, nên paraphrase lại đề là được. Đề dùng từ A thì mình dùng từ B.
+
+- *graph* ⇔ *chart*
+- *shows* ⇔ *illustrates* ⇔ *compares*
+- *the amount of* ⇔ *how much*, *the number of* ⇔ *how many*
+
+## Paraphrase chủ thể
+<!-- dùng cho: thoi-gian, khong-doi, tuong-lai, mixed -->
+Xem đề đếm bằng gì rồi chọn đúng nhóm.
+
+**Danh từ đếm được:** *the number of As, A numbers, how many + S + V, the figure*, từ đồng nghĩa, hoặc mệnh đề *that / who*.
+
+- *the number of tourists = tourist numbers = the number of travelers = the number of people traveling to ... = how many people traveled to ...*
+- Đưa số lên đầu: *500 people traveled to Vietnam.*
+
+**Danh từ không đếm được:** *the amount of, how much + S + V, the figure*, từ đồng nghĩa.
+
+- *The amount of money spent on books in Vietnam in 1999 was 1 million dollars.*
+- *= 1 million dollars was spent on books by Vietnamese people in 1999.*
+- *= 1 million dollars was expended on books by people in Vietnam in 1999.*
+- *The chart illustrates how much people in five countries spent on books from 1999 to 2019.*
+
+**Phần trăm:** *percentage = proportion = share, how many / how much, the figure*, từ đồng nghĩa.
+
+- *the proportion of female members in parliament*
+- *= the percentage of members who are female in parliament*
+- *= the share of parliamentary members who are women*
+- *= the percentage of women holding a position in parliament*
+- *The chart illustrates how many women were elected to work in parliament in five countries from 2000 to 2015.*
+
+![Danh từ đếm được](slide/paraphrase_dem-duoc.png)
+![Danh từ không đếm được](slide/paraphrase_khong-dem-duoc.png)
+![Phần trăm](slide/paraphrase_phan-tram.png)
+
+## Nói số xấp xỉ
+<!-- dùng cho: thoi-gian, khong-doi, tuong-lai, mixed -->
+| Ý | Từ |
+|---|---|
+| Khoảng | *approximately = around = about = roughly* |
+| Hơn một chút | *just over = slightly above = upward of* |
+| Dưới một chút | *just under = shy of = downward of* |
+| Đúng bằng | *exactly = precisely* |
+
+An toàn nhất là *just over* và *just under*. *Downward of* người bản xứ rất ít dùng.

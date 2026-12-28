@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Note Writing Task 1</title>
+<meta name="claude:search" content="Sổ tay IELTS Writing Task 1 bằng tiếng Việt. Người học bấm vào dạng bài đang gặp (theo thời gian, không đổi theo thời gian, tương lai, mixed, map, process) thì chỉ hiện khung 4 đoạn, câu mẫu, từ vựng và slide của dạng đó. Giao diện trắng, mực tím, bút đỏ. Còn gọi là NoteWrite, cheat sheet Task 1.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17131f);--ink:light-dark(#1d1629,#ece7f5);--dim:light-dark(#5d546d,#aba1bd);--line:light-dark(#d9d2e6,#3a3249);--violet:light-dark(#4a2391,#4a2391);--en:light-dark(#4a2391,#c3a8ff);--red:light-dark(#d3202f,#ff6b74);--mark:light-dark(#fff3b0,#43391a);--field:light-dark(#f3eefb,#211a2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+nav,header,main{padding-inline:max(16px,calc((100vw - 1200px)/2))}
+nav{display:flex;gap:4px;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+nav a{flex:none;padding:12px;min-height:44px;color:var(--dim);text-decoration:none;font-size:14px;font-weight:600;border-bottom:3px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink);border-color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--violet);color:#fff;padding-block:clamp(24px,4vw,44px)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;font-weight:800;margin:0;text-wrap:balance}
+header p{margin:12px 0 0;max-width:62ch}
+header .note{background:none;color:#ffe37a;padding:0}
+.type{display:grid;grid-template-columns:minmax(0,1fr) clamp(96px,20vw,200px);gap:24px;align-items:center}
+.type svg{width:100%}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin-top:24px}
+.pick a{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;padding:14px;background:#fff;color:#1d1629;border-radius:6px;text-decoration:none}
+.pick a:hover{background:#fff3b0}
+.pick b{display:block;line-height:1.3}
+.pick span span{display:block;font-size:14px;color:#5d546d;line-height:1.4;margin-top:4px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+svg .r{stroke:var(--mk,#d3202f)}svg .f{fill:var(--mk,#d3202f);stroke:var(--mk,#d3202f)}
+header .type svg{--mk:#ffe37a}
+main{padding-block:32px 64px}
+h2{font-size:21px;line-height:1.25;margin:0 0 10px}
+.cards{columns:2 400px;column-gap:40px}
+.card{break-inside:avoid;border-top:2px solid var(--ink);padding:14px 0 30px}
+.card.long{break-inside:auto}
+.card p,.card ul,.card ol{margin:0 0 12px}
+ul,ol{padding-left:1.25em}li{margin-bottom:6px}li::marker{color:var(--red)}
+em{font-style:normal;color:var(--en);font-weight:500}
+code{background:var(--field);padding:1px 5px}
+.note{background:var(--mark);padding:10px 14px}
+main a{color:var(--en)}
+.frame-block{margin-bottom:36px}
+.frame{list-style:none;margin:0;padding:0;display:grid;gap:0;border-bottom:1px solid var(--line)}
+.frame li{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1.9fr);gap:6px 24px;padding:16px 0;margin:0;border-top:1px solid var(--line)}
+.frame h3{margin:0;font-size:17px;color:var(--red)}
+.frame p{margin:0}
+.frame .say{background:var(--field);padding:10px 14px}
+.scroll{overflow-x:auto;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim)}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.slide{font:inherit;color:inherit;text-align:left;background:none;border:0;padding:0;cursor:zoom-in}
+.slide img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left top;border:1px solid var(--line);background:#fff}
+.slide span{display:block;font-size:14px;margin-top:6px}
+dialog{border:0;padding:0;background:#fff;color:#1d1629;max-width:min(96vw,1500px);max-height:94vh}
+dialog::backdrop{background:#000b}
+dialog img{display:block;max-width:100%;max-height:calc(94vh - 52px);margin:auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:4px 4px 4px 14px}
+dialog button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;background:#4a2391;color:#fff;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:760px){.frame li{grid-template-columns:1fr}table{font-size:14px}}
+@media print{nav{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Dạng bài"></nav>
+<header></header>
+<main>
+<div id="frames"></div>
+<div class="cards"><section class="frame-block" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề</p><p class="say"><em lang="en">The line graph illustrates how much / how many ... between ... and ...</em></p></li><li><h3>Overview</h3><p>Trend chung + cái to nhất, không ghi số</p><p class="say"><em lang="en">Overall, there was an increase in ..., with X witnessing the most dramatic rise, while ... In addition, Y had the highest figures throughout the period.</em></p></li><li><h3>Thân bài 1</h3><p>Nhóm cùng xu hướng, ví dụ nhóm tăng</p><p class="say"><em lang="en">The number of X started at ..., after which it experienced a rise to ... in ..., before ending the period at ... Similarly, the figure for Y ...</em></p></li><li><h3>Thân bài 2</h3><p>Nhóm còn lại, ví dụ nhóm giảm</p><p class="say"><em lang="en">[Số liệu] ..., with a subsequent decrease and a final drop to ... Conversely, the figure for Z ...</em></p></li></ol></section>
+<section class="card" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Overview</h2>
+<ul><li>Nhìn trend chung trước (tăng chung, giảm chung hay ổn định), sau đó mới nói khác biệt to, bé.</li><li>Vế <em lang="en">while</em> chỉ thêm khi có một trend khác.</li><li>Câu <em lang="en">In addition / Notably</em> có cái số to nhất là đủ. Không có cái nào to nhất rõ ràng thì nói cái nhỏ nhất.</li><li>Có dao động thì thêm <em lang="en">despite some fluctuations</em>.</li><li>Hai đường cắt nhau thì nên nhắc: <em lang="en">X was surpassed by Y in the last year of the period.</em></li></ul></section>
+<section class="card" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Câu cho thân bài</h2>
+<p>Đầu mỗi đoạn phải paraphrase lại chủ thể thì bài mới gắn kết.</p>
+<ul><li><strong>Câu 1, mở đoạn 1:</strong> <em lang="en">The number / proportion / amount of ... started (stood) at ..., after which it experienced a rise / growth / decline to ... in ..., before ending the period at ...</em> Phần <em lang="en">rise / decline to ... in ...</em> chỉ dùng cho cái thay đổi mạnh, còn lại nhảy luôn đến cuối.</li><li><strong>Câu 2, mở đoạn 2 bằng số liệu:</strong> <em lang="en">[Số liệu] ..., with a subsequent increase / decrease / levelling off / fluctuation and a final ...</em> Ví dụ: <em lang="en">Approximately 22% of the Italian national budget was spent on ..., with subsequent fluctuations and a final decline from 24% in 2000 to about 19% in 2005.</em></li><li><strong>Câu 3, dự phòng khi 2 câu trên chưa nói hết số liệu:</strong> <em lang="en">The number / proportion / amount of ... was at ..., followed by a slow / significant increase / decrease to ... and a final drop to ...</em></li></ul>
+<p>Sau câu mở đoạn thì dùng <em lang="en">the figure for ...</em>, nó trỏ ngược lại <em lang="en">the number / proportion / amount of ...</em> nên tăng tính gắn kết:</p>
+<ul><li><em lang="en">The figure for ... + V, and (but) + V</em></li><li><em lang="en">The figure for ... saw similar / opposite changes, V-ing ...</em></li><li><em lang="en">Similar / opposite changes can be seen in the figure for ..., which ...</em></li><li><em lang="en">The figure for ... + thay đổi, ending at / reaching ...</em></li><li>Đoạn cùng xu hướng thì nối bằng <em lang="en">Similarly</em>, ngược xu hướng thì <em lang="en">Conversely</em>.</li></ul></section>
+<section class="card" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Các biến thể</h2>
+<ul><li><strong>Tiêu chuẩn, 4 đối tượng:</strong> theo đúng khung trên.</li><li><strong>Rất nhiều thông tin (table, 5 đối tượng trở lên):</strong> đừng chép hết số. Mỗi đối tượng lấy điểm đầu, điểm cuối và đỉnh hoặc đáy.</li><li><strong>Rất ít thông tin (dưới 4 đối tượng):</strong> chưa học, video 7.</li><li><strong>Có &quot;total&quot;:</strong> xếp total cùng đoạn với các đối tượng cùng xu hướng với nó.</li><li><strong>Chỉ có 2 mốc năm (2 pie 1958 và 2008):</strong> vẫn là dạng này, viết kiểu <em lang="en">changed from ... to ...</em> Học kỹ ở video 8.</li><li><strong>Có năm tương lai:</strong> xem dạng Dự đoán tương lai.</li></ul></section>
+<section class="card" data-pages="thoi-gian tuong-lai mixed" data-owner="thoi-gian"><h2>Từ chỉ xu hướng</h2>
+<div class="scroll"><table><thead><tr><th>Ý</th><th>Từ</th></tr></thead><tbody><tr><td>Tăng</td><td><em lang="en">increase, grow, rise</em> (quá khứ: <em lang="en">increased, grew, rose</em>)</td></tr><tr><td>Giảm</td><td><em lang="en">decrease, drop, decline, fall</em> (quá khứ: <em lang="en">decreased, dropped, declined, fell</em>)</td></tr><tr><td>Dao động</td><td><em lang="en">a fluctuation, fluctuate in the range from ... to ..., hover around ...</em></td></tr><tr><td>Đi ngang</td><td><em lang="en">remain unchanged / stable, level off</em> (danh từ: <em lang="en">a levelling off</em>)</td></tr><tr><td>Đỉnh</td><td><em lang="en">reach a peak of = peak at = reach / hit a high of</em></td></tr><tr><td>Đáy</td><td><em lang="en">reach a low of = hit a trough of</em></td></tr><tr><td>Vượt lên</td><td><em lang="en">overtake, surpass</em></td></tr><tr><td>Từ đó trở đi</td><td><em lang="en">from 2002 onwards</em></td></tr></tbody></table></div></section>
+<section class="card" data-pages="thoi-gian tuong-lai mixed" data-owner="thoi-gian"><h2>Từ chỉ mức độ thay đổi</h2>
+<div class="scroll"><table><thead><tr><th>Mức</th><th>Từ (thêm -ly khi đi với động từ)</th></tr></thead><tbody><tr><td>Rất nhỏ, dưới 10%</td><td><em lang="en">slight, slow, gradual, marginal</em></td></tr><tr><td>Vừa phải, khoảng 20–40%</td><td><em lang="en">moderate</em></td></tr><tr><td>Lớn, dốc khoảng 30–60 độ</td><td><em lang="en">significant, considerable</em></td></tr><tr><td>Rất mạnh, dốc hơn nữa</td><td><em lang="en">dramatic, sharp</em></td></tr></tbody></table></div>
+<p>Trước danh từ thì dùng tính từ (<em lang="en">a gradual increase</em>), sau động từ thì dùng trạng từ (<em lang="en">increased gradually</em>).</p></section>
+<section class="slide-block" data-pages="thoi-gian" data-owner="thoi-gian"><h2>Slide và bài mẫu</h2>
+<div class="slides"><button type="button" class="slide"><img src="slide/khung-cau-theo-thoi-gian.png" alt="" loading="lazy"><span>Các khung câu theo thời gian</span></button><button type="button" class="slide"><img src="slide/line_intro-overview.png" alt="" loading="lazy"><span>Mở bài và overview, line graph</span></button><button type="button" class="slide"><img src="slide/line_body-1.png" alt="" loading="lazy"><span>Thân bài 1, line graph</span></button><button type="button" class="slide"><img src="slide/intro-overview.png" alt="" loading="lazy"><span>Mở bài và overview, công thức chung</span></button><button type="button" class="slide"><img src="slide/bar_intro.png" alt="" loading="lazy"><span>Mở bài, bar chart</span></button><button type="button" class="slide"><img src="slide/bar_overview.png" alt="" loading="lazy"><span>Overview, bar chart</span></button><button type="button" class="slide"><img src="slide/bar_body-1.png" alt="" loading="lazy"><span>Thân bài 1, bar chart</span></button><button type="button" class="slide"><img src="slide/bar_body-2.png" alt="" loading="lazy"><span>Thân bài 2, bar chart</span></button><button type="button" class="slide"><img src="slide/tu-vung_xu-huong.png" alt="" loading="lazy"><span>Từ vựng quan trọng</span></button><button type="button" class="slide"><img src="slide/bai-mau_tien-mua-sach.png" alt="" loading="lazy"><span>Bài mẫu hoàn chỉnh, tiền mua sách</span></button></div></section>
+<section class="frame-block" data-pages="khong-doi" data-owner="khong-doi"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề</p><p class="say"><em lang="en">The charts compare [cái gì] in [ở đâu] in [năm].</em></p></li><li><h3>Overview</h3><p>Cái to nhất + cái khác nhau nhiều nhất, không ghi số</p><p class="say"><em lang="en">Overall, A was the largest ... in both ... The biggest difference was in B, which ..., whereas ...</em></p></li><li><h3>Thân bài 1</h3><p>Nhóm gần bằng nhau</p><p class="say"><em lang="en">A accounted for 30% of ..., almost the same as the figure for ... (29%). Similarly, ...</em></p></li><li><h3>Thân bài 2</h3><p>Nhóm chênh nhiều</p><p class="say"><em lang="en">In contrast, there were clear differences in ... B made up 26% of ..., compared with only 4% of ... The opposite was true for C, at ... and ... respectively.</em></p></li></ol>
+<p>Phải nhìn số rồi mới áp khung. Nếu cái to nhất ở hai hình khác nhau thì sửa lại câu overview.</p></section>
+<section class="card" data-pages="khong-doi" data-owner="khong-doi"><h2>Overview</h2>
+<p>Hỏi 2 câu:</p>
+<ol><li><strong>Cái gì to nhất?</strong> Ở cả hai hình có giống nhau không?</li><li><strong>Cái gì khác nhau nhiều nhất</strong> giữa hai hình?</li></ol>
+<p>Cái bé nhất hay giống nhau nhất chỉ thêm khi nó thật sự nổi bật.</p>
+<p><strong>Ví dụ:</strong> chi tiêu gia đình ở 2 nước (số liệu tự đặt).</p>
+<div class="scroll"><table><thead><tr><th></th><th>Nước A</th><th>Nước B</th></tr></thead><tbody><tr><td>Ăn uống</td><td>35%</td><td>33%</td></tr><tr><td>Nhà ở</td><td>30%</td><td>12%</td></tr><tr><td>Đi lại</td><td>15%</td><td>17%</td></tr><tr><td>Khác</td><td>20%</td><td>38%</td></tr></tbody></table></div>
+<p>To nhất: A là ăn uống, B là khoản khác. Khác nhiều nhất: nhà ở và khoản khác, đều chênh 18%.</p>
+<p><em lang="en">Overall, food was the largest expense in Country A, while other items took up the biggest share in Country B. The two countries also differed most in their spending on housing and other items.</em></p></section>
+<section class="card" data-pages="khong-doi" data-owner="khong-doi"><h2>Chia thân bài</h2>
+<p>Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các mục trong một đoạn có lý do để đứng chung và có được so sánh không.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Theo số liệu (mặc định)</th><th>Theo ý nghĩa</th></tr></thead><tbody><tr><td>Cách gom</td><td>Gần bằng nhau một đoạn, chênh nhiều một đoạn</td><td>Các mục cùng chủ đề một đoạn</td></tr><tr><td>Lợi thế</td><td>Dễ so sánh, khớp với overview</td><td>Dễ đặt câu mở đoạn, đọc tự nhiên</td></tr><tr><td>Khó ở chỗ</td><td>Phải nhìn kỹ số mới chia được</td><td>Có mục không thuộc chủ đề nào, như <em lang="en">other</em></td></tr><tr><td>Hợp khi</td><td>Số liệu tách rõ thành 2 nhóm</td><td>Các mục có chủ đề rõ</td></tr></tbody></table></div>
+<ul><li>Thử theo số liệu trước. Không tách rõ được thì theo ý nghĩa, hoặc nhóm lớn / nhóm nhỏ.</li><li>Trong mỗi đoạn, cứ to nhất hoặc quan trọng nhất viết trước, rồi xem các cái sau tương tự hay ngược lại.</li><li><strong>Luôn so sánh hai bên trong cùng một ý.</strong> Đừng tả hết hình 1 rồi mới sang hình 2.</li></ul>
+<p><strong>Ví dụ:</strong> bài lý do di cư đến và rời UK năm 2007, mình tự chia.</p>
+<ul><li>Overview: <em lang="en">definite job</em> lớn nhất ở cả hai. <em lang="en">Formal study</em> khác nhau nhiều nhất, to thứ 2 ở immigration nhưng nhỏ nhất ở emigration.</li><li>Thân bài 1, gần bằng nhau: <em lang="en">definite job</em>, <em lang="en">accompany/join</em>, <em lang="en">other</em>.</li><li>Thân bài 2, chênh nhiều: <em lang="en">formal study</em>, <em lang="en">looking for work</em>, <em lang="en">no reason stated</em>.</li></ul></section>
+<section class="card" data-pages="khong-doi" data-owner="khong-doi"><h2>Câu so sánh</h2>
+<ul><li>Cái to nhất: <em lang="en">X was the most common reason for both ... and ...</em></li><li>To thứ hai, nhỏ nhất: <em lang="en">the second most common / the least common reason</em></li><li>Khác nhiều nhất: <em lang="en">The biggest difference was in ...</em> hoặc <em lang="en">The most pronounced difference can be seen when we look at ...</em></li><li>Đối lập: <em lang="en">While ..., ...</em> hoặc <em lang="en">..., whereas ...</em></li><li>Kèm số so sánh: <em lang="en">[Số liệu] ..., compared to / as opposed to / in comparison to ...</em></li><li>Xếp hạng: <em lang="en">..., followed by ...</em></li><li>Hai cái thấp hơn: <em lang="en">..., and the figures for ... and ... were lower, at ... and ... respectively</em></li><li>Hơn hẳn: <em lang="en">... (far) exceeds that of ... and ..., with respective figures being ... and ...</em></li><li>Hơn bao nhiêu: <em lang="en">... was ..., which was 5% higher than that of ...</em></li><li>Gấp mấy lần: <em lang="en">nearly twice as much as ...</em></li><li>Chuyển sang mục khác: <em lang="en">Regarding ...</em>, <em lang="en">With regard to ...</em>, <em lang="en">As for ...</em></li></ul></section>
+<section class="card" data-pages="khong-doi" data-owner="khong-doi"><h2>Từ hay dùng</h2>
+<ul><li>Chiếm bao nhiêu: <em lang="en">account for, make up, constitute</em>. Đổi qua lại 2–3 cách, đừng câu nào cũng <em lang="en">accounted for</em>.</li><li>Phần lớn, phần nhỏ: <em lang="en">the majority of, only a small percentage of, a mere 3%</em></li><li>Phân số: <em lang="en">a quarter, a third, half, three-quarters</em></li><li>Dùng <em lang="en">differ / difference</em>, <strong>không dùng</strong> <em lang="en">change, increase, decrease</em> vì không có gì thay đổi theo thời gian.</li><li>Thì: có năm trong quá khứ thì <strong>quá khứ đơn</strong>. Không ghi năm thì <strong>hiện tại đơn</strong>.</li></ul></section>
+<section class="card" data-pages="khong-doi" data-owner="khong-doi"><h2>Các biến thể</h2>
+<ul><li><strong>Tiêu chuẩn, 2 đối tượng để so:</strong> theo đúng khung trên.</li><li><strong>Rất nhiều thông tin:</strong> chưa học, video 14.</li></ul></section>
+<section class="frame-block" data-pages="tuong-lai" data-owner="tuong-lai"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề, nói rõ có phần dự đoán</p><p class="say"><em lang="en">The graph illustrates how many ... between ... and ..., with projections until ...</em></p></li><li><h3>Overview</h3><p>Trend chung + có tiếp tục trong tương lai không</p><p class="say"><em lang="en">Overall, there was an increase in ..., and this trend is set to continue in the future.</em></p></li><li><h3>Thân bài 1</h3><p>Nhóm cùng xu hướng</p><p class="say"><em lang="en">The number of X started at ... It is projected to rise to ... by 2050.</em></p></li><li><h3>Thân bài 2</h3><p>Nhóm còn lại</p><p class="say"><em lang="en">Conversely, the figure for Y ..., and it is likely to remain stable at around ... until 2040.</em></p></li></ol></section>
+<section class="card" data-pages="tuong-lai" data-owner="tuong-lai"><h2>Câu nói về tương lai</h2>
+<ul><li><em lang="en">X is projected / predicted / expected to rise to 50% by 2050.</em></li><li><em lang="en">X is likely to remain stable at around 20% until 2040.</em></li><li><em lang="en">X will have reached 30% by 2030.</em></li></ul></section>
+<section class="frame-block" data-pages="mixed" data-owner="mixed"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Giới thiệu cả hai biểu đồ</p><p class="say"><em lang="en">The line graph illustrates ..., while the pie chart compares ...</em></p></li><li><h3>Overview</h3><p>Mỗi biểu đồ 1 ý</p><p class="say"><em lang="en">Overall, ... As for the pie chart, ... accounted for the largest proportion.</em></p></li><li><h3>Thân bài 1</h3><p>Biểu đồ 1</p><p class="say">Dùng câu của dạng tương ứng</p></li><li><h3>Thân bài 2</h3><p>Biểu đồ 2</p><p class="say"><em lang="en">Turning to the pie chart, ...</em></p></li></ol></section>
+<section class="card" data-pages="mixed" data-owner="mixed"><h2>Dùng câu của dạng nào?</h2>
+<ul><li>Biểu đồ có nhiều năm: xem <a href="#thoi-gian">Thay đổi theo thời gian</a>.</li><li>Biểu đồ chỉ có 1 mốc năm: xem <a href="#khong-doi">Không đổi theo thời gian</a>.</li><li>Đừng cố nối hai biểu đồ nếu chúng không liên quan rõ.</li></ul></section>
+<section class="frame-block" data-pages="map" data-owner="map"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề</p><p class="say"><em lang="en">The maps illustrate how a university&#x27;s campus changed between 2000 and 2015.</em></p></li><li><h3>Overview</h3><p>Thay đổi chung + khu vực thay đổi nhiều nhất</p><p class="say"><em lang="en">Overall, the university underwent a number of significant changes, the most important of which are the expansion of ... and the disappearance of ...</em></p></li><li><h3>Thân bài 1</h3><p>Khu vực 1 trên bản đồ</p><p class="say"><em lang="en">The main building in the northwest of the map had only three rooms in 2000, and it was expanded northwards with two more classrooms.</em></p></li><li><h3>Thân bài 2</h3><p>Khu vực 2 trên bản đồ</p><p class="say"><em lang="en">The main entrance remained, while a car park was constructed on the right of the entrance.</em></p></li></ol></section>
+<section class="card" data-pages="map" data-owner="map"><h2>Chia thân bài</h2>
+<ul><li>Chia theo <strong>khu vực</strong>, không theo số liệu và không theo từng năm.</li><li>Mỗi chỗ nói: trước có gì, bị mở rộng / phá bỏ / giữ nguyên ra sao, cái mới là gì.</li></ul></section>
+<section class="card" data-pages="map" data-owner="map"><h2>Câu cho thân bài</h2>
+<ul><li><em lang="en">The corridor was also extended to cater for the expansion of the building.</em></li><li><em lang="en">Another change is that the library was removed to allow the office next to it to expand.</em></li><li><em lang="en">The trees in the northeast were cleared to facilitate the construction of a library.</em></li></ul></section>
+<section class="card" data-pages="map" data-owner="map"><h2>Từ hay dùng</h2>
+<ul><li>Vị trí: <em lang="en">in the northwest of the map, in the middle of, on the right / left of, opposite, next to, northwards</em></li><li>Thay đổi (bị động): <em lang="en">be expanded, be extended, be removed, be constructed, be cleared, be converted into, be demolished</em>. Riêng <em lang="en">remain</em> dùng chủ động.</li><li>Danh từ cho overview: <em lang="en">the expansion of, the disappearance of, the construction of, the removal of</em></li><li>Thì: 2 năm trong quá khứ thì quá khứ đơn. Map sau là &quot;now&quot; thì hiện tại hoàn thành (<em lang="en">has been cleared</em>).</li></ul></section>
+<section class="frame-block" data-pages="process" data-owner="process"><h2>Khung 4 đoạn</h2>
+<ol class="frame"><li><h3>Mở bài</h3><p>Viết lại đề</p><p class="say"><em lang="en">The picture depicts how bricks are made for the construction industry.</em></p></li><li><h3>Overview</h3><p>Bao nhiêu bước + bắt đầu và kết thúc ở đâu</p><p class="say"><em lang="en">Overall, the process comprises a number of consecutive steps, starting with ..., through ... stages, and ending with ...</em></p></li><li><h3>Thân bài 1</h3><p>Nửa đầu quy trình</p><p class="say"><em lang="en">At the beginning of the process, clay is excavated by a large digger. After being transported to a factory, ...</em></p></li><li><h3>Thân bài 2</h3><p>Nửa sau quy trình</p><p class="say"><em lang="en">The process continues with the dried bricks being baked in a kiln at ...</em></p></li></ol></section>
+<section class="card" data-pages="process" data-owner="process"><h2>Chia thân bài</h2>
+<ul><li>Chia theo <strong>giai đoạn</strong>: cắt đôi quy trình, viết lần lượt từng bước.</li><li>Có nhiệt độ hoặc thời gian trong hình thì đưa vào bài.</li></ul></section>
+<section class="card" data-pages="process" data-owner="process"><h2>Câu nối các bước</h2>
+<ul><li><em lang="en">After being V3 ..., ...</em></li><li><em lang="en">..., after which ...</em></li><li><em lang="en">They are then ... before being moved to ... where ...</em></li><li><em lang="en">Once the finished bricks are packaged, they are delivered to ...</em></li><li><em lang="en">Subsequently, ...</em> / <em lang="en">Following this, ...</em> / <em lang="en">Finally, ...</em></li></ul></section>
+<section class="card" data-pages="process" data-owner="process"><h2>Thì</h2>
+<p><strong>Hiện tại đơn</strong> suốt bài. Sản xuất thì dùng bị động (<em lang="en">clay is excavated</em>), tự nhiên thì dùng chủ động (<em lang="en">the tadpole develops into ...</em>).</p></section>
+<section class="card" data-pages="de-la" data-owner="de-la"><h2>Tạm thời nếu gặp</h2>
+<ul><li>Vẫn giữ 4 đoạn: mở bài, overview, 2 thân bài.</li><li>Đề mô tả cách hoạt động thì gần với <a href="#process">Process</a> nhất, mượn câu bên đó.</li></ul></section>
+<section class="card" data-pages="chung" data-owner=""><h2>Bài viết cần có gì</h2>
+<ul><li>Tối thiểu 150 từ, nên viết khoảng 180–220 từ.</li><li>4 đoạn: mở bài, overview, thân bài 1, thân bài 2.</li><li>Main feature là: số lớn nhất, nhỏ nhất, thay đổi nhiều nhất, không thay đổi, những cái cùng pattern, những cái ngược pattern.</li><li>Mỗi lần nhắc lại chủ thể (mở bài, overview, đầu mỗi thân bài) thì paraphrase một lần, tổng là 4 lần.</li><li>Nắm 6–8 cấu trúc là cân được hết.</li></ul>
+<div class="slides"><button type="button" class="slide"><img src="slide/main-features.png" alt="" loading="lazy"><span>Main features là gì</span></button></div></section>
+<section class="card" data-pages="chung" data-owner=""><h2>Overview là gì</h2>
+<p>Là câu trả lời cho: &quot;Nếu chỉ được nói 2 điều về hình này thì nói gì?&quot; Viết khoảng 2 câu, bắt đầu bằng <em lang="en">Overall</em>, <strong>không ghi số liệu</strong>, đặt ngay sau mở bài.</p>
+<ul><li><strong>Tác dụng:</strong> người đọc hiểu ý chính trước khi xem số, và giám khảo thấy mình biết chọn ý. Muốn band 7 phần Task Achievement thì overview phải rõ. Thiếu overview thì phần này thường chỉ quanh band 5.</li><li><strong>Mấy điều là đủ:</strong> 2 là an toàn. 3 khi có thêm điểm rất nổi bật. Chỉ 1 thì hơi thiếu, từ 4 trở lên thành liệt kê.</li></ul>
+<div class="scroll"><table><thead><tr><th>Dạng</th><th>2 điều cần nói</th></tr></thead><tbody><tr><td>Thay đổi theo thời gian</td><td>Xu hướng chung + cái to nhất hoặc thay đổi mạnh nhất</td></tr><tr><td>Không đổi theo thời gian</td><td>Cái to nhất + chênh lệch lớn nhất</td></tr><tr><td>Map</td><td>Thay đổi chung + khu vực thay đổi nhiều nhất</td></tr><tr><td>Process</td><td>Có bao nhiêu bước + bắt đầu và kết thúc ở đâu</td></tr></tbody></table></div></section>
+<section class="card" data-pages="chung mixed" data-owner=""><h2>Chia thân bài: hỏi 3 câu</h2>
+<p>Dùng cho mọi bài có số liệu. Dính câu nào thì dừng ở đó.</p>
+<ol><li><strong>Có nhiều mốc năm không?</strong> Có thì chia nhóm tăng / nhóm giảm.</li><li><strong>Có 2 hình hoặc 2 đối tượng để so không?</strong> Có thì chia gần bằng nhau / chênh nhiều.</li><li><strong>Không tách rõ được theo hai cách trên?</strong> Chia nhóm lớn / nhóm nhỏ. Cách này bài nào có số cũng dùng được.</li></ol>
+<p>Map và process không dùng được: map chia theo khu vực, process chia theo giai đoạn.</p></section>
+<section class="card" data-pages="chung" data-owner=""><h2>Cái gì spam được</h2>
+<p><strong>Được:</strong> thứ tự 4 đoạn, cách chia nhóm, các câu khung ngắn.</p>
+<p><strong>Đừng:</strong></p>
+<ul><li>Câu sáo dài học thuộc, kiểu <em lang="en">It is crystal clear that the given chart illustrates ...</em> Giám khảo nhận ra ngay và không tính là vốn từ của mình.</li><li>Một cụm lặp đi lặp lại cả bài. Mỗi ý thuộc 2–3 cách nói là đủ.</li><li>Áp khung mà không nhìn số.</li></ul></section>
+<section class="card" data-pages="chung thoi-gian khong-doi tuong-lai mixed" data-owner=""><h2>Mở bài: viết lại đề</h2>
+<p>Mở bài chỉ giới thiệu hình nói về cái gì, nên paraphrase lại đề là được. Đề dùng từ A thì mình dùng từ B.</p>
+<ul><li><em lang="en">graph</em> ⇔ <em lang="en">chart</em></li><li><em lang="en">shows</em> ⇔ <em lang="en">illustrates</em> ⇔ <em lang="en">compares</em></li><li><em lang="en">the amount of</em> ⇔ <em lang="en">how much</em>, <em lang="en">the number of</em> ⇔ <em lang="en">how many</em></li></ul></section>
+<section class="card" data-pages="thoi-gian khong-doi tuong-lai mixed" data-owner=""><h2>Paraphrase chủ thể</h2>
+<p>Xem đề đếm bằng gì rồi chọn đúng nhóm.</p>
+<p><strong>Danh từ đếm được:</strong> <em lang="en">the number of As, A numbers, how many + S + V, the figure</em>, từ đồng nghĩa, hoặc mệnh đề <em lang="en">that / who</em>.</p>
+<ul><li><em lang="en">the number of tourists = tourist numbers = the number of travelers = the number of people traveling to ... = how many people traveled to ...</em></li><li>Đưa số lên đầu: <em lang="en">500 people traveled to Vietnam.</em></li></ul>
+<p><strong>Danh từ không đếm được:</strong> <em lang="en">the amount of, how much + S + V, the figure</em>, từ đồng nghĩa.</p>
+<ul><li><em lang="en">The amount of money spent on books in Vietnam in 1999 was 1 million dollars.</em></li><li><em lang="en">= 1 million dollars was spent on books by Vietnamese people in 1999.</em></li><li><em lang="en">= 1 million dollars was expended on books by people in Vietnam in 1999.</em></li><li><em lang="en">The chart illustrates how much people in five countries spent on books from 1999 to 2019.</em></li></ul>
+<p><strong>Phần trăm:</strong> <em lang="en">percentage = proportion = share, how many / how much, the figure</em>, từ đồng nghĩa.</p>
+<ul><li><em lang="en">the proportion of female members in parliament</em></li><li><em lang="en">= the percentage of members who are female in parliament</em></li><li><em lang="en">= the share of parliamentary members who are women</em></li><li><em lang="en">= the percentage of women holding a position in parliament</em></li><li><em lang="en">The chart illustrates how many women were elected to work in parliament in five countries from 2000 to 2015.</em></li></ul>
+<div class="slides"><button type="button" class="slide"><img src="slide/paraphrase_dem-duoc.png" alt="" loading="lazy"><span>Danh từ đếm được</span></button><button type="button" class="slide"><img src="slide/paraphrase_khong-dem-duoc.png" alt="" loading="lazy"><span>Danh từ không đếm được</span></button><button type="button" class="slide"><img src="slide/paraphrase_phan-tram.png" alt="" loading="lazy"><span>Phần trăm</span></button></div></section>
+<section class="card" data-pages="thoi-gian khong-doi tuong-lai mixed" data-owner=""><h2>Nói số xấp xỉ</h2>
+<div class="scroll"><table><thead><tr><th>Ý</th><th>Từ</th></tr></thead><tbody><tr><td>Khoảng</td><td><em lang="en">approximately = around = about = roughly</em></td></tr><tr><td>Hơn một chút</td><td><em lang="en">just over = slightly above = upward of</em></td></tr><tr><td>Dưới một chút</td><td><em lang="en">just under = shy of = downward of</em></td></tr><tr><td>Đúng bằng</td><td><em lang="en">exactly = precisely</em></td></tr></tbody></table></div>
+<p>An toàn nhất là <em lang="en">just over</em> và <em lang="en">just under</em>. <em lang="en">Downward of</em> người bản xứ rất ít dùng.</p></section></div>
+<div id="slides"></div>
+</main>
+<div id="types" hidden><div class="intro" data-type="thoi-gian" data-title="Thay đổi theo thời gian"><p>Line, bar hoặc table có <strong>từ 2 mốc năm trở lên</strong>. Viết về xu hướng: tăng, giảm, đi ngang.</p></div><div class="intro" data-type="khong-doi" data-title="Không đổi theo thời gian"><p>Pie, bar hoặc table chỉ có <strong>1 mốc năm</strong> hoặc không có năm. Viết về so sánh: to, bé, giống, khác.</p></div><div class="intro" data-type="tuong-lai" data-title="Dự đoán tương lai"><p>Có năm chưa tới (2030, 2050) hoặc chữ <em lang="en">projected, predicted, forecast</em>. Viết như dạng thay đổi theo thời gian, nhưng <strong>đổi thì</strong> khi qua mốc dự đoán.</p>
+<p class="note">Chưa học video 9. Phần này là gợi ý để tham khảo trước.</p></div><div class="intro" data-type="mixed" data-title="Mixed: hai biểu đồ khác loại"><p>Ví dụ line + pie, bar + table. Mỗi biểu đồ viết theo dạng của nó.</p>
+<p class="note">Chưa học video 15. Phần này là gợi ý để tham khảo trước.</p></div><div class="intro" data-type="map" data-title="Map: bản đồ"><p>95% là <strong>2 map</strong> của cùng một nơi ở 2 thời điểm, dễ nhất trong các loại. 1 map thì hiếm và khó viết.</p>
+<p class="note">Chưa học video 16. Câu bên dưới lấy từ bài mẫu của thầy (khuôn viên trường đại học 2000 và 2015).</p></div><div class="intro" data-type="process" data-title="Process: quy trình"><p>Có mũi tên nối các bước, thường không có số liệu. Có 2 loại: <strong>natural process</strong> (tự nhiên) và <strong>manufacturing process</strong> (sản xuất).</p>
+<p class="note">Chưa học video 17, 18. Câu bên dưới lấy từ bài mẫu của thầy (làm gạch).</p></div><div class="intro" data-type="de-la" data-title="Đề lạ"><p>Gồm <strong>describe how it works</strong> (mô tả một thứ hoạt động thế nào) và <strong>super odd questions</strong>. Ít gặp, để cuối.</p>
+<p class="note">Chưa học video 19, 20.</p></div></div>
+<dialog aria-label="Xem slide"><form method="dialog"><span></span><button>Đóng</button></form><img alt=""></dialog>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// Hình vẽ và gợi ý nhận diện của từng dạng trên trang đầu.
+const art={
+'thoi-gian':['Có từ 2 mốc năm trở lên: line, bar, table','<path d="M8 6v58h84"/><path d="M16 50l20-12 20 6 30-32" class="r"/><path d="M16 22l20 6 20 14 30 8"/>'],
+'khong-doi':['Chỉ 1 năm hoặc không ghi năm: pie, bar, table','<circle cx="50" cy="36" r="29"/><path d="M50 36V7a29 29 0 0 1 25 43z" class="f"/><path d="M50 36L25 50"/>'],
+'tuong-lai':['Có năm chưa tới: 2030, 2050, projected','<path d="M8 6v58h84"/><path d="M16 52l18-8 18-10"/><path d="M52 34l36-22" class="r" stroke-dasharray="3 8"/><path d="M52 12v52" stroke-width="1.5"/>'],
+'mixed':['2 biểu đồ khác loại: line + pie, bar + table','<path d="M6 12v50h38"/><path d="M12 50l12-14 8 6 12-20" class="r"/><circle cx="74" cy="38" r="20"/><path d="M74 38V18M74 38l16 12" class="r"/>'],
+'map':['Bản đồ một nơi, trước và sau','<path d="M6 14l28-8 32 8 28-8v52l-28 8-32-8-28 8zM34 6v52M66 14v52"/><path d="M50 24v18M41 33h18" class="r"/>'],
+'process':['Mũi tên nối các bước','<rect x="5" y="8" width="26" height="20"/><rect x="69" y="8" width="26" height="20"/><rect x="69" y="46" width="26" height="20"/><path d="M38 18h24M55 11l7 7-7 7M82 32v9M44 56h18M51 49l-7 7 7 7" class="r"/>'],
+'de-la':['Không giống dạng nào ở trên','<circle cx="50" cy="36" r="30"/><path d="M40 28c0-14 21-13 21 0 0 9-11 8-11 18M50 55v1" class="r"/>']};
+const svg=id=>`<svg viewBox="0 0 100 72" aria-hidden="true">${(art[id]||art['de-la'])[1]}</svg>`;
+const types=$$('#types .intro').map(e=>({id:e.dataset.type,title:e.dataset.title,html:e.innerHTML}));
+const blocks=$$('main section');
+blocks.forEach(b=>{if(b.innerText.length>1100||b.querySelector('.slides'))b.classList.add('long')});
+$('nav').innerHTML='<a href="#chon-dang">Chọn dạng</a>'+types.map(t=>`<a href="#${t.id}">${t.title.split(':')[0]}</a>`).join('');
+function show(){
+  const t=types.find(t=>t.id===location.hash.slice(1)),id=t?t.id:'chung';
+  $('header').innerHTML=t?`<div class="type"><div><h1>${t.title}</h1>${t.html}</div>${svg(t.id)}</div>`
+    :`<h1>Đề bạn gặp là dạng nào?</h1><div class="pick">${types.map(t=>`<a href="#${t.id}">${svg(t.id)}<span><b>${t.title}</b><span>${(art[t.id]||[''])[0]}</span></span></a>`).join('')}</div>`;
+  // Mục riêng của dạng lên trước, mục dùng chung theo sau.
+  const on=blocks.filter(b=>b.dataset.pages.split(' ').includes(id));
+  blocks.forEach(b=>b.hidden=!on.includes(b));
+  on.sort((a,b)=>(b.dataset.owner===id)-(a.dataset.owner===id));
+  on.forEach(b=>$(b.matches('.frame-block')?'#frames':b.matches('.slide-block')?'#slides':'.cards').append(b));
+  $$('nav a').forEach(a=>{
+    const cur=a.hash==='#'+(t?id:'chon-dang');
+    cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+    if(cur)$('nav').scrollLeft=a.offsetLeft-60;
+  });
+  scrollTo(0,0);
+}
+const box=$('dialog');
+document.addEventListener('click',e=>{
+  const s=e.target.closest('.slide');
+  if(s){box.querySelector('img').src=s.querySelector('img').src;box.querySelector('img').alt=box.querySelector('span').textContent=s.innerText;box.showModal()}
+  else if(e.target===box)box.close();
+});
+addEventListener('hashchange',show);
+show();
+}
+</script>
+</body>
+</html>
