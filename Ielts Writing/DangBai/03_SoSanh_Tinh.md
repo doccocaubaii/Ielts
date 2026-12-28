@@ -241,12 +241,6 @@ Hơn bài của học viên ở 4 chỗ:
 <p>The remaining categories showed wider gaps. The gap was widest in technical work, which employed 17% of people across the UK but only 9% in Ashby, and the pattern was similar for professional work, at 14% and 8% respectively. The opposite was true of construction, which accounted for 16% of people in the town but only 10% nationally. Unemployment was also higher in Ashby, at 14% compared with 10%.</p>
 </div>
 
-**Thiếu gì so với 8.0**
-1. **Overview thiếu thứ hạng**: cái nào đứng nhất ở đâu (Ashby: personal service, UK: office work), thay cho *take a decent amount*.
-2. **Overview thiếu chiều ngược lại**: mới nói UK cao hơn ở technical/professional, chưa nói Ashby cao hơn ở xây dựng và thất nghiệp. Ý này đã có sẵn trong thân bài, chỉ chưa đưa lên overview.
-3. **Thân bài chưa chỉ ra chỗ chênh nhất**: technical work (17% và 9%), nên tách ra nói riêng.
-4. **Nối ý trong một câu**: *while…, the former…, the latter…*; *…, which employed 17%… but only 9%…*
-
 **So với bài di cư UK**: hết hẳn lỗi *both chart*, từ nối *when*, "3% higher"; không còn hai câu nối bằng dấu phẩy. Còn lặp: thiếu *was* trước *almost double*, *which is*. Quay lại: mạo từ, sai số liệu. Mới: từ loại (difference/different, remain/remaining, compare/compared).
 
 **Rút ra**: ý và bố cục tự làm được. Band bị giữ bởi câu chữ và một chỗ chép số. Cụm nên lấy dùng: *was almost double the figure for…* · *The remaining categories showed wider gaps.* · *… showed relatively small differences between the two places.*
