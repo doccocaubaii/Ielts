@@ -1,14 +1,12 @@
-the line chart illustrates the amount of air pollutants from different sources in the UK between 1990 and 2005.
-
-overall, there was a consistent decrease in the total air pollutants in the UK, mainly due to reductions in emissions from industry 
-and households .Conversely, there was a slight increase in air pollutants from transport. Notably, industry consistently had the highest 
-figures among the three factors throughout the period.
-
-the amount of air pollutants from all sources started at 7 million tonnes in 1990, after which it experienced a significant decline
-to 4 million tonnes before ending the period at just over 3 million tonnes. Similarly, the air pollutants from industry started at 
-just under 6 million tonnes in 1990 and declined to 2 million tonnes in 2005
-
-1 million tonnes of emissions were released by transport in 1990, with a subsequent fluctuation around 1.2 million tonnes and a final increase
-from about 1.2 million tonnes in 1999 to approximately 1.4 million tonnes in 2005. Meanwhile, the air pollutants from households fell gradually
-from 1 million tonnes in 1990 to about 0.1 million tonnes in 2005, with some minor fluctuations along the way.
-
+> The graph illustrates the main reasons for migration to and from the UK in 2007.
+> Overall, the highest figure in both chart was definite job. 
+The proportion for formal study was the second highest reason in immigration but it was the smallest in 
+emigration.
+> In 2007, definite job was the most reasons for people to migrate to/from the UK (30%/29%). 
+The proportion for accompany/join also similarly in both chart with 15% in immigration and 13% in emigration. 
+Other reason for immigration was 11%, when that figure for emigration was 3% higher.
+> There was a significant difference in the proportion of people migration to/from the UK in 2007 by formal study reason, 
+which was 26% in immigration and 4% in emigration. That difference was also been seen in looking for work reason and 
+no reason stated. Looking for work in immigration was 12% but the figure for that reason in emigration almost double it (22%). 
+The difference was even bigger in no reason stated, the percentage in immigration was 6% and the figure in emigration 
+triple it (18%).
