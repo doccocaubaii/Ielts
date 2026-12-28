@@ -3,7 +3,7 @@
 Mở file `NoteWrite.html` rồi bấm vào dạng đang gặp, nó chỉ hiện phần liên quan đến dạng đó.
 Tài liệu của thầy: [Google Drive](https://drive.google.com/drive/folders/1-6MdKBmQPc521q8cT4vso_pyVjh_4ebu)
 
-<!-- Muốn sửa note thì sửa file này, rồi chạy "python tao_html.py" để cập nhật NoteWrite.html.
+<!-- Muốn sửa note thì sửa file này, rồi chạy "python tao-html/tao_html.py" để cập nhật NoteWrite.html.
      Dòng "dạng:" là tên của từng dạng, dòng "dùng cho:" cho biết phần đó hiện ở dạng nào. -->
 
 ---

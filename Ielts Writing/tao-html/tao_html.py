@@ -1,6 +1,6 @@
-"""Tạo NoteWrite.html từ NoteWrite.md. Chạy: python tao_html.py
+"""Tạo NoteWrite.html từ NoteWrite.md. Chạy: python tao-html/tao_html.py
 
-Quy ước trong NoteWrite.md:
+Giao diện nằm ở khuon.txt. Quy ước trong NoteWrite.md:
   ## Tên dạng   + dòng <!-- dạng: id -->            : một dạng bài, có nút riêng
   ## / ### mục  + dòng <!-- dùng cho: id1, id2 -->  : mục hiện ở nhiều dạng (chung = trang đầu)
   *chữ nghiêng* là câu tiếng Anh.
@@ -9,7 +9,8 @@ import html
 import re
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+TOOL = Path(__file__).resolve().parent
+HERE = TOOL.parent
 
 
 def inline(text):
@@ -115,7 +116,7 @@ def main():
         kind = "frame-block" if frame else "slide-block" if has_images and b["title"].startswith("Slide") else "card"
         body.append(f'<section class="{kind}" data-pages="{" ".join(b["pages"])}" data-owner="{b["owner"]}">'
                     f'<h2>{inline(b["title"])}</h2>\n{content}</section>')
-    page = (HERE / "tao_html_mau.html").read_text(encoding="utf-8")
+    page = (TOOL / "khuon.txt").read_text(encoding="utf-8")
     page = page.replace("<!--DANG-->", heads).replace("<!--MUC-->", "\n".join(body))
     (HERE / "NoteWrite.html").write_text(page, encoding="utf-8", newline="\n")
     print(f"Xong: NoteWrite.html ({len(types)} dạng, {len(blocks)} mục)")
