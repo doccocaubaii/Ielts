@@ -1,4 +1,4 @@
-# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ✅ 1 bài (ƯU TIÊN 1)
+# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ✅ 2 bài (ƯU TIÊN 1)
 
 > Nguồn chính: bài mẫu của thầy, [TaiLieu/BaiMau_Task1.pdf](../TaiLieu/BaiMau_Task1.pdf) trang 6 (Glasgow qualifications 2010) và trang 7 (Malaysia vs Singapore science qualifications). Phần đánh dấu ⭐ là câu của thầy, ưu tiên dùng. Phần còn lại là giảng viên bổ sung.
 
@@ -107,3 +107,54 @@
 > *Regarding the remaining purposes, the figures for the two sexes were broadly similar. Women made slightly more trips to visit friends than men (about 205 compared to 195), while men made marginally more trips for sports and entertainment, at around 140 and 130 respectively. Day trips were the least common purpose for both groups, with only about 35 trips made by men and a mere 20 or so by women.*
 
 **Rút ra**: dạng tĩnh đã nắm overview + chia khổ. Body còn kiểu "1 câu = 1 con số", chưa nói **chênh bao nhiêu** (nearly 90 more, slightly, marginally) và chưa xếp hạng (the least common for both). Lỗi giờ chuyển sang **số nhiều** (man/men, trip/trips) và **đọc nhầm hàng số liệu** → khi ghi số, chỉ tay vào đúng hàng.
+
+### Bài 2 – nộp 2026-12-28 – Main reasons for migration to/from the UK, 2007 (2 pie tĩnh, 2 items)
+- Đề: YouPass writing-task-1/8799. ![](img/pie-tinh_uk-migration-reasons_2007.png)
+- Đã xem trước: video 11, 12, 13 (chưa xem 14).
+- **Điều kiện: CÓ TRỢ GIÚP, không bấm giờ.** Bài đầu tiên sau thời gian dài không viết. Ý và số liệu được giảng viên đưa trước; học viên tự tìm 2 ý overview và tự chia nhóm thân bài. Mở note hay không: _chờ học viên báo_. → Không so thẳng band này với bài tự làm.
+- Người chấm: Claude
+- Band ước lượng: ~6.0 (TA 6.5 · CC 6.5 · LR 5.5 · GRA 5.5)
+- Số liệu (immigration/emigration): definite job 30/29 · accompany/join 15/13 · other 11/14 · formal study 26/4 · looking for work 12/22 · no reason stated 6/18.
+
+<details><summary>Bài gốc</summary>
+
+> The graph illustrates the main reasons for migration to and from the UK in 2007.
+> Overall, the highest figure in both chart is definite job. The proportion for formal study is the second most high reason in immigration but it is the smallest in emigration.
+> In 2007, definite job was the most reasons for people to migrate to/from the UK (30%/29%). The proportion for accompany/join also similarly in both chart with 15% in immigration and 13% in emigration. Other reason for immigration was 11%, when that figure for emigration is 3% higher.
+> There was a significant difference in the proportion of people migration to/from the UK in 2007 by formal study reason, which is 26% in immigration and 4% in emigration. That difference was also been seen in looking for work reason and no reason stated. Looking for work in immigration was 12% but the figure for that reason in emigration almost double it (22%). The difference even bigger in no reason stated, the percentage in immigration was 6% and the figure in emigration triple it (18%).
+</details>
+
+**Làm tốt**
+- **Đúng cả 12 số liệu**, bài đầu tiên không sai số nào (trong các bài đã chấm từ 12/2026).
+- Overview đúng 2 ý chính, không nhét số.
+- Chia thân bài theo gần bằng / chênh nhiều, khớp overview.
+- Mỗi câu là 1 phép so sánh (3% higher, almost double, triple, even bigger), tiến bộ rõ so với bài 1 "1 câu = 1 con số".
+
+**Lỗi chính**
+| Sai | Đúng | Loại |
+|---|---|---|
+| is definite job / it is the smallest / emigration is 3% higher / which is 26% | **was** (lẫn is và was trong cùng bài) | thì quá khứ |
+| also similarly in both chart | **was** also **similar** in both charts | thiếu động từ, tính từ/trạng từ |
+| The difference even bigger | The difference **was** even bigger | thiếu động từ |
+| was also been seen | **was** also seen | bị động |
+| almost double it / triple it | **was** almost double (at 22%) / **was** three times as high | thiếu động từ/thì |
+| the second most high | the second **highest** | so sánh nhất |
+| the most reasons | the most **common** reason | so sánh nhất, số ít |
+| both chart (×2) / Other reason | both chart**s** / other reason**s** | số nhiều |
+| 11%, **when** that figure | 11%, **while** the figure | từ nối |
+| people migration … by formal study reason | people migrating … **for formal study** | từ loại, giới từ |
+| 3% higher | 3 **percentage points** higher | đơn vị |
+| …no reason stated, the percentage… | …no reason stated**:** the percentage… (hoặc tách câu) | hai câu nối bằng dấu phẩy |
+| The graph | The **pie charts** | từ vựng |
+| to/from, 30%/29% | to and from, 30% and 29% respectively | văn phong |
+
+**Bản sửa (giữ ý và bố cục của học viên)**:
+> *The pie charts illustrate the main reasons why people moved to and from the UK in 2007.*
+>
+> *Overall, having a definite job was the most common reason in both charts. Formal study, by contrast, was the second most common reason for immigration but the least common for emigration.*
+>
+> *Definite jobs accounted for 30% of immigration and 29% of emigration. The figures for accompanying or joining someone were also similar, at 15% and 13% respectively. Other reasons made up 11% of immigration, while the figure for emigration was 3 percentage points higher.*
+>
+> *The most pronounced difference can be seen in formal study, which accounted for 26% of immigration but only 4% of emigration. Significant differences were also seen in the two remaining categories, but the reverse was true. Only 12% of immigrants came to look for work, while the figure for emigrants was almost twice as high, at 22%. The gap was even wider for those who stated no reason: 6% of immigration compared to 18% of emigration, three times as much.*
+
+**Rút ra**: ý, số liệu, bố cục đều ổn. Điểm bị giữ lại ở câu: thiếu động từ "was", lẫn is/was, dạng so sánh nhất.
