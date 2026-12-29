@@ -1,4 +1,4 @@
-# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ✅ 3 bài (ƯU TIÊN 1)
+# 03 – So sánh tĩnh: bar / pie / table KHÔNG có thời gian ✅ 4 bài (ƯU TIÊN 1)
 
 > Nguồn chính: bài mẫu của thầy, [TaiLieu/BaiMau_Task1.pdf](../TaiLieu/BaiMau_Task1.pdf) trang 6 (Glasgow qualifications 2010) và trang 7 (Malaysia vs Singapore science qualifications). Phần đánh dấu ⭐ là câu của thầy, ưu tiên dùng. Phần còn lại là giảng viên bổ sung.
 
@@ -244,3 +244,68 @@ Hơn bài của học viên ở 4 chỗ:
 **So với bài di cư UK**: hết hẳn lỗi *both chart*, từ nối *when*, "3% higher"; không còn hai câu nối bằng dấu phẩy. Còn lặp: thiếu *was* trước *almost double*, *which is*. Quay lại: mạo từ, sai số liệu. Mới: từ loại (difference/different, remain/remaining, compare/compared).
 
 **Rút ra**: ý và bố cục tự làm được. Band bị giữ bởi câu chữ và một chỗ chép số. Cụm nên lấy dùng: *was almost double the figure for…* · *The remaining categories showed wider gaps.* · *… showed relatively small differences between the two places.*
+
+---
+
+### Bài 4 – nộp 2026-12-29 – TV programme viewership across age groups, 10–15 / 16–20 / 21–25 (3 pie tĩnh, không có năm)
+- Đề: YouPass writing-task-1/11317. ![](img/pie-tinh_tv-viewership-age-groups.png)
+- Đã xem trước: video 11, 12, 13 (video 14: chưa rõ).
+- **Điều kiện: CÓ TRỢ GIÚP.** Học viên bí ở đề 3 pie đầu tiên; giảng viên đưa bảng số liệu, cách đọc theo hàng ngang và nhắc dùng thì hiện tại. Dàn ý và cách chia nhóm là học viên tự tìm. Mở note? bao nhiêu phút? _Chờ học viên báo._
+- Người chấm: Claude
+- Band ước lượng: ~6.0, sát mép dưới (TA 6.0 · CC 6.5 · LR 5.5 · GRA 5.0)
+- Số liệu (10–15/16–20/21–25): cartoon 26/15/20 · film 19/23/21 · news 6/18/33 · drama 23/30/22 · sport 26/14/4.
+
+<div style="background:#fde2e1;color:#1f1f1f;border-left:5px solid #d9534f;padding:8px 14px;margin:12px 0">
+<b>🟥 BÀI GỐC (chưa sửa)</b>
+<p>The pie charts illustrate the percentage of TV programs among three different age groups.</p>
+<p>Overalll, people in 10-15 years old have the most interesting in cartoon and sport. Meanwhile people from 16 to 20 years old like to watch drama and people in 21-25 years old prefer news when watching television.</p>
+<p>There is a constant grow in news when people get older. The charts show that news start at 6% in 10-15 years old, it significant grows to 18% when people in 16-20 years old and finish at 33% in the oldest group examinated. Conversely, the percentage of people watching sport is decrease with mature, which is 26%, 14% and 4% respectively.</p>
+<p>Three remaining categories have a fluctuation over the ages but they still take a decent amount. Children like cartoon the most with 26%, follow by 21-25 years old group at 20% and the teenage group with 15%.</p>
+<p>The converse order is seen in film which is 19%, 21% and 23%. Finally, 16-20 years old like watch drama the most with 30%, and other groups are similarly at around 22%.</p>
+</div>
+
+**Làm tốt**
+- **Đúng toàn bộ số liệu.** Film 19/21/23 xếp theo đúng thứ tự nhóm tuổi của câu cartoon (10–15, 21–25, 16–20), nên không sai, chỉ dễ gây hiểu nhầm vì không ghi nhóm tuổi.
+- Overview nêu đúng chương trình đứng đầu của từng nhóm tuổi, không nhét số.
+- Tự chia nhóm hợp lý: news và sport ngược chiều nhau / ba loại còn lại dao động. Cả hai khổ có câu mở đoạn.
+- Dùng thì hiện tại xuyên suốt, đúng với đề không có năm.
+
+**Lỗi chính**
+| Sai | Đúng | Loại |
+|---|---|---|
+| overview không nhắc news tăng đều, sport giảm đều | thêm 1 câu: *news becomes more popular with age, while the opposite is true of sport* | thiếu ý chính (có ở thân bài nhưng không có ở overview) |
+| the percentage of TV programs among… | the percentage of **people watching different** TV programs | sai nghĩa: biểu đồ đo người xem |
+| people in 10-15 years old / in 10-15 years old / 16-20 years old like… / 21-25 years old group | people **aged** 10-15 / **among** those aged 10-15 / **16-to-20-year-olds** / the 21-25 **age group** | cách nói tuổi (6 chỗ) |
+| have the most interesting in | **are most interested** in | từ loại |
+| a constant grow / it significant grows / with mature / are similarly at | a constant **growth** / it grows **significantly** / with **age** / are **similar**, at | từ loại |
+| the oldest group examinated | the oldest group **examined** | từ không tồn tại |
+| is decrease | **decreases** | sai dạng động từ |
+| when people in 16-20 years old | when people **are** aged 16-20 | thiếu động từ |
+| news start … finish | news start**s** … finish**es** | chia động từ (news là số ít) |
+| news start at 6%…, it significant grows | news starts at 6%…, **grows** (bỏ *it*) | nối câu |
+| follow by | follow**ed** by | dạng từ |
+| like watch | like **watching** | dạng động từ |
+| Three remaining categories / follow by 21-25… group / other groups | **The** three remaining / **the** 21-25 age group / **the** other groups | mạo từ |
+| have a fluctuation over the ages / take a decent amount | **fluctuate across the age groups** / **account for a considerable share** | từ vựng |
+| film which is 19%, 21% and 23% | film, **at** 19%, 21% and 23% **for these groups respectively** | diễn đạt |
+| Overalll / Meanwhile people | Overall / Meanwhile**,** people | chính tả, dấu câu |
+
+<div style="background:#fff3c4;color:#1f1f1f;border-left:5px solid #e0a800;padding:8px 14px;margin:12px 0">
+<b>🟨 BẢN SỬA (Claude sửa, giữ ý và bố cục của học viên)</b>
+<p>The pie charts illustrate the percentage of people watching different TV programs in three age groups.</p>
+<p>Overall, people aged 10-15 are most interested in cartoons and sport. Meanwhile, those aged 16-20 like to watch drama, and people aged 21-25 prefer news. It is also clear that news becomes more popular with age, while the opposite is true of sport.</p>
+<p>There is a constant growth in news as people get older. The charts show that news starts at 6% among those aged 10-15, grows significantly to 18% among those aged 16-20 and finishes at 33% in the oldest group examined. Conversely, the percentage of people watching sport decreases with age, at 26%, 14% and 4% respectively.</p>
+<p>The three remaining categories fluctuate across the age groups, but they still account for a considerable share. Children like cartoons the most, at 26%, followed by the 21-25 age group at 20% and the 16-20 age group at 15%. The reverse order is seen in film, at 19%, 21% and 23% for these groups respectively. Finally, 16-to-20-year-olds like watching drama the most, at 30%, and the figures for the other groups are similar, at around 22%.</p>
+</div>
+
+<div style="background:#d9f2dd;color:#1f1f1f;border-left:5px solid #3c9d56;padding:8px 14px;margin:12px 0">
+<b>🟩 BÀI MẪU tầm band 8 (Claude viết ngày 2026-12-29, KHÔNG phải bài của học viên; giữ nguyên dàn ý của học viên)</b>
+<p>The pie charts compare the viewership of five types of TV programme among people aged 10-15, 16-20 and 21-25.</p>
+<p>Overall, viewing preferences differ markedly with age. Cartoons and sport are the most popular choices among the youngest group, whereas drama leads among 16-to-20-year-olds and news among the oldest. It is also clear that the share of news rises steadily with age, while the opposite is true of sport.</p>
+<p>News and sport show contrasting patterns. News accounts for a mere 6% of viewing among 10-to-15-year-olds, but the figure triples to 18% in the middle group and reaches 33% among those aged 21-25. Sport, by contrast, attracts 26% of the youngest viewers, yet its share falls to 14% among 16-to-20-year-olds and only 4% in the oldest group.</p>
+<p>The other three genres do not follow a steady trend. Cartoons are most popular with the youngest group (26%) and least popular with the middle one (15%), while the figure for 21-to-25-year-olds stands at 20%. The reverse is true of film, which peaks at 23% in the middle group, compared with 19% in the youngest and 21% in the oldest. Drama also peaks in the middle group, at 30%, whereas the figures for the other two are almost identical, at 23% and 22% respectively.</p>
+</div>
+
+**So với bài di cư UK và Ashby**: hết sai số liệu, hết lẫn thì. Còn lặp: thiếu/sai dạng động từ (*when people in…*, *is decrease*), từ loại (nặng hơn Ashby), mạo từ. Mới: cách nói tuổi.
+
+**Rút ra**: ý và số liệu đã ổn, band bị giữ bởi dạng từ. Cụm nên lấy dùng: *people aged 10-15 / 16-to-20-year-olds* · *rises steadily with age, while the opposite is true of…* · *peaks at 23% in the middle group*.
