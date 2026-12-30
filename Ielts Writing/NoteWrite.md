@@ -398,6 +398,32 @@ Nhìn **chủ ngữ** của câu.
 
 Giống xem ảnh cũ: "Tấm ảnh này **cho thấy** hồi đó tôi **gầy**". Từ overview trở xuống, đề có năm quá khứ thì dùng quá khứ hết.
 
+## Mỗi mệnh đề một động từ chính
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed, map, process -->
+Đã có động từ thường làm động từ chính thì **bỏ be**. Sai: *The figure is decrease.* Đúng: *The figure decreases.*
+
+**Sau be** chỉ đi với những thứ này, không đi với động từ nguyên mẫu:
+
+| Sau be | Ví dụ |
+|---|---|
+| Danh từ | *Food was the largest expense.* |
+| Tính từ | *The figures were similar.* |
+| V-ing | *The figure is rising.* |
+| V3/ed (bị động) | *The data is shown in the chart.* |
+| Giới từ | *The figure was at its highest in 2010.* |
+| Con số | *The figure was 26%.* |
+
+**Trạng từ bổ nghĩa cho động từ:** *increases consistently / steadily*, không viết *increases consistent*.
+
+## Mệnh đề rút gọn: V-ing hay V3
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed, map, process -->
+Hỏi danh từ đứng trước **tự làm** hay **bị làm**.
+
+- **Tự làm thì V-ing:** *people going to work by bus* (= *who go*), *Formal study was second, accounting for 26%.*
+- **Bị làm thì V3:** *the data shown in the chart* (= *which is shown*), *Comedy was the most popular, followed by drama at 23%.*
+
+Phần rút gọn **không phải động từ chính**, câu vẫn cần một động từ khác. Sai: *People going to work by bus.* Đúng: *People going to work by bus made up 20%.*
+
 ## Đừng nối hai câu bằng dấu phẩy
 <!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed, map, process -->
 Hai bên dấu phẩy đều đủ chủ ngữ và động từ thì dấu phẩy một mình không nối được (lỗi *comma splice*). Có 4 cách sửa:
@@ -417,6 +443,23 @@ Trước khi viết, tự hỏi "cái gì trái với cái gì?".
 - Trả lời được ngay thì dùng: *Immigration was 26%. By contrast, emigration was only 4%.*
 - Phải nghĩ lâu thì bỏ đi. Không có từ nối vẫn tốt hơn từ nối gượng.
 - Trong overview, nói thẳng *the biggest difference* thì rõ hơn: *Overall, having a definite job was the most common reason in both charts. However, the biggest difference was in formal study, which was the second most common reason for immigration but the least common for emigration.*
+
+## Nói về nhóm người và độ tuổi
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
+| Cụm | Nghĩa | Ví dụ |
+|---|---|---|
+| **with age** | tuổi càng cao thì càng ... | *The figure increases with age.* |
+| **by age** | chia theo độ tuổi | *The chart shows TV viewing by age.* |
+| **among** + nhóm người | trong nhóm đó | *Cartoons were the most popular among children.* |
+| **across the age groups** | giữa các nhóm tuổi, hay dùng khi nói dao động | *The figure varied across the age groups.* |
+| **people aged 16 to 20** | người từ 16 đến 20 tuổi | *People aged 16 to 20 made up 15%.* |
+
+## Số ít, số nhiều
+<!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
+- Nói chung về một loại đếm được thì thêm **-s**: *cartoons*, không viết *cartoon*.
+- Sau số từ 2 trở lên cũng thêm **-s**: *the three remaining genres*.
+- *Unemployment* **không đếm được**, không thêm -s. Muốn nói tỷ lệ thì dùng *the unemployment rate*.
+- So sánh số của hai nơi thì dùng *that* thay cho danh từ đã nhắc: *The unemployment rate in Spain was almost double that in Germany.*
 
 ## Nói số xấp xỉ
 <!-- dùng cho: thoi-gian, khong-doi, tuong-lai, mixed -->
