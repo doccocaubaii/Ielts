@@ -147,13 +147,17 @@ Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các m�
 - Cái to nhất: *X was the most common reason for both ... and ...*
 - To thứ hai, nhỏ nhất: *the second most common / the least common reason*
 - Khác nhiều nhất: *The biggest difference was in ...* hoặc *The most pronounced difference can be seen when we look at ...*
+- Khác nhiều nhất, gắn vào cuối câu overview: *..., while playing sport showed the biggest gap* hoặc *..., while the most striking difference was seen in playing sport*
 - Đối lập: *While ..., ...* hoặc *..., whereas ...*
 - Kèm số so sánh: *[Số liệu] ..., compared to / as opposed to / in comparison to ...*
 - Xếp hạng: *..., followed by ...*
 - Hai cái thấp hơn: *..., and the figures for ... and ... were lower, at ... and ... respectively*
 - Hơn hẳn: *... (far) exceeds that of ... and ..., with respective figures being ... and ...*
 - Hơn bao nhiêu: *... was ..., which was 5% higher than that of ...*
+- Hơn một chút, kèm số bên kia: *slightly higher than the 33% at University B* hoặc *slightly higher than the corresponding figure for University B (33%)*
+- Gần bằng nhau: *The two universities had almost the same percentages, at about 15% and 20% respectively.*
 - Gấp mấy lần: *nearly twice as much as ...*
+- Chưa bằng một nửa: *less than half the figure at University B (25%)*
 - Chuyển sang mục khác: *Regarding ...*, *With regard to ...*, *As for ...*
 
 ### Từ hay dùng
@@ -356,6 +360,8 @@ Xem đề đếm bằng gì rồi chọn đúng nhóm.
 - *= the share of parliamentary members who are women*
 - *= the percentage of women holding a position in parliament*
 - *The chart illustrates how many women were elected to work in parliament in five countries from 2000 to 2015.*
+- Con số phần trăm đi với danh từ thì cần **of**: *35% of students*, không viết *35% students*.
+- Không dùng *amount* cho phần trăm, dùng *percentage / proportion*.
 
 ![Danh từ đếm được](slide/paraphrase_dem-duoc.png)
 ![Danh từ không đếm được](slide/paraphrase_khong-dem-duoc.png)
@@ -444,7 +450,7 @@ Trước khi viết, tự hỏi "cái gì trái với cái gì?".
 - Phải nghĩ lâu thì bỏ đi. Không có từ nối vẫn tốt hơn từ nối gượng.
 - Trong overview, nói thẳng *the biggest difference* thì rõ hơn: *Overall, having a definite job was the most common reason in both charts. However, the biggest difference was in formal study, which was the second most common reason for immigration but the least common for emigration.*
 
-## Nói về nhóm người và độ tuổi
+## Nói về nhóm người, độ tuổi, trường học
 <!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
 | Cụm | Nghĩa | Ví dụ |
 |---|---|---|
@@ -453,11 +459,13 @@ Trước khi viết, tự hỏi "cái gì trái với cái gì?".
 | **among** + nhóm người | trong nhóm đó | *Cartoons were the most popular among children.* |
 | **across the age groups** | giữa các nhóm tuổi, hay dùng khi nói dao động | *The figure varied across the age groups.* |
 | **people aged 16 to 20** | người từ 16 đến 20 tuổi | *People aged 16 to 20 made up 15%.* |
+| **at** + trường | ở trường đó, không dùng *in* | *at University A* (tên đứng sau *University*), *at both universities* |
 
 ## Số ít, số nhiều
 <!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed -->
 - Nói chung về một loại đếm được thì thêm **-s**: *cartoons*, không viết *cartoon*.
-- Sau số từ 2 trở lên cũng thêm **-s**: *the three remaining genres*.
+- Sau số từ 2 trở lên và sau *both* cũng thêm **-s**: *the three remaining genres, both universities*.
+- Nhắc lần đầu thì *two universities*, người đọc đã biết là hai trường nào thì *both universities*.
 - *Unemployment* **không đếm được**, không thêm -s. Muốn nói tỷ lệ thì dùng *the unemployment rate*.
 - So sánh số của hai nơi thì dùng *that* thay cho danh từ đã nhắc: *The unemployment rate in Spain was almost double that in Germany.*
 
