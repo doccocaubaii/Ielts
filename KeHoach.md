@@ -3,6 +3,8 @@
 
 _Lập ngày 2026-12-01_
 
+> **Từ 2026-12-31:** Claude chỉ giúp Writing Task 1, học viên tự lo phần còn lại. Việc đang làm nằm ở `TinhHinhHienTai.md`; đừng nhắc lịch bên dưới.
+
 ## Thông số
 - Tổng cần: **~140 giờ** (Writing 65 · Listening 30 · Speaking 25 · Reading 10 · Thi thử 10).
 - Thời gian rảnh: tối ngày thường ~1.5h, T7–CN rảnh cả ngày. **Điểm yếu: kỷ luật** (học viên tự nhận).
