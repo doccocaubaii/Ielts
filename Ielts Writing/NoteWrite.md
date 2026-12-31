@@ -151,6 +151,7 @@ Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các m�
 - Đối lập: *While ..., ...* hoặc *..., whereas ...*
 - Kèm số so sánh: *[Số liệu] ..., compared to / as opposed to / in comparison to ...*
 - Xếp hạng: *..., followed by ...*
+- Nhất trong một nhóm thì dùng **of**, không dùng *in*: *Of the three remaining types, drama was the most popular.*
 - Hai cái thấp hơn: *..., and the figures for ... and ... were lower, at ... and ... respectively*
 - Hơn hẳn: *... (far) exceeds that of ... and ..., with respective figures being ... and ...*
 - Hơn bao nhiêu: *... was ..., which was 5% higher than that of ...*
@@ -163,7 +164,7 @@ Có 2 cách, không cách nào điểm cao hơn. Giám khảo chỉ xem các m�
 ### Từ hay dùng
 - Phần lớn, phần nhỏ: *the majority of, only a small percentage of, a mere 3%*
 - Phân số: *a quarter, a third, half, three-quarters*
-- Dùng *differ / difference*, **không dùng** *change, increase, decrease* vì không có gì thay đổi theo thời gian.
+- Dùng *differ / difference*, **không dùng** *change, increase, decrease* vì không có gì thay đổi theo thời gian. Ngoại lệ: các nhóm xếp theo thứ tự như độ tuổi thì được nói tăng giảm từ nhóm này sang nhóm kia, ví dụ *increases with age*.
 
 ### Mục "Other"
 *Other* là tên một mục có sẵn trong biểu đồ, viết như mọi mục khác.
@@ -400,7 +401,7 @@ Nhìn **chủ ngữ** của câu.
 | Cái biểu đồ (*chart, graph, table*), thường chỉ ở mở bài | Hiện tại | *The pie charts show / illustrate ...* |
 | Lý do, con số, con người: đề có năm quá khứ | Quá khứ | *Definite job was the most common reason. 26% of immigrants came to study.* |
 | Như trên, đề không ghi năm | Hiện tại | *Food is the largest expense.* |
-| Như trên, năm tương lai | *is predicted to / will* | *The figure is predicted to rise.* |
+| Như trên, năm tương lai | *is predicted to / is projected to / will* | *The figure is predicted to rise.* |
 
 Giống xem ảnh cũ: "Tấm ảnh này **cho thấy** hồi đó tôi **gầy**". Từ overview trở xuống, đề có năm quá khứ thì dùng quá khứ hết.
 
@@ -421,12 +422,26 @@ Giống xem ảnh cũ: "Tấm ảnh này **cho thấy** hồi đó tôi **gầy*
 
 **Trạng từ bổ nghĩa cho động từ:** *increases consistently / steadily*, không viết *increases consistent*.
 
+## Động từ tăng giảm dễ sai
+<!-- dùng cho: thoi-gian, khong-doi, tuong-lai, mixed -->
+| Sai | Đúng | Vì sao |
+|---|---|---|
+| *Drama is peak at 30%* | *Drama peaks at 30%* hoặc *reaches a peak of 30%* | *peak* ở đây là động từ, như *decrease*, nên không có *be* |
+| *The figure reduces to 15%* | *The figure falls to 15%* | *reduce* cần tân ngữ (giảm **cái gì**), *fall* thì không |
+| *It raises to 20%* | *It rises to 20%* | *raise* cần tân ngữ, *rise* thì không |
+| *reach at 33%* | *reach 33%* | sau *reach* không có *at* |
+| *the converse trend* | *the opposite trend* | cách nói tự nhiên |
+
+Câu hay dùng: *Starting at a mere 6%, the figure triples to 18%.*
+
 ## Mệnh đề rút gọn: V-ing hay V3
 <!-- dùng cho: chung, thoi-gian, khong-doi, tuong-lai, mixed, map, process -->
 Hỏi danh từ đứng trước **tự làm** hay **bị làm**.
 
 - **Tự làm thì V-ing:** *people going to work by bus* (= *who go*), *Formal study was second, accounting for 26%.*
 - **Bị làm thì V3:** *the data shown in the chart* (= *which is shown*), *Comedy was the most popular, followed by drama at 23%.*
+
+- **Sau before / after mà không có chủ ngữ thì V-ing:** *Drama peaks at 30%, before dropping to 22%.* Sai: *before drop to 22%*.
 
 Phần rút gọn **không phải động từ chính**, câu vẫn cần một động từ khác. Sai: *People going to work by bus.* Đúng: *People going to work by bus made up 20%.*
 
@@ -440,7 +455,7 @@ Hai bên dấu phẩy đều đủ chủ ngữ và động từ thì dấu phẩ
 4. **Bỏ động từ ở vế sau,** gọn nhất và hay dùng trong Task 1: *The biggest difference was in formal study, at 26% and 4% respectively.*
 
 - **Mẹo kiểm tra:** che từng bên dấu phẩy. Cả hai bên đứng một mình đều thành câu mà không có từ nối thì phải sửa.
-- *However* **không** nối được như *but*, phải tách câu: *Immigration was 26%. However, emigration was only 4%.*
+- *However* và *meanwhile* **không** nối được như *but, while*, phải tách câu: *Immigration was 26%. However, emigration was only 4%.*
 
 ## Khi nào dùng by contrast
 <!-- dùng cho: thoi-gian, khong-doi, mixed -->
@@ -459,6 +474,9 @@ Trước khi viết, tự hỏi "cái gì trái với cái gì?".
 | **among** + nhóm người | trong nhóm đó | *Cartoons were the most popular among children.* |
 | **across the age groups** | giữa các nhóm tuổi, hay dùng khi nói dao động | *The figure varied across the age groups.* |
 | **people aged 16 to 20** | người từ 16 đến 20 tuổi | *People aged 16 to 20 made up 15%.* |
+| **in** + nhóm tuổi | trong nhóm tuổi đó | *in the 16-20 age group* |
+| **the youngest / the oldest group** | nhóm trẻ nhất / già nhất | Không dùng *the smallest group*. Có 3 nhóm trở lên thì *oldest*, không phải *older*. |
+| **teenagers** | thanh thiếu niên (danh từ) | *teenage* là tính từ: *teenage viewers* |
 | **at** + trường | ở trường đó, không dùng *in* | *at University A* (tên đứng sau *University*), *at both universities* |
 
 ## Số ít, số nhiều
